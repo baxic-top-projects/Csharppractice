@@ -9,4 +9,11 @@ public class Room
         Program.Room room = new ClassRoom();
         room.Exist();
     }
+    
+    [Test]
+    public void Kazakhstan()
+    {
+        Yurta_Kazakha urzuldim =  new Yurta_Kazakha();
+        urzuldim.Exist();
+    }
 }

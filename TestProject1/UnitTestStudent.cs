@@ -38,5 +38,12 @@ public class Students
     public void Test_Ogorodnov()
     {
         Ogorodnov.Walk();  
-    } 
+    }
+
+    [Test]
+    public void Test_Dosaev()
+    {
+        Student gar = new Dosaev(this.obj0, this.obj1, this.obj2);
+        gar.Run();
+    }
 }

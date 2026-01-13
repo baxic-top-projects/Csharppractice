@@ -22,6 +22,24 @@ public class Program
 
         int result = operation(10, 5); // Сначала выполнится Add, потом Subtract.
         Console.WriteLine(result); // Выведет 5
+
+        var stock = new Stock { Price = 100.0m };
+        var investor1 = new Investor("Иван");
+        var investor2 = new Investor("Мария");
+
+        // 1. Подписываем инвесторов на событие
+        stock.PriceChanged += investor1.OnStockPriceChanged;
+        stock.PriceChanged += investor2.OnStockPriceChanged;
+
+        // 2. Изменяем состояние издателя. Это автоматически вызовет событие.
+        Console.WriteLine("--- Меняем цену ---");
+        stock.Price = 105.5m;
+
+        // 3. Отписываем одного инвестора
+        stock.PriceChanged -= investor1.OnStockPriceChanged;
+
+        Console.WriteLine("\n--- Снова меняем цену ---");
+        stock.Price = 102.0m;
     }
 }
 

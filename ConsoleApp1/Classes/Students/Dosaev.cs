@@ -14,9 +14,11 @@ public sealed class Dosaev : Student
         this.obj1 = obj1;
         this.obj2 = obj2;
     }
+    
 
     public override void Run()
     {
         Console.WriteLine("dfdfdfdfdf");
+        
     }
 }

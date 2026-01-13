@@ -21,4 +21,11 @@ public class Objects
         Program.Object chair = new Chair();
         chair.Stand();
     }
+    
+    [Test]
+    public void Test_Lap()
+    {
+        Program.Object computer = new Computer();
+        computer.Stand();
+    }
 }

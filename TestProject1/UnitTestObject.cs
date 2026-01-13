@@ -28,4 +28,16 @@ public class Objects
         Program.Object computer = new Computer();
         computer.Stand();
     }
+    [Test]
+    public void Test_Chair1()
+    {
+        Program.Object chair1 = new Chair();
+        chair1.Stand();
+    }
+    [Test]
+    public void Test_Table1()
+    {
+        Program.Object table1 = new Table();
+        table1.Stand();
+    }
 }

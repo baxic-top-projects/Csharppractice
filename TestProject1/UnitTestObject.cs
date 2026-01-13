@@ -40,4 +40,11 @@ public class Objects
         Program.Object table1 = new Table();
         table1.Stand();
     }
+
+    [Test]
+    public void Test_Lamp()
+    {
+        Program.Object lamp = new Lamp();
+        lamp.Stand();
+    }
 }

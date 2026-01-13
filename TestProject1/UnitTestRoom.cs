@@ -16,4 +16,11 @@ public class Room
         Yurta_Kazakha urzuldim =  new Yurta_Kazakha();
         urzuldim.Exist();
     }
+
+    [Test]
+    public void Corridor()
+    {
+        Corridor corridor = new Corridor();
+        corridor.Exist();
+    }
 }

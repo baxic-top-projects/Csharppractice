@@ -1,0 +1,7 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=f7fae293_002D011d_002D4121_002D8d6b_002D9cda3d132a90/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Test_Gorbulya" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::2A8B15C1-2E74-4DB7-8689-D7CB619CF6F5::net8.0::TestProject1.Tests.Test_Gorbulya&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::2A8B15C1-2E74-4DB7-8689-D7CB619CF6F5::net8.0::TestProject1.Tests.Test_Ogorodnov&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

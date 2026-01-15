@@ -4,7 +4,7 @@ public class Lamp : Object
 {
     public Object obj2 { get; private set; }
 
-    public override void Stand()
+    public override double Stand()
     {
         Console.WriteLine("Taible Stand");
     }

@@ -2,5 +2,5 @@
 
 public interface IItem
 {
-    public void Take();
+    public string Take();
 }

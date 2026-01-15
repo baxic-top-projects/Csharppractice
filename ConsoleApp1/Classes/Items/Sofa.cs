@@ -1,8 +1,8 @@
 namespace Program;
 
-public class sofa : Item
+public class Sofa : Item
 {
-    public sofa(string material, int width, int weight)
+    public Sofa(string material, int width, int weight)
     {
         base.material = material;
         base.width = width;

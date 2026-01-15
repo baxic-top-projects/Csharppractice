@@ -35,8 +35,8 @@ public class Items
     public void Test_Sofa()
     {
         Item sofa = new Sofa("plastic", 2, 1);
-        var a1 = Sofa.Take();
-        Assert.AreEqual("b", a);
+        var a1 = sofa.Take();
+        Assert.AreEqual("d", a1);
     }
     
 }

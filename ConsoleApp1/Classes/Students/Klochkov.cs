@@ -1,12 +1,6 @@
 namespace Program;
 
-public enum lang
-{
-    cSharp,
-    JavaScript,
-    Python,
-    cPP
-}
+
 
 public class Klochkov : Student
 {
@@ -15,24 +9,24 @@ public class Klochkov : Student
         Console.WriteLine("Klochkov is running...");
     }
 
-    public string Code(lang codeLang)
+    public string Code(Lang codeLang)
     {
         switch (codeLang)
         {
-            case (lang.cSharp):
+            case (Lang.cSharp):
                 return "Console.WriteLine(\"Hello World!\");";
-            case (lang.JavaScript):
+            case (Lang.JavaScript):
                 return "console.log(\"Hello World!\");";
-            case (lang.Python):
+            case (Lang.Python):
                 return "print(\"Hello World!\")";
-            case (lang.cPP):
+            case (Lang.cPP):
                 return "std::cout << \"Hello World!\" << std::endl;";
             default:
                 return "unknown language";
         }
     }
 
-    public Klochkov(lang language)
+    public Klochkov(Lang language)
     {
         Console.WriteLine(Code(language));
     }

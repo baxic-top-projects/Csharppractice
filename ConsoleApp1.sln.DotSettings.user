@@ -5,6 +5,9 @@
     &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=2dcb0d3f_002D8238_002D4ffc_002Da39b_002D576cfaf0e029/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="All tests from UnitTestRoom.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;38179ABF-0613-4E7C-A712-3C89BA7ECB22/f:UnitTestRoom.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=2f97eb3d_002Dfb88_002D488b_002D8cdc_002Df73b3b8387a0/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test_Pencil #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;

@@ -9,3 +9,4 @@ public class jobs
         Program.Job cooker = new Cooker();
         cooker.works();
     }
+}    

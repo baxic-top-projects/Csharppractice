@@ -2,5 +2,5 @@
 
 public abstract class Object : IObject
 {
-    public abstract void Stand();
+    public abstract double Stand();
 }

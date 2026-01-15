@@ -9,8 +9,8 @@ public class Pen : Item
         base.weight = weight;
     }
 
-    public override void Take()
+    public override string Take()
     {
-        Console.WriteLine("Pen Taken");
+        return "a";
     }
 }

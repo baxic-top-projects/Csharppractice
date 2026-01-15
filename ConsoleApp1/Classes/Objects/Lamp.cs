@@ -2,9 +2,15 @@ namespace Program;
 
 public class Lamp : Object
 {
-    public override double Stand()
+    public Object obj2 { get; private set; }
+
+    public override void Stand()
     {
         Console.WriteLine("Taible Stand");
-        return 0;
+    }
+
+    public void Run()
+    {
+        Console.WriteLine("Taible Run");
     }
 }

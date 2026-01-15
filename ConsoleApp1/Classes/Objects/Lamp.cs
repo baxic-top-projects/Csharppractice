@@ -2,8 +2,9 @@ namespace Program;
 
 public class Lamp : Object
 {
-    public override void Stand()
+    public override double Stand()
     {
         Console.WriteLine("Taible Stand");
+        return 0;
     }
 }

@@ -2,8 +2,9 @@
 
 public class Chair : Object
 {
-  public override void Stand()
-  {
-    Console.WriteLine("Chair Stand");
-  }   
+    public override double Stand()
+    {
+        Console.WriteLine("Chair Stand");
+        return 0;
+    }
 }

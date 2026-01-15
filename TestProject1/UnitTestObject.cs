@@ -19,7 +19,8 @@ public class Objects
     public void Test_Chair()
     {
         Program.Object chair = new Chair();
-        chair.Stand();
+        var c = chair.Stand();
+        Assert.AreEqual(0, c);
     }
     
     [Test]

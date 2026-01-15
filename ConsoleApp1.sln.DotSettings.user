@@ -10,6 +10,11 @@
     &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=5638e215_002D913b_002D4628_002Daf64_002D3317b5aa6122/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Test_Chair" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Objects.Test_Chair&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c5757208_002D0b6b_002D43f2_002Dbb2b_002D36f8aa61ff20/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Test_Pencil #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;

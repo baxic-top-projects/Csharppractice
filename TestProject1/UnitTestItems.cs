@@ -36,6 +36,7 @@ public class Items
     {
         Item Table = new Table("plastic", 2, 1);
         var a1 = Table.Take();
+        Assert.AreEqual("b", a);
     }
     
 }

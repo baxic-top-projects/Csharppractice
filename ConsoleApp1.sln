@@ -1,10 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{A84B6150-8061-4568-B2AD-1A5F6DB4D3C4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{318BDEF3-C1F6-4507-865F-83E31A673F6A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{C3D73DFD-6254-45A7-9716-FB837D59B1F0}"
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SolutionFolder1", "SolutionFolder1", "{DE23E309-2205-451A-BB0E-3813757CE74C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{3ABB174A-DFDB-47E0-9FF5-97E105C8D986}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -12,5 +10,13 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{318BDEF3-C1F6-4507-865F-83E31A673F6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{318BDEF3-C1F6-4507-865F-83E31A673F6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{318BDEF3-C1F6-4507-865F-83E31A673F6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{318BDEF3-C1F6-4507-865F-83E31A673F6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3ABB174A-DFDB-47E0-9FF5-97E105C8D986}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ABB174A-DFDB-47E0-9FF5-97E105C8D986}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ABB174A-DFDB-47E0-9FF5-97E105C8D986}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ABB174A-DFDB-47E0-9FF5-97E105C8D986}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

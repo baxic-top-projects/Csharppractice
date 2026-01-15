@@ -47,4 +47,10 @@ public class Objects
         Program.Object lamp = new Lamp();
         lamp.Stand();
     }
+    [Test]
+    public void Test_Lamp1()
+    {
+        Program.Object lamp1 = new Lamp();
+        lamp1.Stand();
+    }
 }

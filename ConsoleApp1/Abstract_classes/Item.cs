@@ -6,5 +6,5 @@ public abstract class Item : IItem
     public int height;
     public int width;
     public int weight;
-    public abstract void Take();
+    public abstract string Take();
 }

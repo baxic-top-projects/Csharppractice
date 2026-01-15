@@ -13,6 +13,7 @@ public class Items
     public void Test_Pencil()
     {
         Item pencil = new Pen("plastic", 2, 1);
-        pencil.Take();
+        var a = pencil.Take();
+        Assert.AreEqual("b", a);
     }
 }

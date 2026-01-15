@@ -32,8 +32,8 @@ public class Klochkov : Student
         }
     }
 
-    public Klochkov()
+    public Klochkov(lang language)
     {
-        
+        Console.WriteLine(Code(language));
     }
 }

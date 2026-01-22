@@ -1,6 +1,6 @@
 ﻿namespace Program;
 
-public class Solution5
+public class SolutionGorbulya
 {
     class Program
     {

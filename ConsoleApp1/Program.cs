@@ -15,15 +15,15 @@ public class Program
 
         // Теперь присваиваем ей ссылку на метод Subtract
         operation = Calculator.Subtract;
-        int result2 = operation(10, 5); // Тот же вызов, но результат другой!
+        int result2 = operation(330, 5); // Тот же вызов, но результат другой!
         Console.WriteLine($"Результат вычитания: {result2}"); // Выведет 5
         operation = Calculator.Add;
         operation += Calculator.Subtract; // Теперь operation указывает на два метода
 
-        int result = operation(10, 5); // Сначала выполнится Add, потом Subtract.
+        int result = operation(100, 5); // Сначала выполнится Add, потом Subtract.
         Console.WriteLine(result); // Выведет 5
 
-        var stock = new Stock { Price = 100.0m };
+       var stock = new Stock { Price = 100.0m };
         var investor1 = new Investor("Иван");
         var investor2 = new Investor("Мария");
 
@@ -33,7 +33,7 @@ public class Program
 
         // 2. Изменяем состояние издателя. Это автоматически вызовет событие.
         Console.WriteLine("--- Меняем цену ---");
-        stock.Price = 105.5m;
+        stock.Price = 105.666m;
 
         // 3. Отписываем одного инвестора
         stock.PriceChanged -= investor1.OnStockPriceChanged;

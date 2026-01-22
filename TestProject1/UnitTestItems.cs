@@ -32,10 +32,11 @@ public class Items
     }
 
     [Test]
-    public void Test_Table()
+    public void Test_Sofa()
     {
-        Item Table = new Table("plastic", 2, 1);
-        var a1 = Table.Take();
+        Item sofa = new Sofa("plastic", 2, 1);
+        var a1 = sofa.Take();
+        Assert.AreEqual("d", a1);
     }
     
 }

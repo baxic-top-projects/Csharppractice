@@ -1,12 +1,13 @@
 using Program;
-namespace Test.bad;
+namespace TestProject1;
 
-public class jobs
+public class Jobs
 {
     [Test]
     public void Test_Cooker()
     {
-        Program.Job cooker = new Cooker();
-        cooker.works();
+        Program.Jobs cooker = new Cooker();
+        var res = cooker.Works();
+        Assert.AreEqual("Cooker", res);
     }
 }    

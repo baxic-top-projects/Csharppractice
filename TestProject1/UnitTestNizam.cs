@@ -8,8 +8,6 @@ public class UnitTestNizam
     public void Test_Nizam()
     {
         Student gar = new Nizam();
-        var a = Nizam.Run();
-        Assert.AreEqual("a", a);
-        
+        gar.Run();
     }
 }

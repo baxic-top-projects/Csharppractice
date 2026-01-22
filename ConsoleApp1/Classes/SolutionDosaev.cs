@@ -39,4 +39,3 @@ public class SolutionDosaev {
         return true;
     }
 }
-}

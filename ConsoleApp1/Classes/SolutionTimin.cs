@@ -1,7 +1,7 @@
 ﻿namespace Program;
 
 
-public class Timin{
+public class SolutionTimin{
     public int LengthOfLastWord(string s) {
         int i = s.Length - 1;
         

@@ -1,6 +1,6 @@
 namespace Program;
 
-public class Solution3
+public class SolutionRusova
 {
     public class Solution {
         public bool IsValid(string s) {

@@ -1,22 +1,38 @@
-﻿namespace TestProject1;
+﻿using ConsoleApp1.Classes;
 
-public class UnitTestSolutionGorbulya
+namespace ConsoleApp1.Tests;
+
+[TestFixture]
+public class SolutionGorbulyaReverseTests
 {
-
-    public class SolutionGorbulyaTests
+    [Test]
+    [TestCase(123, 321)]
+    [TestCase(-123, -321)]
+    [TestCase(120, 21)]
+    [TestCase(0, 0)]
+    [TestCase(5, 5)]
+    [TestCase(-7, -7)]
+    public void Execute_StandardCases_ReturnsCorrect(int x, int expected)
     {
-        [Test]
-        public void Reverse_Tests()
-        {
-            var solver = new SolutionGorbulya();
-
-            Assert.AreEqual(321, solver.Reverse(123));
-            Assert.AreEqual(-321, solver.Reverse(-123));
-            Assert.AreEqual(21, solver.Reverse(120));
-            Assert.AreEqual(0, solver.Reverse(0));
-            Assert.AreEqual(0, solver.Reverse(1534236469));
-            Assert.AreEqual(0, solver.Reverse(2147483647));
-            Assert.AreEqual(-2143847412, solver.Reverse(-2147483412));
-        }
+        var result = SolutionGorbulya.Reverse.Execute(x);
+        Assert.That(result, Is.EqualTo(expected));
     }
-}    
+
+    [Test]
+    [TestCase(1534236469, 0)]
+    [TestCase(2147483647, 0)]
+    [TestCase(-2147483648, 0)]
+    [TestCase(214748365, 0)]
+    public void Execute_Overflow_ReturnsZero(int x, int expected)
+    {
+        var result = SolutionGorbulya.Reverse.Execute(x);
+        Assert.That(result, Is.EqualTo(expected));
+    }
+
+    [Test]
+    public void Execute_NearBoundary_Works()
+    {
+        Assert.That(SolutionGorbulya.Reverse.Execute(1463847412), Is.EqualTo(2147483641));
+        Assert.That(SolutionGorbulya.Reverse.Execute(-2147483412), Is.EqualTo(-2143847412));
+    }
+}

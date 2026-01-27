@@ -1,6 +1,12 @@
 ﻿namespace Program;
 
-public class SolutionVentereva {
+public class Ventereva: Student {
+    
+    public override void Run()
+    {
+        Console.WriteLine("Ventereva");
+    }
+    
     public string LongestCommonPrefix(string[] strs) {
         // 1. Проверка на пустой входной массив
         if (strs == null || strs.Length == 0) {

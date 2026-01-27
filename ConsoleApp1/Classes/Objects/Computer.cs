@@ -2,7 +2,7 @@
 
 public class Computer : Object
 {
-    public override double Stand()
+    public override int Stand()
     {
         return 0;
     }

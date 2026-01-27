@@ -1,4 +1,5 @@
-public class Solution {
+namespace Program;
+public class SolutionOgorodnov {
     public int[] PlusOne(int[] digits) {
         // Начинаем с последней цифры
         for (int i = digits.Length - 1; i >= 0; i--) {

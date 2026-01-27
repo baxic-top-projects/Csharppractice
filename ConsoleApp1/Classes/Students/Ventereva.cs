@@ -2,9 +2,9 @@
 
 public class Ventereva: Student {
     
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine("Ventereva");
+        return "Ventereva";
     }
     
     public string LongestCommonPrefix(string[] strs) {

@@ -3,8 +3,8 @@
 public  class ClassRoom : Room
 {
     
-    public override void Exist()
+    public override string Exist()
     {
-        Console.WriteLine("bla bla bla");
+        return "bla bla bla";
     }
 }

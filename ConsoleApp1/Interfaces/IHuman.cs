@@ -2,6 +2,6 @@
 
 public interface IHuman
 {
-    public void Run();
+    public string Run();
     
 }

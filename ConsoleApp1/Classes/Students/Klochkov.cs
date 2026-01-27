@@ -1,12 +1,14 @@
+using System.Collections.Generic;
+
 namespace Program;
 
 
 
 public class Klochkov : Student
 {
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine("Klochkov is running...");
+        return "Klochkov is running...";
     }
 
     public string Code(Lang codeLang)
@@ -28,7 +30,7 @@ public class Klochkov : Student
 
     public Klochkov(Lang language)
     {
-        Console.WriteLine(Code(language));
+        Code(language);
     }
     
     public bool IsSymmetric(TreeNode root) {

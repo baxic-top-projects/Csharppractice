@@ -11,6 +11,6 @@ public class testLamp : Lamp
     public void Lamp()
     {
         testLamp gar = new testLamp();
-        gar.Run();
+        gar.Stand();
     }
 }

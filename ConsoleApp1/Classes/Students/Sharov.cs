@@ -13,9 +13,9 @@ public class Sharov : Student
         this.obj1 = obj1;
         this.obj2 = obj2;
     }
-     public override void Run()
+     public override string Run()
     {
-        Console.WriteLine(Glasses);
+        return Glasses;
     }
      
     public int LengthOfLastWord(string s) {

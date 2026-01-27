@@ -2,8 +2,8 @@
 
 public class Corridor : Room
 {
-    public override void Exist()
+    public override string Exist()
     {
-        Console.WriteLine("corridor corridor");
+        return "corridor corridor";
     }
 }

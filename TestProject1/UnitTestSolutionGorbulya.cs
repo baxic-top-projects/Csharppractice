@@ -3,14 +3,13 @@
 public class UnitTestSolutionGorbulya
 {
 
-    [Test]
     public class SolutionGorbulyaTests
     {
         [Test]
         public void Reverse_Tests()
         {
             var solver = new SolutionGorbulya();
-        
+
             Assert.AreEqual(321, solver.Reverse(123));
             Assert.AreEqual(-321, solver.Reverse(-123));
             Assert.AreEqual(21, solver.Reverse(120));
@@ -20,3 +19,4 @@ public class UnitTestSolutionGorbulya
             Assert.AreEqual(-2143847412, solver.Reverse(-2147483412));
         }
     }
+}    

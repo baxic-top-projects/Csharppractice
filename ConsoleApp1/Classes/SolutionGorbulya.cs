@@ -2,8 +2,6 @@
 
 public class SolutionGorbulya
 {
-    
-  
        public class Reverse(int x) 
     {
          int result = 0;
@@ -21,7 +19,6 @@ public class SolutionGorbulya
              result = result * 10 + digit;
          }
         
-         return result;
+         
     }
-  }
 }

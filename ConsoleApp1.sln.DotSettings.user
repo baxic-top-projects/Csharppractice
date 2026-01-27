@@ -34,7 +34,11 @@
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=9e2608b3_002De93f_002D4ece_002Da023_002Dc4f12576484f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="TestSolution2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+<<<<<<< HEAD
+  &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:UnitTestRoom.cs&lt;/ProjectFile&gt;&#xD;
+=======
   &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:Test.Saluden.cs&lt;/ProjectFile&gt;&#xD;
+>>>>>>> 55b3abb64f4e9fcb51ae0795eb44ea42cbe3a348
 &lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b0d36241_002D6637_002D41f5_002D951d_002D34bdf5f707f4/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
@@ -44,9 +48,16 @@
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c5757208_002D0b6b_002D43f2_002Dbb2b_002D36f8aa61ff20/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Test_Pencil #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+<<<<<<< HEAD
+  &lt;Or&gt;&#xD;
+    &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:UnitTestSolution.cs&lt;/ProjectFile&gt;&#xD;
+    &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:UnitTestNizam.cs&lt;/ProjectFile&gt;&#xD;
+  &lt;/Or&gt;&#xD;
+=======
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestProjectMaker.Test&lt;/TestId&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
+>>>>>>> 55b3abb64f4e9fcb51ae0795eb44ea42cbe3a348
 &lt;/SessionState&gt;</s:String>
 </wpf:ResourceDictionary>

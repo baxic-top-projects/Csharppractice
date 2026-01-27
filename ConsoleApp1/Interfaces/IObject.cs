@@ -2,6 +2,6 @@
 
 public interface IObject
 {
-    public double Stand();
+    public int Stand();
     
 }

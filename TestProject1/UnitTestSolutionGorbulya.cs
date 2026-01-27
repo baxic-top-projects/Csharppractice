@@ -1,6 +1,6 @@
-﻿using ConsoleApp1.Classes;
+﻿using Program;
 
-namespace ConsoleApp1.Tests;
+namespace TestProject1;
 
 [TestFixture]
 public class SolutionGorbulyaReverseTests

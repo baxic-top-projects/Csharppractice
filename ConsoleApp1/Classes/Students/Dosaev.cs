@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace Program;
 
 public sealed class Dosaev : Student
@@ -15,9 +17,9 @@ public sealed class Dosaev : Student
         this.obj2 = obj2;
     }
     
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine(Hairnt);
+        return Hairnt;
     }
 
     public int[] TwoSum(int[] nums, int target)

@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+
 namespace Program;
 
 public class Gorbulya : Student
@@ -16,9 +19,9 @@ public class Gorbulya : Student
        this.obj0 = obj0;
        this.obj2 = obj2;
     }
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine(Hairnt);
+        return Hairnt;
     }
     
     public int RomanToInt(string s)
@@ -59,7 +62,6 @@ public class Gorbulya : Student
         }
         catch (Exception e)
         {
-            Console.WriteLine(e.Message);
             return -1; // Возвращаем значение по умолчанию при ошибке
         }
     }

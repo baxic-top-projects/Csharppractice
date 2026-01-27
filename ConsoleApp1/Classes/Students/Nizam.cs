@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+
 namespace Program;
 
 public class Nizam : Student
@@ -7,17 +10,16 @@ public class Nizam : Student
     { 
         Hair = "white";
     }
-    public override void Run()
+    public override string Run()
     {
         try
         {
-           Console.WriteLine("Running");
+           return "Running";
         }
         catch (Exception e)
         {
-            Console.WriteLine(e.Message);
+            return e.Message;
         }
-        Console.WriteLine("Finished");
     }
     
     public int RomanToInt(string s) {

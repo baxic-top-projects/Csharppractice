@@ -1,7 +1,7 @@
 using Program;
 namespace TestProject1;
 
-public class UnitTestNizam
+public class     UnitTestNizam
 {
     
     [Test]

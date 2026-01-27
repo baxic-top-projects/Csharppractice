@@ -1,6 +1,6 @@
 namespace Program;
 
-public class SolutionT {
+public class SolutionTimin {
     public IList<string> GenerateParenthesis(int n) {
         var result = new List<string>();
         Backtrack(result, "", 0, 0, n);

@@ -8,7 +8,7 @@ public class Mango : Object
     public int y { get; private set; }
     public override int Stand()
     {
-        Console.WriteLine(otv);
+        bool otv;
         return 0;
     }
 }

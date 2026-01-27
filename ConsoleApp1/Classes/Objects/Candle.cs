@@ -4,9 +4,8 @@ public class Candle : Object
 {
     public Object obj2 { get; private set; }
     
-    public override double Stand()
+    public override int Stand()
     {
-        Console.WriteLine("Taible Stand");
         return 0;
     }
 

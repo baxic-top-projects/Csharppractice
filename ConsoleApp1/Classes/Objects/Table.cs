@@ -2,7 +2,7 @@
 
 public class Table : Object
 {
-    public override double Stand()
+    public override int Stand()
     {
         Console.WriteLine("Taible Stand");
         return 0;

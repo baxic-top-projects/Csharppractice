@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace Program;
 
 public class Ogorodnov : Student
@@ -7,14 +9,14 @@ public class Ogorodnov : Student
     { 
         Hair = "white";
     }
-    public static void Walk()
+    public static string Walk()
     {
-        Console.WriteLine("walking");
+        return "walking";
     }
     
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine("walking");
+        return "walking";
     }
     public bool IsValid(string s) {
         if (s.Length % 2 != 0) return false;

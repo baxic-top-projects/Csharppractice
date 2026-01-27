@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace Program;
 
 public class Rusova : Student
@@ -15,22 +17,22 @@ public class Rusova : Student
     }
     
     
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine("Running");
+        return "Running";
     }
 
     public string Name = "Vika";
 
-    public void Answer()
+    public string Answer()
     {
         if (this.Name == "Vika")
         {
-            Console.WriteLine("Answearing");
+            return "Answearing";
         }
         else
         {
-            Console.WriteLine("not answer");
+            return "not answer";
         }
     }
     

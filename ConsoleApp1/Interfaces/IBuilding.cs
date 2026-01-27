@@ -2,5 +2,5 @@
 
 public interface IBuilding
 {
-    public void Exist();
+    public string Exist();
 }

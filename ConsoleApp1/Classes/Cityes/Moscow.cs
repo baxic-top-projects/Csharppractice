@@ -1,4 +1,6 @@
-﻿namespace Program;
+﻿using System.Linq;
+
+namespace Program;
 
 public class Moscow
 {

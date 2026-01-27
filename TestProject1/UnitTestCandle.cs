@@ -11,6 +11,6 @@ public class testCandle : Candle
     public void Candle()
     {
         testCandle gar = new testCandle();
-        gar.Run();
+        gar.Candle();
     }
 }

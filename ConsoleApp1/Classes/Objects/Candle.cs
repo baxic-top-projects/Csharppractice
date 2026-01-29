@@ -8,9 +8,4 @@ public class Candle : Object
     {
         return 0;
     }
-
-    public void Run()
-    {
-        Console.WriteLine("going...");
-    }
 }

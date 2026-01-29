@@ -6,12 +6,6 @@ public class Lamp : Object
 
     public override int Stand()
     {
-        Console.WriteLine("Taible Stand");
         return 0;
-    }
-
-    public void Run()
-    {
-        Console.WriteLine("Taible Run");
     }
 }

@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+
 namespace Program;
 
 public class Gorbulya : Student
@@ -16,8 +19,50 @@ public class Gorbulya : Student
        this.obj0 = obj0;
        this.obj2 = obj2;
     }
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine(Hairnt);
+        return Hairnt;
+    }
+    
+    public int RomanToInt(string s)
+    {
+        try
+        {
+            Dictionary<char, int> romanMap = new Dictionary<char, int>
+            {
+                { 'I', 1 },
+                { 'V', 5 },
+                { 'X', 10 },
+                { 'L', 50 },
+                { 'C', 100 },
+                { 'D', 500 },
+                { 'M', 1000 }
+            };
+
+            int total = 0;
+            int prevValue = 0;
+
+            for (int i = s.Length - 1; i >= 0; i--)
+            {
+                int currentValue = romanMap[s[i]];
+
+                if (currentValue < prevValue)
+                {
+                    total -= currentValue;
+                }
+                else
+                {
+                    total += currentValue;
+                }
+
+                prevValue = currentValue;
+            }
+
+            return total;
+        }
+        catch (Exception e)
+        {
+            return -1; // Возвращаем значение по умолчанию при ошибке
+        }
     }
 }   

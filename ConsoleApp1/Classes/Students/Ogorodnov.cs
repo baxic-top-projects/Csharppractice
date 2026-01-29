@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace Program;
 
 public class Ogorodnov : Student
@@ -7,13 +9,35 @@ public class Ogorodnov : Student
     { 
         Hair = "white";
     }
-    public static void Walk()
+    public static string Walk()
     {
-        Console.WriteLine("walking");
+        return "walking";
     }
     
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine("walking");
+        return "walking";
+    }
+    public bool IsValid(string s) {
+        if (s.Length % 2 != 0) return false;
+
+        Stack<char> stack = new Stack<char>();
+
+        foreach (char c in s) {
+            if (c == '(') {
+                stack.Push(')');
+            } else if (c == '{') {
+                stack.Push('}'); 
+            } else if (c == '[') {
+                stack.Push(']');
+            } 
+            else {
+                if (stack.Count == 0 || stack.Pop() != c) {
+                    return false;
+                }
+            }
+        }
+
+        return stack.Count == 0;
     }
 }

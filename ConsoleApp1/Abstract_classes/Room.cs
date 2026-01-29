@@ -2,5 +2,5 @@
 
 public abstract class Room : IBuilding
 {
-    public abstract void Exist();
+    public abstract string Exist();
 }

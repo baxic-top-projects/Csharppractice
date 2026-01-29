@@ -1,6 +1,6 @@
-﻿using ConsoleApp1.Classes;
+﻿using Program;
 
-namespace ConsoleApp1.Tests;
+namespace TestProject1;
 
 [TestFixture]
 public class SolutionGorbulyaReverseTests
@@ -14,7 +14,7 @@ public class SolutionGorbulyaReverseTests
     [TestCase(-7, -7)]
     public void Execute_StandardCases_ReturnsCorrect(int x, int expected)
     {
-        var result = SolutionGorbulya.Reverse.Execute(x);
+        var result = SolutionGorbulya.Execute(x);
         Assert.That(result, Is.EqualTo(expected));
     }
 
@@ -25,14 +25,14 @@ public class SolutionGorbulyaReverseTests
     [TestCase(214748365, 0)]
     public void Execute_Overflow_ReturnsZero(int x, int expected)
     {
-        var result = SolutionGorbulya.Reverse.Execute(x);
+        var result = SolutionGorbulya.Execute(x);
         Assert.That(result, Is.EqualTo(expected));
     }
 
     [Test]
     public void Execute_NearBoundary_Works()
     {
-        Assert.That(SolutionGorbulya.Reverse.Execute(1463847412), Is.EqualTo(2147483641));
-        Assert.That(SolutionGorbulya.Reverse.Execute(-2147483412), Is.EqualTo(-2143847412));
+        Assert.That(SolutionGorbulya.Execute(1463847412), Is.EqualTo(2147483641));
+        Assert.That(SolutionGorbulya.Execute(-2147483412), Is.EqualTo(-2143847412));
     }
 }

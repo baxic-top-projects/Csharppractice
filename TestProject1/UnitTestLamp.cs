@@ -8,7 +8,7 @@ public class testLamp : Lamp
     Lamp obj2 = new();
     
     [Test]
-    public void Lamp()
+    public void Test_Lamp()
     {
         testLamp gar = new testLamp();
         gar.Stand();

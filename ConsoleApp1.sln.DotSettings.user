@@ -23,11 +23,7 @@
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6fe60c31_002D09fe_002D46fc_002Da3b8_002D42f60745612f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Klochkov" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
-  &lt;TestAncestor&gt;&#xD;
-    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test_Klochkov&lt;/TestId&gt;&#xD;
-    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests.Execute_StandardCases_ReturnsCorrect&lt;/TestId&gt;&#xD;
-    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests&lt;/TestId&gt;&#xD;
-  &lt;/TestAncestor&gt;&#xD;
+  &lt;Project Location="C:\Users\StudentApple.TOP.008\Documents\GitHub\Csharppractice\TestProject1" Presentation="&amp;lt;TestProject1&amp;gt;" /&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=7074adec_002D1501_002D4327_002D943c_002Dbf2b94f477a0/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;

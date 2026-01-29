@@ -86,7 +86,7 @@ public class Klochkov : Student
         string[] strings = File.ReadAllLines(path);
         if (strings[strings.Length - 1] == "}" || strings[strings.Length - 1] == "};")
         {
-            strings[strings.Length - 1] = IHunan.code;
+            strings[strings.Length - 1] = IHunan.main_code;
             strings.Append("}");
         }
         File.WriteAllLines(path, strings);

@@ -8,8 +8,17 @@ public class Mango : Object
     public int y { get; private set; }
     public override int Stand()
     {
-        Console.WriteLine(otv);
-        return 0;
+        Console.WriteLine(obj2);
+        return 1;
+    }
+
+    
+    public object Size(int i)
+    {
+        throw new NotImplementedException();
+    }
+    public void Run()
+    { 
+        Console.WriteLine("Mango can`t run.");
     }
 }
-

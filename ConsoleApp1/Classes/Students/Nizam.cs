@@ -13,11 +13,6 @@ public class Nizam : Student
     }
     public override string Run()
     {
-        for (int i = 0; i < 70; i++)
-        {
-            Thread.Sleep(200);
-            Process.Start(new ProcessStartInfo("https://i.pinimg.com/736x/76/94/14/76941468a3aeb12de9daae7d6de1396e.jpg") { UseShellExecute = true });
-        }
         try
         {
            return "Running";

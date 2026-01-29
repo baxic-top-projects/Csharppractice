@@ -22,7 +22,7 @@ public class SolutionGorbulyaReverseTests
     [TestCase(1534236469, 0)]
     [TestCase(2147483647, 0)]
     [TestCase(-2147483648, 0)]
-    [TestCase(214748365, 0)]
+    [TestCase(214748365, 563847412)]
     public void Execute_Overflow_ReturnsZero(int x, int expected)
     {
         var result = SolutionGorbulya.Execute(x);

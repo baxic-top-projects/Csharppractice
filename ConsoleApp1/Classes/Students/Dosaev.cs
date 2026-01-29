@@ -5,7 +5,7 @@ namespace Program;
 public sealed class Dosaev : Student
 {
     public string Hairnt { get; private set; }
-    
+
     public Object obj0 { get; private set; }
     public Object obj1 { get; private set; }
     public Object obj2 { get; private set; }
@@ -16,7 +16,7 @@ public sealed class Dosaev : Student
         this.obj1 = obj1;
         this.obj2 = obj2;
     }
-    
+
     public override string Run()
     {
         return Hairnt;
@@ -49,7 +49,21 @@ public sealed class Dosaev : Student
         }
 
         // По условию всегда есть решение, поэтому сюда не попадём
-        
+
         return new int[0];
+    }
+
+    public bool IsValid(string s)
+    {
+        // Стек для хранения открывающих скобок
+        Stack<char> stack = new Stack<char>();
+
+        // Словарь для сопоставления закрывающих и открывающих скобок
+        Dictionary<char, char> bracketPairs = new Dictionary<char, char>
+        {
+            { ')', '(' },
+            { ']', '[' },
+            { '}', '{' }
+        };
     }
 }

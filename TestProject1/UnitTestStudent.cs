@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using Program;
 namespace TestProject1;
 
@@ -24,8 +25,8 @@ public class Students
     [Test]
     public void Test_Rusova()
     {
-        Student gar = new Rusova(this.obj0, this.obj1, this.obj2);
-        gar.Run();
+        Rusova gar = new Rusova(this.obj0, this.obj1, this.obj2);
+        Assert.AreEqual(false, gar.IsValid("fgd"));
     }
     
     [Test]

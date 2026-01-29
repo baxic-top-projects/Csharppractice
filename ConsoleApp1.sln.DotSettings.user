@@ -7,11 +7,17 @@
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Klochkov&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
-	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6fe60c31_002D09fe_002D46fc_002Da3b8_002D42f60745612f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Klochkov" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6fe60c31_002D09fe_002D46fc_002Da3b8_002D42f60745612f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Klochkov" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test_Klochkov&lt;/TestId&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests.Execute_StandardCases_ReturnsCorrect&lt;/TestId&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::Program.Tests.SolutionGorbulyaReverseTests&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c7c8b72b_002Da847_002D462c_002Dac59_002Dd3991e674a7c/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="SolutionGorbulyaReverseTests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::Program.Tests.SolutionGorbulyaReverseTests&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	

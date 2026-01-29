@@ -8,9 +8,9 @@ public class Zelenov : Student
         this.obj0 = obj0;
         this.obj1 = obj1;
     }
-    public override void Run()
+    public override string Run()
     {
-        Console.WriteLine("Running");
+        return "jj";
     }
     public string Name = "Georg";
     public void Answer()

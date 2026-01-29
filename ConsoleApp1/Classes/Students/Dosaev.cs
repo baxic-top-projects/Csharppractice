@@ -52,18 +52,4 @@ public sealed class Dosaev : Student
 
         return new int[0];
     }
-
-    public bool IsValid(string s)
-    {
-        // Стек для хранения открывающих скобок
-        Stack<char> stack = new Stack<char>();
-
-        // Словарь для сопоставления закрывающих и открывающих скобок
-        Dictionary<char, char> bracketPairs = new Dictionary<char, char>
-        {
-            { ')', '(' },
-            { ']', '[' },
-            { '}', '{' }
-        };
-    }
 }

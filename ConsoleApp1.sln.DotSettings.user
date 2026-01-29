@@ -2,8 +2,22 @@
 	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AAssert_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2025_002E2_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003Fd6eacc30f73c491c94ae7625a65c78ac77a00_003Fdf_003Fe2e95b33_003FAssert_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
 	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AReflect_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2025_002E2_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003Fd6eacc30f73c491c94ae7625a65c78ac77a00_003F1b_003F37d5a6c0_003FReflect_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
 	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AThrowHelper_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2025_002E2_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003F8f779d9303604d539517de15b58c8ecbc90908_003F5b_003F6f263a10_003FThrowHelper_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+<<<<<<< HEAD
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b6bebc80_002D09cf_002D41d9_002D810e_002D0d1300e37e45/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="All tests from UnitTesnOgorodnov.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:UnitTesnOgorodnov.cs&lt;/ProjectFile&gt;&#xD;
+=======
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=64af563f_002Dedb3_002D4ba6_002Da545_002D12d4cad46c04/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Klochkov #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Klochkov&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6fe60c31_002D09fe_002D46fc_002Da3b8_002D42f60745612f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Klochkov" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test_Klochkov&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests.Execute_StandardCases_ReturnsCorrect&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+>>>>>>> 2025b4db4688e47338c6695c135e6987eb9206ef
 &lt;/SessionState&gt;</s:String>
 	
 	

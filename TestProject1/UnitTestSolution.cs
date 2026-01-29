@@ -6,11 +6,9 @@ namespace TestProject1;
 public class UnitTestSolution   
 {
     [Test]
-    public void Klochkov()
+    public void Test_Klochkov()
     {
         SolutionKlochkov klochkov = new SolutionKlochkov();
-        Console.WriteLine(klochkov.IntToRoman(4));
-        Console.WriteLine(klochkov.IntToRoman(101));
-        Console.WriteLine(klochkov.IntToRoman(12));
+        Assert.AreEqual("IV",klochkov.IntToRoman(4));
     }
 }

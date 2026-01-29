@@ -22,6 +22,7 @@ public class Rusova : Student
         return "Running";
     }
 
+
     public string Name = "Vika";
 
     public string Answer()

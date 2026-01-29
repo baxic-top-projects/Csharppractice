@@ -1,3 +1,6 @@
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net;
 namespace Program;
 
 public class Sharov : Student

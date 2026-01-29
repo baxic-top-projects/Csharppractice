@@ -10,5 +10,6 @@ public class UnitTestSolution
     {
         SolutionKlochkov klochkov = new SolutionKlochkov();
         Assert.AreEqual("IV",klochkov.IntToRoman(4));
+        Klochkov kl =  new Klochkov();
     }
 }

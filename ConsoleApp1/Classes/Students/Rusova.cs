@@ -1,5 +1,6 @@
 using System.Collections.Generic;
-
+using System.Diagnostics;
+using System.Net;
 namespace Program;
 
 public class Rusova : Student
@@ -21,6 +22,7 @@ public class Rusova : Student
     {
         return "Running";
     }
+
 
     public string Name = "Vika";
 

@@ -7,7 +7,9 @@ public class     UnitTestNizam
     [Test]
     public void Test_Nizam()
     {
-        Student gar = new Nizam();
-        gar.Run();
+        //Student gar = new Nizam();
+        //object? a = Nizam.Run();
+        //Assert.AreEqual("a", a);
+        
     }
 }

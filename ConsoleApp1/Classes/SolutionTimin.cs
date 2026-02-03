@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 
+namespace  Program;
+
 public class SolutionTimin {
     public bool IsHappy(int n) {
         

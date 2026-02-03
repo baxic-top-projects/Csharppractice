@@ -1,3 +1,5 @@
+namespace Program;
+
 public class Solution {
     public int MyAtoi(string s) {
         int i = 0;

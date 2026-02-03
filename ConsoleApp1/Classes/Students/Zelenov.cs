@@ -14,7 +14,7 @@ public class Zelenov : Student
     }
     public string Name = "Georg";
 
-    public Zelenov(string s)
+    public Zelenov(string s)    
     {
         throw new NotImplementedException();
     }

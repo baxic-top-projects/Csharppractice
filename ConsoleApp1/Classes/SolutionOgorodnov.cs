@@ -1,5 +1,7 @@
-public class Solution {
-    public double MyPow(double x, int n) {
+public class Solution 
+{
+    public double MyPow(double x, int n) 
+    {
         // Базовый случай: любое число в степени 0 равно 1
         if (n == 0) return 1.0;
         
@@ -8,7 +10,8 @@ public class Solution {
         long power = n;
         
         // Если степень отрицательная, вычисляем обратную величину
-        if (power < 0) {
+        if (power < 0) 
+        {
             x = 1 / x;
             power = -power;
         }
@@ -17,9 +20,11 @@ public class Solution {
         double currentProduct = x;
         
         // Используем метод бинарного возведения в степень
-        while (power > 0) {
+        while (power > 0)
+        {
             // Если текущий бит степени равен 1, умножаем результат
-            if ((power & 1) == 1) {
+            if ((power & 1) == 1) 
+            {
                 result *= currentProduct;
             }
             

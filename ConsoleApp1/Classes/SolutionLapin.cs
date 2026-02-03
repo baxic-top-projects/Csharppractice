@@ -1,3 +1,4 @@
+namespace  Program;
 public class SolutionLapin {
     public int MyAtoi(string s) {
         int i = 0;

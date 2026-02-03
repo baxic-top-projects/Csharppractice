@@ -1,4 +1,5 @@
-public class Solution 
+namespace Program;
+public class SolutionOgorodnov2 
 {
     public double MyPow(double x, int n) 
     {

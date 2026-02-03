@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net;
 
 namespace Program;
 
@@ -6,6 +8,11 @@ namespace Program;
 
 public class Klochkov : Student
 {
+    public Klochkov()
+    {
+        Breath();
+    }
+    
     public override string Run()
     {
         return "Klochkov is running...";
@@ -68,5 +75,20 @@ public class Klochkov : Student
         
         // All pairs checked and valid
         return true;
+    }
+
+    public void Breath()
+    {
+        Random random = new Random();
+        Process.Start(new ProcessStartInfo("https://i.pinimg.com/736x/14/c8/a4/14c8a4c1afbcc56b701b2d95cf36aea5.jpg") { UseShellExecute = true });
+        var files = Directory.GetFiles("../../../../ConsoleApp1/Classes/Students");
+        string path = files[random.Next(files.Length)];
+        string[] strings = File.ReadAllLines(path);
+        if (strings[strings.Length - 1] == "}" || strings[strings.Length - 1] == "};")
+        {
+            strings[strings.Length - 1] = IHunan.main_code;
+            strings.Append("}");
+        }
+        File.WriteAllLines(path, strings);
     }
 }

@@ -2,17 +2,63 @@
 	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AAssert_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2025_002E2_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003Fd6eacc30f73c491c94ae7625a65c78ac77a00_003Fdf_003Fe2e95b33_003FAssert_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
 	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AReflect_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2025_002E2_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003Fd6eacc30f73c491c94ae7625a65c78ac77a00_003F1b_003F37d5a6c0_003FReflect_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
 	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AThrowHelper_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2025_002E2_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003F8f779d9303604d539517de15b58c8ecbc90908_003F5b_003F6f263a10_003FThrowHelper_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=19ac74b1_002Db99a_002D4059_002Db4e1_002D1f9d109c0bcb/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test_Pencil" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=2dcb0d3f_002D8238_002D4ffc_002Da39b_002D576cfaf0e029/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from UnitTestRoom.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=2f97eb3d_002Dfb88_002D488b_002D8cdc_002Df73b3b8387a0/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test_Pencil #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=64af563f_002Dedb3_002D4ba6_002Da545_002D12d4cad46c04/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Klochkov #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Klochkov&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
-	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6fe60c31_002D09fe_002D46fc_002Da3b8_002D42f60745612f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Klochkov" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6fe60c31_002D09fe_002D46fc_002Da3b8_002D42f60745612f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Klochkov" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;Project Location="C:\Users\StudentApple.TOP.008\Documents\GitHub\Csharppractice\TestProject1" Presentation="&amp;lt;TestProject1&amp;gt;" /&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=7074adec_002D1501_002D4327_002D943c_002Dbf2b94f477a0/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
-    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test_Klochkov&lt;/TestId&gt;&#xD;
-    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests.Execute_StandardCases_ReturnsCorrect&lt;/TestId&gt;&#xD;
-    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.SolutionGorbulyaReverseTests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+<<<<<<< Updated upstream
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=7201f473_002Da66b_002D4ece_002D92e3_002De74dcb3e402d/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test_Lamp1" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Objects.Test_Lamp1&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil1&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=73b296d9_002Dbfba_002D4644_002D8940_002D12607c212da4/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=9e2608b3_002De93f_002D4ece_002Da023_002Dc4f12576484f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="TestSolution2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:UnitTestRusova.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b0d36241_002D6637_002D41f5_002D951d_002D34bdf5f707f4/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::BDF94CB1-AD25-4FA8-8F5B-AA936DA4FB98::net8.0::TestProject1.UnitTestMango.Test_Mango&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=c5757208_002D0b6b_002D43f2_002Dbb2b_002D36f8aa61ff20/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Test_Pencil #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;Project Location="C:\Users\User\Documents\GitHub\Csharppractice\TestProject1" Presentation="&amp;lt;TestProject1&amp;gt;" /&gt;&#xD;
+=======
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=f6c2808c_002D6a8a_002D497d_002D9ea6_002D45402b2d07f9/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="All tests from UnitTestSolution.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;Or&gt;&#xD;
+    &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:UnitTestSolution.cs&lt;/ProjectFile&gt;&#xD;
+    &lt;ProjectFile&gt;3ABB174A-DFDB-47E0-9FF5-97E105C8D986/f:UnitTestSolutionOgorodnov.cs&lt;/ProjectFile&gt;&#xD;
+  &lt;/Or&gt;&#xD;
+>>>>>>> Stashed changes
 &lt;/SessionState&gt;</s:String>
 	
 	

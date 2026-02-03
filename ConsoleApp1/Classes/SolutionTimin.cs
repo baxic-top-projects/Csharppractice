@@ -1,27 +1,29 @@
-namespace Program;
+using System;
+using System.Collections.Generic;
+
+namespace  Program;
 
 public class SolutionTimin {
-    public IList<string> GenerateParenthesis(int n) {
-        var result = new List<string>();
-        Backtrack(result, "", 0, 0, n);
-        return result;
+    public bool IsHappy(int n) {
+        
+        HashSet<int> seen = new HashSet<int>();
+        
+        while (n != 1 && !seen.Contains(n)) {
+            seen.Add(n); 
+            n = GetNext(n); 
+        }
+        
+        return n == 1;
     }
-
-    private void Backtrack(List<string> result, string current, int open, int close, int max) {
-       
-        if (current.Length == max * 2) {
-            result.Add(current);
-            return;
+    
+    
+    private int GetNext(int n) {
+        int sum = 0;
+        while (n > 0) {
+            int digit = n % 10; 
+            sum += digit * digit;
+            n /= 10; 
         }
-
-        
-        if (open < max) {
-            Backtrack(result, current + "(", open + 1, close, max);
-        }
-
-        
-        if (close < open) {
-            Backtrack(result, current + ")", open, close + 1, max);
-        }
+        return sum;
     }
 }

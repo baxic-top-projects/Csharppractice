@@ -1,7 +1,6 @@
-using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-
+using System.Net;
 namespace Program;
 
 public class Nizam : Student

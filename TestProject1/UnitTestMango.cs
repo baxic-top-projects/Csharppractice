@@ -4,15 +4,19 @@ namespace TestProject1;
 
 public class UnitTestMango : Mango
 {
-    public override int Stand()
+    [Test]
+    public void Test_Mango()
     {
-        if (y != null)
-            return x;
-        else 
-            return y;
+        Mango frukt =  new Mango();
+        var frut = frukt.Size(9);
+        Assert.AreEqual(true, frut);
     }
+
+    [Test]
+    public void Test_Runner()
+    {
+        Mango frukt = new Mango();
+        frukt.Run();
+    }
+    
 }
-
-
-
-

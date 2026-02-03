@@ -1,18 +1,41 @@
 namespace Program;
-public class SolutionOgorodnov {
-    public int[] PlusOne(int[] digits) {
-        // Начинаем с последней цифры
-        for (int i = digits.Length - 1; i >= 0; i--) {
-            if (digits[i] < 9) {
-                digits[i]++;
-                return digits;
-            }
-            digits[i] = 0;
+public class SolutionOgorodnov2 
+{
+    public double MyPow(double x, int n) 
+    {
+        // Базовый случай: любое число в степени 0 равно 1
+        if (n == 0) return 1.0;
+        
+        // Обрабатываем случай, когда n может быть минимальным int,
+        // так как -n может вызвать переполнение
+        long power = n;
+        
+        // Если степень отрицательная, вычисляем обратную величину
+        if (power < 0) 
+        {
+            x = 1 / x;
+            power = -power;
         }
         
-        // Все цифры были 9
-        int[] newDigits = new int[digits.Length + 1];
-        newDigits[0] = 1;
-        return newDigits;
+        double result = 1.0;
+        double currentProduct = x;
+        
+        // Используем метод бинарного возведения в степень
+        while (power > 0)
+        {
+            // Если текущий бит степени равен 1, умножаем результат
+            if ((power & 1) == 1) 
+            {
+                result *= currentProduct;
+            }
+            
+            // Возводим currentProduct в квадрат
+            currentProduct *= currentProduct;
+            
+            // Сдвигаем биты степени вправо
+            power >>= 1;
+        }
+        
+        return result;
     }
 }

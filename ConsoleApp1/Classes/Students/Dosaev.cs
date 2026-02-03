@@ -1,5 +1,6 @@
 using System.Collections.Generic;
-
+using System.Diagnostics;
+using System.Net;
 namespace Program;
 
 public sealed class Dosaev : Student

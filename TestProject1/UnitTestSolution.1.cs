@@ -1,7 +1,7 @@
-
+using Program;
 public class SolutionTests
 {
-    private Solution solution = new Solution();
+    private Yurta_Kazakha solution = new Yurta_Kazakha();
 
 
     private ListNode CreateLinkedList(IEnumerable<int> values)

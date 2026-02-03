@@ -2,7 +2,7 @@ using Program;
 
 namespace TestProject1;
 
-public class UnitTestMango
+public class UnitTestMango : Mango
 {
     [Test]
     public void Test_Mango()

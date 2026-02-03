@@ -1,9 +1,9 @@
 namespace Program;
 public class Zelenov : Student
 {
-    public Object obj0 { get; private set; }
+    public string obj0 { get; private set; }
     public Object obj1 { get; private set; }
-    public Zelenov(Object obj0, Object obj1)
+    public Zelenov(string obj0, Object obj1)
     {
         this.obj0 = obj0;
         this.obj1 = obj1;
@@ -13,6 +13,12 @@ public class Zelenov : Student
         return "jj";
     }
     public string Name = "Georg";
+
+    public Zelenov(string s)
+    {
+        throw new NotImplementedException();
+    }
+
     public void Answer()
     {
         if (this.Name == "Georg")

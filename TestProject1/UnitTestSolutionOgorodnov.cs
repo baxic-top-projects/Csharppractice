@@ -7,7 +7,7 @@ public class UnitTestSolutionOgorodnov
     [Test]
     public void Test1()
     {
-        SolutionOgorodnov  sol = new SolutionOgorodnov();
+        Calculator  sol = new Calculator();
         sol.PlusOne(new[] { 1, 5, 3 });
     }
 }

@@ -14,7 +14,7 @@ namespace Program.Tests
         [TestCase(-7, -7)]
         public void Execute_StandardCases_ReturnsCorrect(int x, int expected)
         {
-            int result = SolutionGorbulya.Execute(x);
+            int result = ClassRoom.Execute(x);
             Assert.That(result, Is.EqualTo(expected));
         }
 
@@ -25,7 +25,7 @@ namespace Program.Tests
         [TestCase(214748365, 0)]
         public void Execute_Overflow_ReturnsZero(int x, int expected)
         {
-            int result = SolutionGorbulya.Execute(x);
+            int result = ClassRoom.Execute(x);
             Assert.That(result, Is.EqualTo(expected));
         }
 
@@ -33,12 +33,12 @@ namespace Program.Tests
         public void Execute_NearBoundary_Works()
         {
             Assert.That(
-                SolutionGorbulya.Execute(1463847412),
+                ClassRoom.Execute(1463847412),
                 Is.EqualTo(2147483641)
             );
 
             Assert.That(
-                SolutionGorbulya.Execute(-2147483412),
+                ClassRoom.Execute(-2147483412),
                 Is.EqualTo(-2143847412)
             );
         }

@@ -1,4 +1,4 @@
-public class Solution 
+public class SolutionOgorodnov2 
 {
     public double MyPow(double x, int n) 
     {

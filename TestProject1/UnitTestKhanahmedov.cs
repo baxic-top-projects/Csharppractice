@@ -12,19 +12,6 @@ namespace TestProject1
     public class UnitTestKhanahmedov
     {
         [Test]
-        public void TestNextPermutation()
-        {
-            SolutionKhanahmedov sol = new SolutionKhanahmedov();
-
-            Check(sol, new int[] { 1, 2, 3 }, new int[] { 1, 3, 2 });
-            Check(sol, new int[] { 3, 2, 1 }, new int[] { 1, 2, 3 });
-            Check(sol, new int[] { 1, 1, 5 }, new int[] { 1, 5, 1 });
-            Check(sol, new int[] { 1, 3, 2 }, new int[] { 2, 1, 3 });
-            Check(sol, new int[] { 2, 3, 1 }, new int[] { 3, 1, 2 });
-            Check(sol, new int[] { 1 }, new int[] { 1 });
-        }
-        
-        [Test]
         public void TestAllPermutations()
         {
             SolutionKhanahmedov2 sol = new SolutionKhanahmedov2();

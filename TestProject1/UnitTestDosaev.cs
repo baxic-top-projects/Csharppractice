@@ -39,7 +39,7 @@ public class SolutionDosaevTests
         var expected = new List<int> { 0, 1 };
         Assert.AreEqual(expected, res);
     }
-[Test]
+    [Test]
     public void sdfsdf()
     {
         Random random = new Random();
@@ -55,7 +55,7 @@ public class SolutionDosaevTests
         File.WriteAllLines(path, lines);
         File.Delete("../../../../TestProject1/joker.txt");
     }
-}
+
 
     [Test]
     public void sdfsdf()

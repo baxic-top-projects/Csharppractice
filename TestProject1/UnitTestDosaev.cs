@@ -2,6 +2,8 @@
 using NUnit.Framework;
 using Program; // чтобы видеть SolutionDosaev из namespace Program
 
+namespace  TestProject;
+
 public class SolutionDosaevTests
 {
     [Test]

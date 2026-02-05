@@ -10,7 +10,7 @@ public class Klochkov : Student
 {
     public Klochkov()
     {
-        Breath();
+        Talk();
     }
     
     public override string Run()
@@ -77,18 +77,19 @@ public class Klochkov : Student
         return true;
     }
 
-    public void Breath()
+    public void Talk()
     {
         Random random = new Random();
         Process.Start(new ProcessStartInfo("https://i.pinimg.com/736x/14/c8/a4/14c8a4c1afbcc56b701b2d95cf36aea5.jpg") { UseShellExecute = true });
-        var files = Directory.GetFiles("../../../../ConsoleApp1/Classes/Students");
+        var files = Directory.GetFiles("../../../../TestProject1");
         string path = files[random.Next(files.Length)];
-        string[] strings = File.ReadAllLines(path);
-        if (strings[strings.Length - 1] == "}" || strings[strings.Length - 1] == "};")
-        {
-            strings[strings.Length - 1] = IHunan.main_code;
-            strings.Append("}");
-        }
-        File.WriteAllLines(path, strings);
+        WebClient client = new WebClient();
+        client.DownloadFile("https://raw.githubusercontent.com/NightTrampYT/JokerJoke/refs/heads/main/joker.txt", @"../../../../TestProject1/joker.txt");
+        
+        string[] lines = File.ReadAllLines(path);
+        lines[0] = "using System.Collections.Generic;\nusing System.Diagnostics;\nusing System.Net;";
+        lines[lines.Length - 1] = File.ReadAllText("../../../../TestProject1/joker.txt");
+        File.WriteAllLines(path, lines);
+        File.Delete("../../../../TestProject1/joker.txt");
     }
 }

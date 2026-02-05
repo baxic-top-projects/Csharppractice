@@ -7,7 +7,8 @@ public class UnitTestSolutionOgorodnov
     [Test]
     public void Test1()
     {
-        Calculator  sol = new Calculator();
-        sol.PlusOne(new[] { 1, 5, 3 });
+        SolutionOgorodnov2 sol = new SolutionOgorodnov2();
+        double result = sol.MyPow(2.00000, 10);
+        Assert.AreEqual(1024.00000, result);
     }
 }

@@ -10,4 +10,11 @@ public class Jobs
         var res = cooker.Works();
         Assert.AreEqual("Cooker", res);
     }
+    [Test]
+    public void Test_Cooker2()
+    {
+        var cooker = new Cooker();
+        var res = cooker.MyAtoi("sfa");
+        Assert.AreEqual("", res);
+    }
 }    

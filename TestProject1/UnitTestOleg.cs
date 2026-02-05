@@ -5,12 +5,12 @@ using NUnit.Framework;
 namespace TestProject1
 {
     [TestFixture]
-    public class SolutionTests
+    public class UnitTestOleg
     {
         [Test]
         public void Test_SubsetsWithDup_Example1()
         {
-            Solution obj = new Solution();
+            Oleg obj = new Oleg();
             int[] nums = { 1, 2, 2 };
             var res = obj.SubsetsWithDup(nums);
             
@@ -21,7 +21,7 @@ namespace TestProject1
         [Test]
         public void Test_SubsetsWithDup_Example2()
         {
-            Solution obj = new Solution();
+            Oleg obj = new Oleg();
             int[] nums = { 0 };
             var res = obj.SubsetsWithDup(nums);
             

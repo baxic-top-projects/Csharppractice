@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
+namespace Program;
 public class Oleg {
     public IList<IList<int>> SubsetsWithDup(int[] nums) {
         IList<IList<int>> result = new List<IList<int>>();

@@ -1,3 +1,4 @@
+using Program;
 namespace TestProject1;
 
 public class UnitTestTreeNode
@@ -5,7 +6,6 @@ public class UnitTestTreeNode
     [Test]
     public void Test_ConvertBST()
     {
-        Solution solution = new Solution();
         TreeNode root = new TreeNode(4);
         root.left = new TreeNode(1);
         root.right = new TreeNode(6);

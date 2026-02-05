@@ -8,7 +8,7 @@ public class SolutionDosaevTests
     public void Test_GrayCode_n2()
     {
         // Arrange
-        var solver = new SolutionDosaev();
+        var solver = new Pen("plastc", 2, 3);
 
         // Act
         var res = solver.GrayCode(2);
@@ -22,7 +22,7 @@ public class SolutionDosaevTests
     public void Test_GrayCode_n1()
     {
         // Arrange
-        var solver = new SolutionDosaev();
+        var solver = new Pen("plastc", 2, 3);
 
         // Act
         var res = solver.GrayCode(1);

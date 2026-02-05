@@ -5,15 +5,13 @@ namespace TestProject1;
 public class UnitTestSolutionRusova
 {
     [Test]
-    public void Test_ConvertBST()
+    public void MyAtoi_ShouldHandleAllExamples()
     {
-        SolutionRusova root = new SolutionRusova(41);
-        root.right = new SolutionRusova(64);
-        root.left.left = new SolutionRusova(0);
-        root.left.right = new SolutionRusova(209);
-        root.right.left = new SolutionRusova(85);
-        root.right.right = new SolutionRusova(764);
-        root.left.right.right = new SolutionRusova(32);
-        root.right.right.right = new SolutionRusova(86);
+        var vika = new Vika();
+        Assert.AreEqual(42, vika.MyAtoi("42"));
+        Assert.AreEqual(-42, vika.MyAtoi(" vi-042"));
+        Assert.AreEqual(1337, vika.MyAtoi("1337c0d3"));
+        Assert.AreEqual(0, vika.MyAtoi("0-1"));
+        Assert.AreEqual(0, vika.MyAtoi("words and 987"));
     }
 }

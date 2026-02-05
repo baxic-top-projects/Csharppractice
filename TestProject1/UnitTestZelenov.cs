@@ -1,18 +1,13 @@
 using Program;
-using Object = Program.Object;
-
 namespace TestProject1;
-
 public class UnitTestZelenov
 {
     [Test]
     public void ConstructorShouldInitializeProperties()
     {
         var obj0 = "test0";
-        
         var student = new Zelenov(obj0);
         Assert.AreEqual(obj0, student.obj0);
-       
     }
     [Test]
     public void RunShouldReturnExpectedString()

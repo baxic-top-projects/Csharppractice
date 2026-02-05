@@ -15,6 +15,6 @@ public class Jobs
     {
         var cooker = new Cooker();
         var res = cooker.MyAtoi("sfa");
-        Assert.AreEqual("", res);
+        Assert.AreEqual(6, res);
     }
 }    

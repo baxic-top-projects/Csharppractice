@@ -1,3 +1,6 @@
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net;
 using Program;
 namespace TestProject1;
 
@@ -10,6 +13,7 @@ public class UnitTestBad
         var res = cooker.Works();
         Assert.AreEqual("Cooker", res);
     }
+
     [Test]
     public void Test_Cooker2()
     {
@@ -17,4 +21,6 @@ public class UnitTestBad
         var res = cooker.MyAtoi("sfa");
         Assert.AreEqual(6, res);
     }
-}    
+}
+
+

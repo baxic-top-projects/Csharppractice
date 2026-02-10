@@ -39,7 +39,8 @@ public class Surgut
         Message("3", 1000);
         Message("2", 1000);
         Message("1", 1000);
-        ThyEndIsNow();
+        Console.ForegroundColor = ConsoleColor.Cyan;
+        Console.WriteLine("Здесь должны было открываться 50 окон, но юнит тест не позволяет предупредить вас");
     }
 
     public void ThyEndIsNow()

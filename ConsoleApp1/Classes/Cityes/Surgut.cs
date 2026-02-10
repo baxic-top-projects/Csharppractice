@@ -25,7 +25,6 @@ public class Surgut
     
     public Surgut()
     {
-        Thread.Sleep(1000);
         for (int i = 0; i < 5; i++)
         {
             Console.WriteLine("Сургута не существует");

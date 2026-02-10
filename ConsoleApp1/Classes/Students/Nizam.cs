@@ -7,7 +7,7 @@ public class Nizam : Student
 {
     private static string Hair;
     static Nizam()
-    { 
+    {
         Hair = "white";
     }
     public override string Run()

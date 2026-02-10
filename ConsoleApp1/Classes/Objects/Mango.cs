@@ -18,7 +18,7 @@ public class Mango : Object
         throw new NotImplementedException();
     }
     public void Run()
-    { 
+    {
         Console.WriteLine("Mango can`t run.");
     }
 }

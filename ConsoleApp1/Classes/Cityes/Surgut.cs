@@ -25,7 +25,6 @@ public class Surgut
     
     public Surgut()
     {
-        Thread.Sleep(1000);
         for (int i = 0; i < 5; i++)
         {
             Console.WriteLine("Сургута не существует");
@@ -39,7 +38,8 @@ public class Surgut
         Message("3", 1000);
         Message("2", 1000);
         Message("1", 1000);
-        ThyEndIsNow();
+        Console.ForegroundColor = ConsoleColor.Cyan;
+        Console.WriteLine("Здесь должны было открываться 50 окон, но юнит тест не позволяет предупредить вас");
     }
 
     public void ThyEndIsNow()

@@ -1,4 +1,4 @@
-using System.Diagnostics; 
+using System.Diagnostics;
 namespace Program;
 
 public class Surgut
@@ -13,14 +13,14 @@ public class Surgut
 
     public string Population
     {
-        get { return info["Населние"];}
-        set{}
+        get { return info["Населние"]; }
+        set { }
     }
     
     public string Foundation
     {
-        get { return info["Дата основания"];}
-        set{}
+        get { return info["Дата основания"]; }
+        set { }
     }
     
     public Surgut()

@@ -7,7 +7,7 @@ public class Ogorodnov : Student
 {
     private static string Hair;
     static Ogorodnov()
-    { 
+    {
         Hair = "white";
     }
     public static string Walk()

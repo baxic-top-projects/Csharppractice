@@ -8,7 +8,9 @@ public class SeloMolochnoe
     public double Ploshad { get; set; }
 
     // Конструкторы
-    public SeloMolochnoe() { }
+    public SeloMolochnoe()
+    {
+    }
 
     public SeloMolochnoe(string nazvanie, int naselenie, double ploshad)
     {

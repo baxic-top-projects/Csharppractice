@@ -19,27 +19,31 @@ public class Penza
         return -1;
     }
     
-    public IList<string> GenerateCityRoads(int intersections) {
+    public IList<string> GenerateCityRoads(int intersections)
+    {
         var result = new List<string>();
         GenerateRoadPatterns(result, "", 0, 0, intersections);
         return result;
     }
 
-    private void GenerateRoadPatterns(List<string> result, string pattern, 
-                                     int northRoads, int southRoads, int total) {
-       
-        if (pattern.Length == total * 2) {
+    private void GenerateRoadPatterns(List<string> result, string pattern,
+                                     int northRoads, int southRoads, int total)
+    {
+        if (pattern.Length == total * 2)
+        {
             result.Add(pattern);
             return;
         }
 
         // Добавляем северное направление (N)
-        if (northRoads < total) {
+        if (northRoads < total)
+        {
             GenerateRoadPatterns(result, pattern + "N", northRoads + 1, southRoads, total);
         }
 
         // Добавляем южное направление (S), если есть северные дороги для соединения
-        if (southRoads < northRoads) {
+        if (southRoads < northRoads)
+        {
             GenerateRoadPatterns(result, pattern + "S", northRoads, southRoads + 1, total);
         }
     }

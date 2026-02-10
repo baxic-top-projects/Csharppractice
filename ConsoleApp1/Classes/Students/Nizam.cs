@@ -22,7 +22,8 @@ public class Nizam : Student
         }
     }
     
-    public int RomanToInt(string s) {
+    public int RomanToInt(string s)
+    {
         // Словарь для соответствия символов значениям
         Dictionary<char, int> roman = new Dictionary<char, int>
         {
@@ -54,26 +55,26 @@ public class Nizam : Student
         return total;
     }
     
-    public IList<IList<int>> FourSum(int[] nums, int target) {
+    public IList<IList<int>> FourSum(int[] nums, int target)
+    {
         IList<IList<int>> result = new List<IList<int>>();
-        
+
         Array.Sort(nums);
-        
+
         int n = nums.Length;
-        
+
         if (n < 4) return result;
 
-        for (int i = 0; i < n - 3; i++) {
-            
+        for (int i = 0; i < n - 3; i++)
+        {
             if (i > 0 && nums[i] == nums[i - 1]) continue;
-            
 
             if ((long)nums[i] + nums[i + 1] + nums[i + 2] + nums[i + 3] > target) break;
-            
+
             if ((long)nums[i] + nums[n - 1] + nums[n - 2] + nums[n - 3] < target) continue;
 
-            for (int j = i + 1; j < n - 2; j++) {
-                
+            for (int j = i + 1; j < n - 2; j++)
+            {
                 if (j > i + 1 && nums[j] == nums[j - 1]) continue;
 
                 if ((long)nums[i] + nums[j] + nums[j + 1] + nums[j + 2] > target) break;
@@ -82,28 +83,32 @@ public class Nizam : Student
                 int left = j + 1;
                 int right = n - 1;
 
-                while (left < right) {
+                while (left < right)
+                {
                     long sum = (long)nums[i] + nums[j] + nums[left] + nums[right];
 
-                    if (sum == target) {
+                    if (sum == target)
+                    {
                         result.Add(new List<int> { nums[i], nums[j], nums[left], nums[right] });
-                        
+
                         while (left < right && nums[left] == nums[left + 1]) left++;
                         while (left < right && nums[right] == nums[right - 1]) right--;
-                        
+
                         left++;
                         right--;
                     }
-                    else if (sum < target) {
+                    else if (sum < target)
+                    {
                         left++;
                     }
-                    else {
+                    else
+                    {
                         right--;
                     }
                 }
             }
         }
-        
+
         return result;
     }
 }

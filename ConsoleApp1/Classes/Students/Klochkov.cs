@@ -4,8 +4,6 @@ using System.Net;
 
 namespace Program;
 
-
-
 public class Klochkov : Student
 {
     public Klochkov()

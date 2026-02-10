@@ -59,7 +59,7 @@ public class Solution
 
 class TestProgram
 {
-    static void Main()
+    static void _Main()
     {
         Solution solution = new Solution();
 

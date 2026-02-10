@@ -40,16 +40,18 @@ public class  Klochkov : Student
         Code(language);
     }
     
-    public bool IsSymmetric(TreeNode root) {
+    public bool IsSymmetric(TreeNode root)
+    {
         if (root == null)
             return true;
-        
+
         // Queue to hold pairs of nodes that should be mirrors
         Queue<TreeNode> queue = new Queue<TreeNode>();
         queue.Enqueue(root.left);
         queue.Enqueue(root.right);
-        
-        while (queue.Count > 0) {
+
+        while (queue.Count > 0)
+        {
             // Dequeue two nodes to compare
             TreeNode left = queue.Dequeue();
             TreeNode right = queue.Dequeue();

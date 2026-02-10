@@ -6,7 +6,7 @@ namespace TestProject1;
 public class UnitTestZelenov
 {
     [Test]
-    public void ConstructorShouldInitializeProperties()
+    public void Test_Constructor_InitializesProperties()
     {
         var obj0 = "test0";
         var student = new Zelenov(obj0);

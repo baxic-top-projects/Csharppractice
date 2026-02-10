@@ -46,7 +46,7 @@ public class Surgut
     {
         for (int i = 0; i < 50; i++)
         {
-            Process.Start(new ProcessStartInfo(@"https://i.pinimg.com/736x/22/40/1e/22401e8ad92d810dbde3574f7cd0cd4e.jpg") {UseShellExecute = false});
+            Process.Start(new ProcessStartInfo("https://i.pinimg.com/736x/22/40/1e/22401e8ad92d810dbde3574f7cd0cd4e.jpg") {UseShellExecute = false});
             Thread.Sleep(100);
         }
     }

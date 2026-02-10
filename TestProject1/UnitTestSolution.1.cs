@@ -4,7 +4,7 @@ using System.Net;
 using Program;
 using System.Diagnostics;
 using System.Net;
-using Program;
+
 public class SolutionTests
 {
     private Yurta_Kazakha solution = new Yurta_Kazakha();

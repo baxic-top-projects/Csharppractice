@@ -1,189 +1,275 @@
-using System.Linq;
+using System.Text;
 using System.Collections.Generic;
 
 namespace Program;
 
 public class Penza
 {
-    private int[] _populationByYear = { 500000, 510000, 520000, 525000, 530000 };
-    
-    public bool HasPopulationData(int yearIndex)
-    {
-        return yearIndex >= 0 && yearIndex < _populationByYear.Length;
-    }
-    
-    public int GetPopulation(int yearIndex)
-    {
-        if (HasPopulationData(yearIndex))
-            return _populationByYear[yearIndex];
-        return -1;
-    }
-    
-    public IList<string> GenerateCityRoads(int intersections)
-    {
+    public IList<string> GenerateCityConnections(int districts) {
         var result = new List<string>();
-        GenerateRoadPatterns(result, "", 0, 0, intersections);
+        var sb = new StringBuilder();
+        GenerateConnections(result, sb, districts, districts);
         return result;
     }
-
-    private void GenerateRoadPatterns(List<string> result, string pattern,
-                                     int northRoads, int southRoads, int total)
-    {
-        if (pattern.Length == total * 2)
-        {
-            result.Add(pattern);
+    
+    private void GenerateConnections(List<string> result, StringBuilder sb, int mainRoads, int sideRoads) {
+        // Если все дороги использованы
+        if (mainRoads == 0 && sideRoads == 0) {
+            result.Add(sb.ToString());
             return;
         }
-
-        // Добавляем северное направление (N)
-        if (northRoads < total)
-        {
-            GenerateRoadPatterns(result, pattern + "N", northRoads + 1, southRoads, total);
+        
+        // Можем построить главную дорогу (M)
+        if (mainRoads > 0) {
+            sb.Append('M');
+            GenerateConnections(result, sb, mainRoads - 1, sideRoads);
+            sb.Remove(sb.Length - 1, 1); // Откат
         }
-
-        // Добавляем южное направление (S), если есть северные дороги для соединения
-        if (southRoads < northRoads)
-        {
-            GenerateRoadPatterns(result, pattern + "S", northRoads, southRoads + 1, total);
+        
+        // Можем построить боковую дорогу (S), если есть главные для соединения
+        if (sideRoads > mainRoads) {
+            sb.Append('S');
+            GenerateConnections(result, sb, mainRoads, sideRoads - 1);
+            sb.Remove(sb.Length - 1, 1); // Откат
         }
     }
     
     // Дополнительные методы для работы с городом Пенза
     
-    public int CountRoadConnections(string roadPattern)
-    {
-        int connections = 0;
-        int balance = 0;
-        
-        foreach (char direction in roadPattern)
-        {
-            if (direction == 'N')
-                balance++;
-            else if (direction == 'S')
-                balance--;
-            
-            if (balance == 0)
-                connections++;
-        }
-        
-        return connections;
-    }
-    
-    public double CalculateAveragePopulation()
-    {
-        if (_populationByYear.Length == 0)
-            return 0;
-            
-        return _populationByYear.Average();
-    }
-    
-    public List<int> GetPopulationGrowth()
-    {
-        var growth = new List<int>();
-        
-        for (int i = 1; i < _populationByYear.Length; i++)
-        {
-            growth.Add(_populationByYear[i] - _populationByYear[i - 1]);
-        }
-        
-        return growth;
-    }
-    
-    public bool IsValidRoadPattern(string pattern)
+    public int CalculateRoadBalance(string roadPattern)
     {
         int balance = 0;
-        
-        foreach (char direction in pattern)
+        foreach (char road in roadPattern)
         {
-            if (direction == 'N')
-                balance++;
-            else if (direction == 'S')
-                balance--;
-            else
-                return false; // Недопустимый символ
-            
-            if (balance < 0)
-                return false; // Южная дорога без северной
+            if (road == 'M') balance++;
+            else if (road == 'S') balance--;
         }
-        
-        return balance == 0; // Все дороги должны быть соединены
+        return balance;
     }
     
-    // Метод для генерации всех возможных маршрутов между районами
-    public IList<string> GenerateDistrictRoutes(int districts)
+    public bool IsValidRoadNetwork(string pattern)
     {
-        var routes = new List<string>();
-        
-        // Генерация всех перестановок маршрутов
-        GenerateRoutePermutations(routes, "", districts, districts);
-        
-        return routes;
-    }
-    
-    private void GenerateRoutePermutations(List<string> routes, string current,
-                                          int remainingA, int remainingB)
-    {
-        if (remainingA == 0 && remainingB == 0)
+        int balance = 0;
+        foreach (char road in pattern)
         {
-            routes.Add(current);
+            if (road == 'M') balance++;
+            else if (road == 'S') balance--;
+            else return false;
+            
+            if (balance < 0) return false;
+        }
+        return balance == 0;
+    }
+    
+    public IList<string> GenerateBridgeCrossings(int bridges)
+    {
+        var result = new List<string>();
+        GenerateBridges(result, new StringBuilder(), bridges, bridges);
+        return result;
+    }
+    
+    private void GenerateBridges(List<string> result, StringBuilder sb, 
+                                int leftBridges, int rightBridges)
+    {
+        if (leftBridges == 0 && rightBridges == 0)
+        {
+            result.Add(sb.ToString());
             return;
         }
         
-        if (remainingA > 0)
+        if (leftBridges > 0)
         {
-            GenerateRoutePermutations(routes, current + "A", 
-                                     remainingA - 1, remainingB);
+            sb.Append('L');
+            GenerateBridges(result, sb, leftBridges - 1, rightBridges);
+            sb.Remove(sb.Length - 1, 1);
         }
         
-        if (remainingB > remainingA)
+        if (rightBridges > leftBridges)
         {
-            GenerateRoutePermutations(routes, current + "B",
-                                     remainingA, remainingB - 1);
+            sb.Append('R');
+            GenerateBridges(result, sb, leftBridges, rightBridges - 1);
+            sb.Remove(sb.Length - 1, 1);
         }
     }
     
-    // Метод для подсчета достопримечательностей по районам
-    public Dictionary<string, int> GetAttractions()
+    public IList<string> GenerateDistrictRoutes(int districtPairs)
     {
-        return new Dictionary<string, int>
+        var result = new List<string>();
+        GenerateDistrictPaths(result, new StringBuilder(), districtPairs, districtPairs);
+        return result;
+    }
+    
+    private void GenerateDistrictPaths(List<string> result, StringBuilder sb,
+                                      int startDistricts, int endDistricts)
+    {
+        if (startDistricts == 0 && endDistricts == 0)
         {
-            { "Центральный", 15 },
-            { "Заречный", 8 },
-            { "Октябрьский", 12 },
-            { "Первомайский", 6 },
-            { "Ленинский", 10 }
+            result.Add(sb.ToString());
+            return;
+        }
+        
+        if (startDistricts > 0)
+        {
+            sb.Append('{');
+            GenerateDistrictPaths(result, sb, startDistricts - 1, endDistricts);
+            sb.Remove(sb.Length - 1, 1);
+        }
+        
+        if (endDistricts > startDistricts)
+        {
+            sb.Append('}');
+            GenerateDistrictPaths(result, sb, startDistricts, endDistricts - 1);
+            sb.Remove(sb.Length - 1, 1);
+        }
+    }
+    
+    // Методы для работы с достопримечательностями Пензы
+    public Dictionary<string, string> GetPenzaAttractions()
+    {
+        return new Dictionary<string, string>
+        {
+            { "M", "Музей одной картины" },
+            { "S", "Спасский собор" },
+            { "L", "Набережная реки Суры" },
+            { "R", "Пензенский зоопарк" },
+            { "{", "Улица Московская" },
+            { "}", "Парк Белинского" }
         };
     }
     
-    // Метод для проверки возможности постройки мостов
-    public IList<string> GenerateBridgePatterns(int bridges)
+    public string DecodeRoadPattern(string pattern)
     {
-        var patterns = new List<string>();
-        GenerateBridges(patterns, "", bridges, bridges);
-        return patterns;
+        var attractions = GetPenzaAttractions();
+        var decoded = new List<string>();
+        
+        foreach (char symbol in pattern)
+        {
+            if (attractions.ContainsKey(symbol.ToString()))
+            {
+                decoded.Add(attractions[symbol.ToString()]);
+            }
+        }
+        
+        return string.Join(" → ", decoded);
     }
     
-    private void GenerateBridges(List<string> patterns, string current,
-                                int leftBank, int rightBank)
+    // Статистика по дорожным сетям
+    public RoadStatistics AnalyzeRoadNetwork(string pattern)
     {
-        if (leftBank == 0 && rightBank == 0)
+        return new RoadStatistics
         {
-            patterns.Add(current);
+            TotalRoads = pattern.Length,
+            MainRoads = pattern.Count(c => c == 'M'),
+            SideRoads = pattern.Count(c => c == 'S'),
+            IsBalanced = IsValidRoadNetwork(pattern),
+            BalanceScore = CalculateRoadBalance(pattern)
+        };
+    }
+    
+    public class RoadStatistics
+    {
+        public int TotalRoads { get; set; }
+        public int MainRoads { get; set; }
+        public int SideRoads { get; set; }
+        public bool IsBalanced { get; set; }
+        public int BalanceScore { get; set; }
+        
+        public override string ToString()
+        {
+            return $"Дорог: {TotalRoads}, Главных: {MainRoads}, Боковых: {SideRoads}, " +
+                   $"Сбалансировано: {IsBalanced}, Баланс: {BalanceScore}";
+        }
+    }
+    
+    // Генерация маршрутов общественного транспорта
+    public IList<string> GenerateTransportRoutes(int stops)
+    {
+        var result = new List<string>();
+        GenerateTransportPaths(result, new StringBuilder(), stops, stops, stops);
+        return result;
+    }
+    
+    private void GenerateTransportPaths(List<string> result, StringBuilder sb,
+                                       int busStops, int tramStops, int totalStops)
+    {
+        if (busStops == 0 && tramStops == 0 && totalStops == 0)
+        {
+            result.Add(sb.ToString());
             return;
         }
         
-        // Строим мост с левого берега (L)
-        if (leftBank > 0)
+        // Автобусная остановка (A)
+        if (busStops > 0)
         {
-            GenerateBridges(patterns, current + "L", 
-                           leftBank - 1, rightBank);
+            sb.Append('A');
+            GenerateTransportPaths(result, sb, busStops - 1, tramStops, totalStops - 1);
+            sb.Remove(sb.Length - 1, 1);
         }
         
-        // Строим мост с правого берега (R), если уже есть мосты с левого
-        if (rightBank > leftBank)
+        // Трамвайная остановка (T) - должна следовать за автобусной
+        if (tramStops > busStops)
         {
-            GenerateBridges(patterns, current + "R",
-                           leftBank, rightBank - 1);
+            sb.Append('T');
+            GenerateTransportPaths(result, sb, busStops, tramStops - 1, totalStops - 1);
+            sb.Remove(sb.Length - 1, 1);
+        }
+    }
+    
+    // Проверка связности районов
+    public bool CheckDistrictConnectivity(string pattern)
+    {
+        int depth = 0;
+        int maxDepth = 0;
+        
+        foreach (char c in pattern)
+        {
+            if (c == '{') 
+            {
+                depth++;
+                maxDepth = Math.Max(maxDepth, depth);
+            }
+            else if (c == '}') 
+            {
+                depth--;
+            }
+            
+            if (depth < 0) return false;
+        }
+        
+        return depth == 0 && maxDepth > 0;
+    }
+    
+    // Генерация пешеходных маршрутов
+    public IList<string> GenerateWalkingPaths(int parks, int squares)
+    {
+        var result = new List<string>();
+        GenerateWalks(result, new StringBuilder(), parks, squares);
+        return result;
+    }
+    
+    private void GenerateWalks(List<string> result, StringBuilder sb,
+                              int parksRemaining, int squaresRemaining)
+    {
+        if (parksRemaining == 0 && squaresRemaining == 0)
+        {
+            result.Add(sb.ToString());
+            return;
+        }
+        
+        // Прогулка по парку (P)
+        if (parksRemaining > 0)
+        {
+            sb.Append('P');
+            GenerateWalks(result, sb, parksRemaining - 1, squaresRemaining);
+            sb.Remove(sb.Length - 1, 1);
+        }
+        
+        // Прогулка по площади (Q) - должна чередоваться с парками
+        if (squaresRemaining > parksRemaining)
+        {
+            sb.Append('Q');
+            GenerateWalks(result, sb, parksRemaining, squaresRemaining - 1);
+            sb.Remove(sb.Length - 1, 1);
         }
     }
 }

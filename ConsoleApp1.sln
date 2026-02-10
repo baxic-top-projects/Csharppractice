@@ -11,6 +11,7 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{2E4A02EA-95B5-4E9A-9402-CBFC9DAADA90}"
 >>>>>>> c80feb8d2da786ed3370698d7916f0d2b2b4fb10
 EndProject
+<<<<<<< Updated upstream
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{F3466389-35F1-4763-9851-84D9D0FD78E7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{BB7D8D75-CE3B-4E89-9B8B-BF10653DCF9F}"
@@ -18,6 +19,16 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{6F291DC0-63D7-474D-917C-0C873981DC70}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{E173AD2D-469D-4552-8408-060759EAE041}"
+=======
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{DC0440D7-53B3-414E-98E2-53AF0DA84120}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{30ECEF66-3D4A-4185-BD39-B9C73EE6FDB1}"
+>>>>>>> Stashed changes
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{D90E233E-5DE0-4C54-AEAA-83C2CF00317A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{1AAC0525-CB21-472F-9584-9E27CF66EC59}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -44,6 +55,7 @@ Global
 		{2E4A02EA-95B5-4E9A-9402-CBFC9DAADA90}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2E4A02EA-95B5-4E9A-9402-CBFC9DAADA90}.Release|Any CPU.Build.0 = Release|Any CPU
 >>>>>>> c80feb8d2da786ed3370698d7916f0d2b2b4fb10
+<<<<<<< Updated upstream
 		{F3466389-35F1-4763-9851-84D9D0FD78E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{F3466389-35F1-4763-9851-84D9D0FD78E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F3466389-35F1-4763-9851-84D9D0FD78E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -60,5 +72,23 @@ Global
 		{E173AD2D-469D-4552-8408-060759EAE041}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E173AD2D-469D-4552-8408-060759EAE041}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E173AD2D-469D-4552-8408-060759EAE041}.Release|Any CPU.Build.0 = Release|Any CPU
+=======
+		{DC0440D7-53B3-414E-98E2-53AF0DA84120}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC0440D7-53B3-414E-98E2-53AF0DA84120}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC0440D7-53B3-414E-98E2-53AF0DA84120}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC0440D7-53B3-414E-98E2-53AF0DA84120}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30ECEF66-3D4A-4185-BD39-B9C73EE6FDB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30ECEF66-3D4A-4185-BD39-B9C73EE6FDB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30ECEF66-3D4A-4185-BD39-B9C73EE6FDB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30ECEF66-3D4A-4185-BD39-B9C73EE6FDB1}.Release|Any CPU.Build.0 = Release|Any CPU
+>>>>>>> Stashed changes
+		{D90E233E-5DE0-4C54-AEAA-83C2CF00317A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D90E233E-5DE0-4C54-AEAA-83C2CF00317A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D90E233E-5DE0-4C54-AEAA-83C2CF00317A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D90E233E-5DE0-4C54-AEAA-83C2CF00317A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AAC0525-CB21-472F-9584-9E27CF66EC59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AAC0525-CB21-472F-9584-9E27CF66EC59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AAC0525-CB21-472F-9584-9E27CF66EC59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AAC0525-CB21-472F-9584-9E27CF66EC59}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

@@ -1,5 +1,4 @@
-﻿using NUnit.Framework;
-using Program;
+﻿using Program;
 
 [TestFixture]
 public class VenterevaTests

@@ -1,4 +1,6 @@
-public class Solution
+namespace Program;
+
+class SolutionLapin
 {
     public int MinDepth(TreeNode root)
     {
@@ -37,31 +39,5 @@ public class Solution
         }
 
         return depth;
-    }
-}
-
-// Example usage:
-class SolutionLapin
-{
-    static void Main()
-    {
-        // Example 1
-        TreeNode root1 = new TreeNode(3);
-        root1.left = new TreeNode(9);
-        root1.right = new TreeNode(20);
-        root1.right.left = new TreeNode(15);
-        root1.right.right = new TreeNode(7);
-
-        Solution solution = new Solution();
-        Console.WriteLine(solution.MinDepth(root1)); // Output: 2
-
-        // Example 2
-        TreeNode root2 = new TreeNode(2);
-        root2.right = new TreeNode(3);
-        root2.right.right = new TreeNode(4);
-        root2.right.right.right = new TreeNode(5);
-        root2.right.right.right.right = new TreeNode(6);
-
-        Console.WriteLine(solution.MinDepth(root2)); // Output: 5
     }
 }

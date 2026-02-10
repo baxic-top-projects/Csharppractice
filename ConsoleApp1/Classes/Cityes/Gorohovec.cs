@@ -1,6 +1,6 @@
 namespace Program;
 
-public class SolutionMorozov{
+public class Gorochovec{
     private int sum = 0;
     public TreeNode ConvertBST(TreeNode root) {
         if (root == null) {
@@ -10,7 +10,6 @@ public class SolutionMorozov{
         sum += root.val;
         root.val = sum;
         ConvertBST(root.left);
-        
         return root;
     }
 }

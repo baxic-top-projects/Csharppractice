@@ -1,9 +1,13 @@
 namespace Program;
 
-public class Gorochovec{
+public class Gorochovec
+{
     private int sum = 0;
-    public TreeNode ConvertBST(TreeNode root) {
-        if (root == null) {
+
+    public TreeNode ConvertBST(TreeNode root)
+    {
+        if (root == null)
+        {
             return null;
         }
         ConvertBST(root.right);

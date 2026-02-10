@@ -5,29 +5,34 @@ namespace Program;
 
 public class Penza
 {
-    public IList<string> GenerateCityConnections(int districts) {
+    public IList<string> GenerateCityConnections(int districts)
+    {
         var result = new List<string>();
         var sb = new StringBuilder();
         GenerateConnections(result, sb, districts, districts);
         return result;
     }
-    
-    private void GenerateConnections(List<string> result, StringBuilder sb, int mainRoads, int sideRoads) {
+
+    private void GenerateConnections(List<string> result, StringBuilder sb, int mainRoads, int sideRoads)
+    {
         // Если все дороги использованы
-        if (mainRoads == 0 && sideRoads == 0) {
+        if (mainRoads == 0 && sideRoads == 0)
+        {
             result.Add(sb.ToString());
             return;
         }
-        
+
         // Можем построить главную дорогу (M)
-        if (mainRoads > 0) {
+        if (mainRoads > 0)
+        {
             sb.Append('M');
             GenerateConnections(result, sb, mainRoads - 1, sideRoads);
             sb.Remove(sb.Length - 1, 1); // Откат
         }
-        
+
         // Можем построить боковую дорогу (S), если есть главные для соединения
-        if (sideRoads > mainRoads) {
+        if (sideRoads > mainRoads)
+        {
             sb.Append('S');
             GenerateConnections(result, sb, mainRoads, sideRoads - 1);
             sb.Remove(sb.Length - 1, 1); // Откат

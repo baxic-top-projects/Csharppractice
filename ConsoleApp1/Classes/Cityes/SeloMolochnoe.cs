@@ -45,18 +45,3 @@ public class SeloMolochnoe
         }
     }
 }
-
-class Program
-{
-    static void Main(string[] args)
-    {
-        SeloMolochnoe selo = new SeloMolochnoe("Молочное", 1000, 5.5);
-        selo.VuvodInfo();
-
-        selo.IzmNaselenie(500);
-        selo.IzmPloshad(1.2);
-
-        Console.WriteLine("После изменений:");
-        selo.VuvodInfo();
-    }
-}

@@ -1,0 +1,10 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=42e9f8d1_002D84bf_002D473b_002D9af8_002D5447f6d69f3a/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="All tests from UnitTestAdler.cs #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;EA922549-88BC-44DD-AB06-E3812EC03D89/f:UnitTestAdler.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=cd022573_002Df7ab_002D4e9a_002D9dc0_002Dd31987a491f9/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from UnitTestAdler.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;EA922549-88BC-44DD-AB06-E3812EC03D89/f:UnitTestAdler.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=d417bfcb_002D682d_002D47f2_002D996f_002Dd7589769e125/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from UnitTestAdler.cs #3" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;EA922549-88BC-44DD-AB06-E3812EC03D89/f:UnitTestAdler.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

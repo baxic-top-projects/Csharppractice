@@ -9,6 +9,5 @@ public class UnitTestSolution
     {
         Corridor klochkov = new Corridor();
         Assert.AreEqual("IV",klochkov.IntToRoman(4));
-        Klochkov kl =  new Klochkov();
     }
 }

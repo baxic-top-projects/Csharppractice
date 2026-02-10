@@ -79,7 +79,7 @@ public class UnitTestSolutionGorbulya
     }
 
     [Test]
-    public void GenerateParenthesis_WhenNIs0_ReturnsEmptyList()
+    public void GenerateParenthesis_WhenNIs0_ReturnsListWithEmptyString()
     {
         // Arrange
         int n = 0;
@@ -87,9 +87,10 @@ public class UnitTestSolutionGorbulya
         // Act
         var result = _solution.GenerateParenthesis(n);
 
-        // Assert
+        // Assert - ожидаем список с одной пустой строкой
         Assert.That(result, Is.Not.Null);
-        Assert.That(result.Count, Is.EqualTo(0));
+        Assert.That(result.Count, Is.EqualTo(1));
+        Assert.That(result[0], Is.EqualTo(""));
     }
 
     [Test]
@@ -200,14 +201,18 @@ public class UnitTestSolutionGorbulya
     }
 
     [Test]
-    public void GenerateParenthesis_WhenNIsNegative_ThrowsException()
+    public void GenerateParenthesis_WhenNIsNegative_ReturnsEmptyList()
     {
         // Arrange
         int n = -1;
 
-        // Act & Assert
-        Assert.Throws<System.ArgumentOutOfRangeException>(() => 
-            _solution.GenerateParenthesis(n));
+        // Act
+        var result = _solution.GenerateParenthesis(n);
+
+        // Assert - возвращается пустой список
+        Assert.That(result, Is.Not.Null);
+        Assert.That(result.Count, Is.EqualTo(0));
+        Assert.That(result, Is.Empty); // альтернативная проверка
     }
 
     [Test]

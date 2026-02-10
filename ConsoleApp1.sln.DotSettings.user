@@ -10,6 +10,9 @@
     &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=1bdf3128_002D4afa_002D4416_002Da1b3_002D6ef05939081c/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="GenerateParenthesis_WhenNIsNegative_ReturnsEmptyList" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;Project Location="C:\Users\StudentApple.TOP.016\Documents\GitHub\Csharppractice\TestProject1" Presentation="&amp;lt;TestProject1&amp;gt;" /&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=2dcb0d3f_002D8238_002D4ffc_002Da39b_002D576cfaf0e029/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from UnitTestRoom.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test&lt;/TestId&gt;&#xD;
@@ -28,7 +31,7 @@
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=6fe60c31_002D09fe_002D46fc_002Da3b8_002D42f60745612f/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Klochkov" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;Project Location="C:\Users\StudentApple.TOP.008\Documents\GitHub\Csharppractice\TestProject1" Presentation="&amp;lt;TestProject1&amp;gt;" /&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
-	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=7074adec_002D1501_002D4327_002D943c_002Dbf2b94f477a0/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Test #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=7074adec_002D1501_002D4327_002D943c_002Dbf2b94f477a0/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Test #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Test&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;

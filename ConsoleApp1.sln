@@ -1,8 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{CD011642-33EE-4BEA-8AEC-07770355B5E8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{EA922549-88BC-44DD-AB06-E3812EC03D89}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{1DAB98E8-A211-43BB-A819-5E20BFB67EEB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -10,13 +10,13 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{CD011642-33EE-4BEA-8AEC-07770355B5E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{CD011642-33EE-4BEA-8AEC-07770355B5E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{CD011642-33EE-4BEA-8AEC-07770355B5E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{CD011642-33EE-4BEA-8AEC-07770355B5E8}.Release|Any CPU.Build.0 = Release|Any CPU
-		{EA922549-88BC-44DD-AB06-E3812EC03D89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{EA922549-88BC-44DD-AB06-E3812EC03D89}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{EA922549-88BC-44DD-AB06-E3812EC03D89}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{EA922549-88BC-44DD-AB06-E3812EC03D89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DAB98E8-A211-43BB-A819-5E20BFB67EEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DAB98E8-A211-43BB-A819-5E20BFB67EEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DAB98E8-A211-43BB-A819-5E20BFB67EEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DAB98E8-A211-43BB-A819-5E20BFB67EEB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

@@ -23,6 +23,9 @@
     &lt;TestId&gt;NUnit3x::38179ABF-0613-4E7C-A712-3C89BA7ECB22::net8.0::TestProject1.Items.Test_Pencil&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=550bc0d8_002Db992_002D480f_002D80e4_002D6709536f4bec/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from UnitTestSeloMolochnoe.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;BD7E7F94-1EBF-4D95-8377-3EF47D2E2BB7/f:UnitTestSeloMolochnoe.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=64af563f_002Dedb3_002D4ba6_002Da545_002D12d4cad46c04/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Klochkov #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;NUnit3x::3ABB174A-DFDB-47E0-9FF5-97E105C8D986::net8.0::TestProject1.UnitTestSolution.Klochkov&lt;/TestId&gt;&#xD;

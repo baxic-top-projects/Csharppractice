@@ -20,12 +20,7 @@ public class SeloMolochnoe
     }
 
     // Методы
-    public void VuvodInfo()
-    {
-        Console.WriteLine($"Название: {Nazvanie}");
-        Console.WriteLine($"Население: {Naselenie} человек");
-        Console.WriteLine($"Площадь: {Ploshad} кв. км");
-    }
+    
 
     public void IzmNaselenie(int delta)
     {

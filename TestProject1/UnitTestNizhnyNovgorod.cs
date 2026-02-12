@@ -1,4 +1,3 @@
-    public class NizhnyNovgorodTests
 using NUnit.Framework;
 using Program;
 

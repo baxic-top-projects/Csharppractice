@@ -20,7 +20,6 @@ public class Surgut
         for (int i = 0; i < Population; i++){ Citizens.Add(new Spider()); }
         for (int i = 0; i < 5; i++)
         {
-            Console.WriteLine("Сургута не существует");
             Thread.Sleep(2000);
         }
     }

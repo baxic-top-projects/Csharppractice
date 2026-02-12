@@ -2,18 +2,18 @@
 
 namespace Program.Tests;
 
-[TestClass]
+
 public class StPetersburgTests
 {
     private StPetersburg _stPetersburg;
     
-    [TestInitialize]
+    [Test]
     public void Setup()
     {
         _stPetersburg = new StPetersburg();
     }
     
-    [TestMethod]
+    [Test]
     public void Exists_NumberInArray_ReturnsTrue()
     {
         var numbers = new[] { 7, 8, 9, 10, 11, 12 };
@@ -24,7 +24,7 @@ public class StPetersburgTests
         }
     }
     
-    [TestMethod]
+    [Test]
     public void Exists_NumberNotInArray_ReturnsFalse()
     {
         var numbers = new[] { 1, 2, 3, 4, 5, 6, 13, 14, 15 };
@@ -35,14 +35,14 @@ public class StPetersburgTests
         }
     }
     
-    [TestMethod]
+    [Test]
     public void DrawBridge_Three_ReturnsCorrectBridges()
     {
         var result = _stPetersburg.DrawBridge(3);
-        
-        var expected = new List<string> 
-        { 
-            "[[[]]]", "[[][]]", "[[]][]", "[][[]]", "[][][]" 
-        }
+
+        var expected = new List<string>
+        {
+            "[[[]]]", "[[][]]", "[[]][]", "[][[]]", "[][][]"
+        };
     }
 }

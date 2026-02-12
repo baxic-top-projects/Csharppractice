@@ -5,6 +5,9 @@ MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{1DAB98E8-A211-43BB-A819-5E20BFB67EEB}"
+	ProjectSection(ProjectDependencies) = postProject
+		{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD} = {3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

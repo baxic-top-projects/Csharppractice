@@ -30,6 +30,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{1AAC0525-CB21-472F-9584-9E27CF66EC59}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{7794F566-1687-433B-A898-D917B806F7B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{08328B3F-868A-49C1-B108-F4A774C5B35F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{C379EEFA-9E98-40CC-ACAA-800DC0315B77}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -90,5 +96,17 @@ Global
 		{1AAC0525-CB21-472F-9584-9E27CF66EC59}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1AAC0525-CB21-472F-9584-9E27CF66EC59}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1AAC0525-CB21-472F-9584-9E27CF66EC59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7794F566-1687-433B-A898-D917B806F7B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7794F566-1687-433B-A898-D917B806F7B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7794F566-1687-433B-A898-D917B806F7B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7794F566-1687-433B-A898-D917B806F7B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08328B3F-868A-49C1-B108-F4A774C5B35F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08328B3F-868A-49C1-B108-F4A774C5B35F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08328B3F-868A-49C1-B108-F4A774C5B35F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08328B3F-868A-49C1-B108-F4A774C5B35F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C379EEFA-9E98-40CC-ACAA-800DC0315B77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C379EEFA-9E98-40CC-ACAA-800DC0315B77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C379EEFA-9E98-40CC-ACAA-800DC0315B77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C379EEFA-9E98-40CC-ACAA-800DC0315B77}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

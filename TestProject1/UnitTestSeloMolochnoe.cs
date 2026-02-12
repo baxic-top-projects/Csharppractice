@@ -10,7 +10,7 @@ public class SeloMolochnoeTests
     {
         // Arrange
         string nazvanie = "Молочное";
-        int naselenie = 1000;
+        int naselenie = 67;
         double ploshad = 5.5;
 
         // Act

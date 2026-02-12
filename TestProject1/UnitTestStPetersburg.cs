@@ -1,6 +1,6 @@
-﻿using System.Linq;
-
-namespace Program.Tests;
+using System.Linq;
+using Program;
+namespace TestProject1;
 
 
 public class StPetersburgTests

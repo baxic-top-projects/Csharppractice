@@ -2,6 +2,8 @@ using NUnit.Framework;
 using System;
 using Program;
 
+namespace TestProject1;
+
 [TestFixture]
 public class SeloMolochnoeTests
 {

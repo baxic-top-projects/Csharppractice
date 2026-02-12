@@ -1,4 +1,4 @@
-﻿using Program ;
+using Program;
 using System;
 using NUnit.Framework;
 

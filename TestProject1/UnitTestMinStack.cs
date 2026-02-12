@@ -1,4 +1,7 @@
 using Program;
+
+namespace TestProject1;
+
 public class Test_MinStack
 {
     [Test]

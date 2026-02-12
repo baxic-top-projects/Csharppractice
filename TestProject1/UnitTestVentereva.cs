@@ -1,4 +1,6 @@
-﻿using Program;
+using Program;
+
+namespace TestProject1;
 
 [TestFixture]
 public class VenterevaTests

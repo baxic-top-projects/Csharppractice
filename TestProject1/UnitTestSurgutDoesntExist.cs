@@ -1,7 +1,10 @@
+using NUnit.Framework;
 using Program;
+
 namespace TestProject1;
 
-public class UnitSurgutDoesntExist
+[TestFixture]
+public class UnitTestSurgutDoesntExist
 {
     [Test]
     public void Test()

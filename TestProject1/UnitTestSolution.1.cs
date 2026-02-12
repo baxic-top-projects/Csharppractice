@@ -5,6 +5,8 @@ using Program;
 using System.Diagnostics;
 using System.Net;
 
+namespace TestProject1;
+
 public class SolutionTests
 {
     private Yurta_Kazakha solution = new Yurta_Kazakha();

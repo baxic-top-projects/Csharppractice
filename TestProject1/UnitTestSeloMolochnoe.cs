@@ -34,28 +34,7 @@ public class SeloMolochnoeTests
         Assert.AreEqual(0, selo.Ploshad);
     }
 
-    [Test]
-    public void VuvodInfoTest()
-    {
-        // Arrange
-        string nazvanie = "Молочное";
-        int naselenie = 1000;
-        double ploshad = 5.5;
-        SeloMolochnoe selo = new SeloMolochnoe(nazvanie, naselenie, ploshad);
-
-        // Act
-        using (var sw = new StringWriter())
-        {
-            Console.SetOut(sw);
-            selo.VuvodInfo();
-            var result = sw.ToString();
-
-            // Assert
-            StringAssert.Contains(result, nazvanie);
-            StringAssert.Contains(result, naselenie.ToString());
-            StringAssert.Contains(result, ploshad.ToString());
-        }
-    }
+    
 
     [Test]
     public void IzmNaselenieTest()

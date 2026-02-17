@@ -9,6 +9,7 @@ public class UnitTestPiterCulturalCapital
     [Test]
     public void Test()
     {
+        Console.SetOut(TextWriter.Null);
         // Зайдите в тест во время его выполнения, это очень важно
         Piterburzhec piterburzhec = new Piterburzhec();
         

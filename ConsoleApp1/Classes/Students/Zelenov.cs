@@ -16,7 +16,8 @@ public class Zelenov : Student
 
     public Zelenov(string s)
     {
-        throw new NotImplementedException();
+        this.obj0 = s;
+        this.obj1 = null;
     }
 
     public void Answer()

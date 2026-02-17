@@ -13,9 +13,9 @@ public class UnitTestGorochovec
         //      2
         //     / \
         //    1   3
-        var root = new TreeNode(2,
-            new TreeNode(1),
-            new TreeNode(3));
+        var root = new Program.TreeNode(2,
+            new Program.TreeNode(1),
+            new Program.TreeNode(3));
 
         var result = converter.ConvertBST(root);
 

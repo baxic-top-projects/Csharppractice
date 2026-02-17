@@ -1,8 +1,10 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
-<<<<<<< HEAD
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}"
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{634F310F-055D-43D5-B18A-6A2EF45819B9}"
 EndProject
+<<<<<<< HEAD
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{1DAB98E8-A211-43BB-A819-5E20BFB67EEB}"
 =======
 EndProject
@@ -10,6 +12,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{2E4A02EA-95B5-4E9A-9402-CBFC9DAADA90}"
 >>>>>>> c80feb8d2da786ed3370698d7916f0d2b2b4fb10
+=======
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{54AABD44-3B22-4303-94CE-C74787BC73BC}"
+>>>>>>> 9b63d5bc33b95fff95f3037ed0b5b02ab08a5039
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{2D8E86F4-B6FB-488C-83D3-F9880E948F34}"
 EndProject
@@ -23,12 +29,17 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{61FA1AD4-6051-4F07-952E-D9022F430402}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{6947111A-6B6E-4AE5-843F-BC0A97B66DD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{59512144-833B-4E2A-A628-7CA11AA3BC3F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+<<<<<<< HEAD
 <<<<<<< HEAD
 		{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{3A7AF0F4-D6C8-497D-9F90-12C608CDD4CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
@@ -72,5 +83,23 @@ Global
 		{61FA1AD4-6051-4F07-952E-D9022F430402}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{61FA1AD4-6051-4F07-952E-D9022F430402}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{61FA1AD4-6051-4F07-952E-D9022F430402}.Release|Any CPU.Build.0 = Release|Any CPU
+=======
+		{634F310F-055D-43D5-B18A-6A2EF45819B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{634F310F-055D-43D5-B18A-6A2EF45819B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{634F310F-055D-43D5-B18A-6A2EF45819B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{634F310F-055D-43D5-B18A-6A2EF45819B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54AABD44-3B22-4303-94CE-C74787BC73BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54AABD44-3B22-4303-94CE-C74787BC73BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54AABD44-3B22-4303-94CE-C74787BC73BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54AABD44-3B22-4303-94CE-C74787BC73BC}.Release|Any CPU.Build.0 = Release|Any CPU
+>>>>>>> 9b63d5bc33b95fff95f3037ed0b5b02ab08a5039
+		{6947111A-6B6E-4AE5-843F-BC0A97B66DD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6947111A-6B6E-4AE5-843F-BC0A97B66DD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6947111A-6B6E-4AE5-843F-BC0A97B66DD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6947111A-6B6E-4AE5-843F-BC0A97B66DD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59512144-833B-4E2A-A628-7CA11AA3BC3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59512144-833B-4E2A-A628-7CA11AA3BC3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59512144-833B-4E2A-A628-7CA11AA3BC3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59512144-833B-4E2A-A628-7CA11AA3BC3F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

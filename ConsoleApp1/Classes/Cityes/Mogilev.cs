@@ -1,6 +1,6 @@
 namespace Program;
 
-public class Mogilev
+public class Mogilev : Citizen 
 {
     public class City
     {
@@ -32,7 +32,7 @@ public class Mogilev
                 if (pairs.ContainsKey(c))
                 {
                     if (stack.Count == 0) return false;
-                    if (stack.Pop() != pairs[c]) return false;
+                    if (stack.Pop() != pairs ) return false;
                 }
                 else if (pairs.ContainsValue(c))
                 {
@@ -50,5 +50,10 @@ public class Mogilev
             Console.WriteLine($"Объекты: {Landmark}, {River}, {Park}");
             Console.WriteLine("==============");
         }
+    }
+
+    public override void Sleep()
+    {
+        throw new NotImplementedException();
     }
 }

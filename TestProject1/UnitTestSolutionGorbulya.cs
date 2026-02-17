@@ -1,8 +1,9 @@
-﻿using NUnit.Framework;
+using NUnit.Framework;
 using System.Collections.Generic;
 using System.Linq;
 using Program;
 
+namespace TestProject1;
 
 public class UnitTestSolutionGorbulya
 {
@@ -48,8 +49,8 @@ public class UnitTestSolutionGorbulya
     {
         // Arrange
         int n = 3;
-        var expected = new List<string> 
-        { 
+        var expected = new List<string>
+        {
             "((()))", 
             "(()())", 
             "(())()", 

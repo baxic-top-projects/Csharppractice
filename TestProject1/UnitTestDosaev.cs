@@ -8,7 +8,7 @@ using Program;
 using NUnit.Framework;
 using Program; // чтобы видеть SolutionDosaev из namespace Program
 
-namespace  TestProject1;
+namespace TestProject1;
 
 public class SolutionDosaevTests
 {

@@ -4,15 +4,15 @@ using System.Text;
 
 namespace TestProject1
 {
-    public class PenzinciTests
+    public class PenzinecTests
     {
-        private Penzinci penzinci;
+        private Penzinec _penzinec;
         private Penza penza;
 
         [SetUp]
         public void Setup()
         {
-            penzinci = new Penzinci();
+            _penzinec = new Penzinec();
             penza = new Penza();
         }
 
@@ -20,19 +20,19 @@ namespace TestProject1
         public void Constructor_ShouldSetRandomNameFromList()
         {
             // Act
-            var result = new Penzinci();
+            var result = new Penzinec();
 
             // Assert
             Assert.IsNotNull(result.Name);
-            Assert.IsTrue(Penzinci.PenzenskieImena.Contains(result.Name));
+            Assert.IsTrue(Penzinec.PenzenskieImena.Contains(result.Name));
         }
 
         [Test]
         public void Constructor_ShouldSetDifferentNamesForDifferentInstances()
         {
             // Act
-            var penzinci1 = new Penzinci();
-            var penzinci2 = new Penzinci();
+            var penzinci1 = new Penzinec();
+            var penzinci2 = new Penzinec();
 
             // Assert
             // Не всегда гарантировано, но проверим что имена не null
@@ -58,8 +58,8 @@ namespace TestProject1
                 "Тарханов"
             };
 
-            CollectionAssert.AreEquivalent(expectedNames, Penzinci.PenzenskieImena);
-            Assert.AreEqual(10, Penzinci.PenzenskieImena.Count);
+            CollectionAssert.AreEquivalent(expectedNames, Penzinec.PenzenskieImena);
+            Assert.AreEqual(10, Penzinec.PenzenskieImena.Count);
         }
 
         [Test]
@@ -71,7 +71,7 @@ namespace TestProject1
                 Console.SetOut(sw);
 
                 // Act
-                penzinci.Sleep();
+                _penzinec.Sleep();
 
                 // Assert
                 var expected = "Пенза - город, где даже во сне строят дороги...";
@@ -89,10 +89,10 @@ namespace TestProject1
                 int districts = 3;
 
                 // Act
-                penzinci.BuildRoads(penza, districts);
+                _penzinec.BuildRoads(penza, districts);
 
                 // Assert
-                var expectedPart = $"Житель Пензы {penzinci.Name} построил 5 вариантов дорожных сетей!";
+                var expectedPart = $"Житель Пензы {_penzinec.Name} построил 5 вариантов дорожных сетей!";
                 Assert.IsTrue(sw.ToString().Contains(expectedPart));
             }
         }
@@ -104,10 +104,10 @@ namespace TestProject1
             using (var sw = new StringWriter())
             {
                 Console.SetOut(sw);
-                var expectedName = penzinci.Name;
+                var expectedName = _penzinec.Name;
 
                 // Act
-                penzinci.BuildRoads(penza, 0);
+                _penzinec.BuildRoads(penza, 0);
                 var output = sw.ToString();
 
                 // Assert
@@ -142,11 +142,11 @@ namespace TestProject1
                 Console.SetOut(sw);
 
                 // Act
-                penzinci.BuildRoads(penza, 2);
+                _penzinec.BuildRoads(penza, 2);
                 var output1 = sw.ToString();
                 sw.GetStringBuilder().Clear();
 
-                penzinci.BuildRoads(penza, 3);
+                _penzinec.BuildRoads(penza, 3);
                 var output2 = sw.ToString();
 
                 // Assert
@@ -166,10 +166,10 @@ namespace TestProject1
                 string route = "MS";
 
                 // Act
-                penzinci.VisitAttractions(penza, route);
+                _penzinec.VisitAttractions(penza, route);
 
                 // Assert
-                var expected = $"{penzinci.Name} посетил: Музей одной картины → Спасский собор";
+                var expected = $"{_penzinec.Name} посетил: Музей одной картины → Спасский собор";
                 Assert.IsTrue(sw.ToString().Contains(expected));
             }
         }
@@ -184,11 +184,11 @@ namespace TestProject1
                 string route = "M{S}L";
 
                 // Act
-                penzinci.VisitAttractions(penza, route);
+                _penzinec.VisitAttractions(penza, route);
                 var output = sw.ToString().Trim();
         
                 // Убираем имя и "посетил:" из начала строки для проверки только маршрута
-                var prefix = $"{penzinci.Name} посетил: ";
+                var prefix = $"{_penzinec.Name} посетил: ";
                 Assert.IsTrue(output.StartsWith(prefix), "Вывод должен начинаться с имени и 'посетил:'");
         
                 var route_part = output.Substring(prefix.Length);
@@ -208,10 +208,10 @@ namespace TestProject1
                 Console.SetOut(sw);
 
                 // Act
-                penzinci.VisitAttractions(penza, "");
+                _penzinec.VisitAttractions(penza, "");
 
                 // Assert
-                var expected = $"{penzinci.Name} посетил: ";
+                var expected = $"{_penzinec.Name} посетил: ";
                 Assert.IsTrue(sw.ToString().Contains(expected));
             }
         }
@@ -226,10 +226,10 @@ namespace TestProject1
                 string route = "M X S"; // ' ' и 'X' неизвестные символы
 
                 // Act
-                penzinci.VisitAttractions(penza, route);
+                _penzinec.VisitAttractions(penza, route);
 
                 // Assert
-                var expected = $"{penzinci.Name} посетил: Музей одной картины → Спасский собор";
+                var expected = $"{_penzinec.Name} посетил: Музей одной картины → Спасский собор";
                 Assert.IsTrue(sw.ToString().Contains(expected));
             }
         }
@@ -238,8 +238,8 @@ namespace TestProject1
         public void BuildRoads_ShouldWorkWithDifferentPenzinciInstances()
         {
             // Arrange
-            var penzinci1 = new Penzinci();
-            var penzinci2 = new Penzinci();
+            var penzinci1 = new Penzinec();
+            var penzinci2 = new Penzinec();
             
             using (var sw = new StringWriter())
             {
@@ -263,8 +263,8 @@ namespace TestProject1
         public void VisitAttractions_ShouldWorkWithDifferentPenzinciInstances()
         {
             // Arrange
-            var penzinci1 = new Penzinci();
-            var penzinci2 = new Penzinci();
+            var penzinci1 = new Penzinec();
+            var penzinci2 = new Penzinec();
             
             using (var sw = new StringWriter())
             {
@@ -295,14 +295,14 @@ namespace TestProject1
                 Console.SetOut(sw);
 
                 // Act
-                penzinci.BuildRoads(penza, 2);
-                penzinci.VisitAttractions(penza, "MS");
+                _penzinec.BuildRoads(penza, 2);
+                _penzinec.VisitAttractions(penza, "MS");
 
                 var output = sw.ToString();
 
                 // Assert
-                Assert.IsTrue(output.Contains($"Житель Пензы {penzinci.Name} построил 2 вариантов дорожных сетей!"));
-                Assert.IsTrue(output.Contains($"{penzinci.Name} посетил: Музей одной картины → Спасский собор"));
+                Assert.IsTrue(output.Contains($"Житель Пензы {_penzinec.Name} построил 2 вариантов дорожных сетей!"));
+                Assert.IsTrue(output.Contains($"{_penzinec.Name} посетил: Музей одной картины → Спасский собор"));
             }
         }
 
@@ -315,16 +315,16 @@ namespace TestProject1
                 Console.SetOut(sw);
 
                 // Act
-                penzinci.Sleep();
-                penzinci.BuildRoads(penza, 3);
-                penzinci.VisitAttractions(penza, "M{S}");
+                _penzinec.Sleep();
+                _penzinec.BuildRoads(penza, 3);
+                _penzinec.VisitAttractions(penza, "M{S}");
 
                 var output = sw.ToString();
 
                 // Assert
                 Assert.IsTrue(output.Contains("Пенза - город, где даже во сне строят дороги..."));
-                Assert.IsTrue(output.Contains($"Житель Пензы {penzinci.Name} построил 5 вариантов дорожных сетей!"));
-                Assert.IsTrue(output.Contains($"{penzinci.Name} посетил: Музей одной картины → Улица Московская → Спасский собор"));
+                Assert.IsTrue(output.Contains($"Житель Пензы {_penzinec.Name} построил 5 вариантов дорожных сетей!"));
+                Assert.IsTrue(output.Contains($"{_penzinec.Name} посетил: Музей одной картины → Улица Московская → Спасский собор"));
             }
         }
 
@@ -332,14 +332,14 @@ namespace TestProject1
         public void Penzinci_ShouldInheritFromCitizen()
         {
             // Assert
-            Assert.IsTrue(typeof(Penzinci).IsSubclassOf(typeof(Citizen)));
+            Assert.IsTrue(typeof(Penzinec).IsSubclassOf(typeof(Citizen)));
         }
 
         [Test]
         public void Penzinci_ShouldOverrideSleepMethod()
         {
             // Arrange
-            var methods = typeof(Penzinci).GetMethods();
+            var methods = typeof(Penzinec).GetMethods();
             var sleepMethod = methods.FirstOrDefault(m => m.Name == "Sleep" && m.IsVirtual);
 
             // Assert
@@ -352,14 +352,14 @@ namespace TestProject1
         public void BuildRoads_ShouldAcceptNullPenza_AndThrowException()
         {
             // Assert
-            Assert.Throws<NullReferenceException>(() => penzinci.BuildRoads(null, 3));
+            Assert.Throws<NullReferenceException>(() => _penzinec.BuildRoads(null, 3));
         }
 
         [Test]
         public void VisitAttractions_ShouldAcceptNullPenza_AndThrowException()
         {
             // Assert
-            Assert.Throws<NullReferenceException>(() => penzinci.VisitAttractions(null, "MS"));
+            Assert.Throws<NullReferenceException>(() => _penzinec.VisitAttractions(null, "MS"));
         }
 
         [Test]
@@ -369,8 +369,8 @@ namespace TestProject1
             // Но мы можем проверить, что имена всегда из списка
             for (int i = 0; i < 100; i++)
             {
-                var citizen = new Penzinci();
-                Assert.IsTrue(Penzinci.PenzenskieImena.Contains(citizen.Name));
+                var citizen = new Penzinec();
+                Assert.IsTrue(Penzinec.PenzenskieImena.Contains(citizen.Name));
             }
         }
 
@@ -399,7 +399,7 @@ namespace TestProject1
                     try
                     {
                         // Act
-                        penzinci.BuildRoads(penza, districts);
+                        _penzinec.BuildRoads(penza, districts);
                         var output = sw.ToString().Trim();
                 
                         // Получаем фактическое количество комбинаций из вывода
@@ -437,14 +437,14 @@ namespace TestProject1
             Console.WriteLine($"Маршрут валидный: {penza.IsValidRoadNetwork(longRoute)}");
     
             // Act & Assert
-            Assert.DoesNotThrow(() => penzinci.VisitAttractions(penza, longRoute));
+            Assert.DoesNotThrow(() => _penzinec.VisitAttractions(penza, longRoute));
         }
         
         [Test]
         public void Penzinci_ShouldHavePublicParameterlessConstructor()
         {
             // Arrange
-            var constructor = typeof(Penzinci).GetConstructor(Type.EmptyTypes);
+            var constructor = typeof(Penzinec).GetConstructor(Type.EmptyTypes);
 
             // Assert
             Assert.IsNotNull(constructor);
@@ -455,7 +455,7 @@ namespace TestProject1
         public void PenzenskieImena_ShouldBeStaticAndPublic()
         {
             // Assert
-            var field = typeof(Penzinci).GetField("PenzenskieImena");
+            var field = typeof(Penzinec).GetField("PenzenskieImena");
             Assert.IsNotNull(field);
             Assert.IsTrue(field.IsStatic);
             Assert.IsTrue(field.IsPublic);

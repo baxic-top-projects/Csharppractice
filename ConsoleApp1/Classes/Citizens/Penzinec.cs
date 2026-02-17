@@ -1,8 +1,8 @@
 namespace Program;
 
-public class Penzinci : Citizen
+public class Penzinec : Citizen
 {
-    public Penzinci()
+    public Penzinec()
     {
         Random rnd = new Random();
         this.Name = PenzenskieImena[rnd.Next(0, PenzenskieImena.Count)];

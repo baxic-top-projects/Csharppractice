@@ -7,10 +7,10 @@ namespace TestProject1;
 public class UnitTestAdlerdsy
 {
     [Test]
-    public void Adlerdsy_InheritsFromSurgut()
+    public void Adlerdsy_InheritsFromAdlerCity()
     {
         Adlerdsy adlerdsy = new Adlerdsy(0);
-        Assert.IsInstanceOf<Surgut>(adlerdsy);
+        Assert.IsInstanceOf<Adler.City>(adlerdsy);
     }
 
     [Test]

@@ -1,8 +1,8 @@
 namespace Program;
 
-public class Adlerdsy : Surgut
+public class Adlerdsy : Adler.City
 {
-    public Adlerdsy(int population) : base(population)
+    public Adlerdsy(int population) : base()
     {
     }
 

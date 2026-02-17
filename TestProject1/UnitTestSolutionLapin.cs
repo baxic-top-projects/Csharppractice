@@ -8,7 +8,7 @@ public class TreeNode
     public TreeNode right;
 
     public TreeNode(int val = 0, TreeNode left = null, TreeNode right = null)
-    {
+    {                    
         this.val = val;
         this.left = left;
         this.right = right;
@@ -59,7 +59,7 @@ public class Solution
 
 class TestProgram
 {
-    static void Main()
+    public virtual void Main()
     {
         Solution solution = new Solution();
 

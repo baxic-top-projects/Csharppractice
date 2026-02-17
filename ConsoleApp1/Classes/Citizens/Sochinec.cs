@@ -1,8 +1,8 @@
 namespace Program;
 
-public class Sochinsi : Citizen
+public class Sochinec : Citizen
 {
-    public Sochinsi()
+    public Sochinec()
     {
         Random rnd = new Random();
         this.Name = SochinskieImena[rnd.Next(0, SochinskieImena.Count)].ToString();

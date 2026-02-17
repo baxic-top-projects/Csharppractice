@@ -17,7 +17,7 @@ public class Ogorodnov : Student
     
     public override string Run()
     {
-        return "walking";
+        return "running";
     }
     public bool IsValid(string s)
     {

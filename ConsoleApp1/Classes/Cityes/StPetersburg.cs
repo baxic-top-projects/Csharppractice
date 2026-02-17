@@ -1,10 +1,13 @@
-﻿using System.Linq;
+using System.Linq;
 
 namespace Program;
 
-public class StPetersburg
+public struct StPetersburg
 {
-    private int[] _numbers = { 7, 8, 9, 10, 11, 12 };
+    private static readonly int[] _numbers = { 7, 8, 9, 10, 11, 12 };
+    
+    // Явный конструктор по умолчанию для struct (поля и так инициализированы статически)
+    public StPetersburg() { }
     
     public bool Exists(int number)
     {

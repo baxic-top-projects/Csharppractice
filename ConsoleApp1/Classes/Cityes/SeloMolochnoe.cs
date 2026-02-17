@@ -6,7 +6,7 @@ namespace Program;
 public class SeloMolochnoe
 {
     // Свойства
-    public List<Citizen> Citizens { get; set; }
+    public List<Citizen> Citizens { get; set; } = new List<Citizen>();
     public string Nazvanie { get; set; }
 
     public int Naselenie
@@ -25,7 +25,8 @@ public class SeloMolochnoe
 
     public SeloMolochnoe()
     {
-        
+        Nazvanie = null;
+        Ploshad = 0;
     }
 
     public SeloMolochnoe(bool poshalko)
@@ -44,7 +45,15 @@ public class SeloMolochnoe
 
     public void IzmNaselenie(int delta)
     {
-        for (int i = 0; i < delta; i++){ Citizens.Add(new Spider()); }
+        if (delta > 0)
+        {
+            for (int i = 0; i < delta; i++){ Citizens.Add(new Spider()); }
+        }
+        else if (delta < 0)
+        {
+            int removeCount = Math.Min(Citizens.Count, -delta);
+            Citizens.RemoveRange(Citizens.Count - removeCount, removeCount);
+        }
     }
 
     public void IzmPloshad(double delta)

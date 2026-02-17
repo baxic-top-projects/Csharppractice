@@ -1,23 +1,8 @@
+namespace Program;
 
-
-using System;
-using System.Collections.Generic;
-
-namespace Program
-{
-    public class Citizens
+    public class MurinezDrun : Citizen
     {
-        public string Name { get; set; }
-
-        public virtual void Sleep()
-        {
-            Console.WriteLine($"{Name} спит.");
-        }
-    }
-
-    public class Drun : Citizens
-    {
-        public Drun()
+        public MurinezDrun()
         {
             Random rnd = new Random();
             this.Name = MurskieImena[rnd.Next(0, MurskieImena.Count)].ToString();
@@ -44,11 +29,10 @@ namespace Program
         static void Main(string[] args)
         {
             // Создаем объект жителя Мурино
-            Drun resident = new Drun();
+            MurinezDrun resident = new MurinezDrun();
 
             // Отображаем информацию о жителе
             Console.WriteLine($"Житель Мурино: {resident.Name}");
             resident.Sleep();
         }
     }
-}

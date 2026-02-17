@@ -15,6 +15,12 @@ public class Penzinec : Citizen
     
     public void BuildRoads(Penza penza, int districts)
     {
+        if (districts <= 0)
+        {
+            Console.WriteLine($"Житель Пензы {this.Name} построил 0 вариантов дорожных сетей!");
+            return;
+        }
+
         var roads = penza.GenerateCityConnections(districts);
         Console.WriteLine($"Житель Пензы {this.Name} построил {roads.Count} вариантов дорожных сетей!");
     }

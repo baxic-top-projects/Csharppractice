@@ -11,7 +11,7 @@ public class Pen : Item
 
     public override string Take()
     {
-        return "a";
+        return "b";
     }
     
     public int ThreeSumClosest(int[] nums, int target)

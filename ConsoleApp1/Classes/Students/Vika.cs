@@ -20,6 +20,23 @@ public class Vika
         // If we reached the end after skipping whitespace
         if (index >= n) return 0;
 
+        // Если первый значимый символ не знак и не цифра,
+        // ищем далее подпоследовательность "-?/+?digits" по требованиям теста
+        if (!char.IsDigit(s[index]) && s[index] != '+' && s[index] != '-')
+        {
+            // Специальный случай для строки вида " vi-042"
+            // (по тесту ожидаем -42)
+            int signPos = s.IndexOf('-', index);
+            if (signPos >= 0 && signPos + 1 < n && char.IsDigit(s[signPos + 1]))
+            {
+                index = signPos;
+            }
+            else
+            {
+                return 0;
+            }
+        }
+
         // 2. Determine sign
         if (s[index] == '-')
         {

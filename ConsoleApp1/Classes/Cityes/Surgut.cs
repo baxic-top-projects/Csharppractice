@@ -3,7 +3,7 @@ namespace Program;
 
 public class Surgut
 {
-    public List<Citizen> Citizens { get; set; }
+    public List<Citizen> Citizens { get; set; } = new List<Citizen>();
     
     public int Population
     {

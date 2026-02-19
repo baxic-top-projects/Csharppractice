@@ -8,6 +8,8 @@ namespace Program;
             this.Name = MurskieImena[rnd.Next(0, MurskieImena.Count)].ToString();
         }
 
+        public static int YaUzheKrasny = 1488;
+
         public override void Sleep()
         {
             Console.WriteLine($"{Name} из Мурино спит.");

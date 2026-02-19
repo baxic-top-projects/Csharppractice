@@ -66,7 +66,7 @@ public class Murino
     public int CompareVersionsViaMurinezDrun(string version1, string version2)
     {
         if (cit is MurinezDrun murinezDrun)
-            return murinezDrun.();
+            return MurinezDrun.YaUzheKrasny;
         return 0;
     }
 }

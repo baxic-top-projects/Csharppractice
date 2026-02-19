@@ -8,7 +8,7 @@ public class Penzinec : Citizen
         this.Name = PenzenskieImena[rnd.Next(0, PenzenskieImena.Count)];
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Пенза - город, где даже во сне строят дороги...");
     }

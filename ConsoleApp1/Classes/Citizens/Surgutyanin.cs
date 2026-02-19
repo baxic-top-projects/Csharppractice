@@ -8,7 +8,7 @@ namespace Program;
          this.Name = SurgutskieImena[rnd.Next(0, SurgutskieImena.Count)].ToString();
      }
      
-     override public void Sleep()
+     public override void Sleep()
      {
          Console.WriteLine("Сургута не существет");
      }

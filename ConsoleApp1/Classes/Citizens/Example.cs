@@ -8,7 +8,7 @@ public class Example : Citizen
         this.Name = Names[rnd.Next(0, Names.Count)].ToString();
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Житель спит");
     }

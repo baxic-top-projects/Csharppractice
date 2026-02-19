@@ -8,7 +8,7 @@ namespace Program;
             this.Name = MurskieImena[rnd.Next(0, MurskieImena.Count)].ToString();
         }
 
-        override public void Sleep()
+        public override void Sleep()
         {
             Console.WriteLine($"{Name} из Мурино спит.");
         }

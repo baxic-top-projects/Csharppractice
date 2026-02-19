@@ -1,9 +1,14 @@
 namespace Program;
 
-public class Adlerdsy : Adler.City
+public class Adlerec : Citizen
 {
-    public Adlerdsy(int population) : base()
+    public Adlerec(int population) : base()
     {
+    }
+    
+    public override void Sleep()
+    {
+        Console.WriteLine("Сургута не существет");
     }
 
     public int CompareVersion(string version1, string version2)
@@ -50,4 +55,3 @@ public class Adlerdsy : Adler.City
         return 0;
     }
 }
-

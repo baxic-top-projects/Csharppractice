@@ -37,6 +37,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{50BC0ED9-0C2B-4B1B-9462-6AF35F4277E8}"
 EndProject
+<<<<<<< Updated upstream
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{28F4E3AA-5EA1-4BB1-B267-F4B9E0F5A72E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{A792918B-B6FE-4021-B524-CF4D8CFC69EF}"
@@ -44,6 +45,11 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{E4F61A75-14A2-405C-BDD4-494D75C8AC41}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{6FE83B80-561F-4BC3-9784-88A3B37AC38C}"
+=======
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{1BABDA13-3CF5-450E-9304-7EAD4CE6D37C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{4E1AA52E-7153-488E-8376-57C91CB44877}"
+>>>>>>> Stashed changes
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -121,6 +127,7 @@ Global
 		{50BC0ED9-0C2B-4B1B-9462-6AF35F4277E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{50BC0ED9-0C2B-4B1B-9462-6AF35F4277E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{50BC0ED9-0C2B-4B1B-9462-6AF35F4277E8}.Release|Any CPU.Build.0 = Release|Any CPU
+<<<<<<< Updated upstream
 		{28F4E3AA-5EA1-4BB1-B267-F4B9E0F5A72E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{28F4E3AA-5EA1-4BB1-B267-F4B9E0F5A72E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{28F4E3AA-5EA1-4BB1-B267-F4B9E0F5A72E}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -137,5 +144,15 @@ Global
 		{6FE83B80-561F-4BC3-9784-88A3B37AC38C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6FE83B80-561F-4BC3-9784-88A3B37AC38C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6FE83B80-561F-4BC3-9784-88A3B37AC38C}.Release|Any CPU.Build.0 = Release|Any CPU
+=======
+		{1BABDA13-3CF5-450E-9304-7EAD4CE6D37C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BABDA13-3CF5-450E-9304-7EAD4CE6D37C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BABDA13-3CF5-450E-9304-7EAD4CE6D37C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BABDA13-3CF5-450E-9304-7EAD4CE6D37C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E1AA52E-7153-488E-8376-57C91CB44877}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E1AA52E-7153-488E-8376-57C91CB44877}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E1AA52E-7153-488E-8376-57C91CB44877}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E1AA52E-7153-488E-8376-57C91CB44877}.Release|Any CPU.Build.0 = Release|Any CPU
+>>>>>>> Stashed changes
 	EndGlobalSection
 EndGlobal

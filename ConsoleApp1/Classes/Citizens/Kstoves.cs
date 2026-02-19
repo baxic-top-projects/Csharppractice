@@ -2,12 +2,17 @@ namespace Program;
 
 public class Kstoves : Citizen
 {
+<<<<<<< Updated upstream
     public Kstoves()
+=======
+    public Kstoves(int i)
+>>>>>>> Stashed changes
     {
         Random rnd = new Random();
         this.Name = KstovskieImena[rnd.Next(0, KstovskieImena.Count)].ToString();
     }
     
+<<<<<<< Updated upstream
     public int CompareVersion(string version1, string version2)
     {
         int i = 0, j = 0;
@@ -67,4 +72,20 @@ public class Kstoves : Citizen
         "Всеволод",
         "Ч"
     };
+=======
+    public override void Sleep()
+    {
+        Console.WriteLine("Кстовцы спят спят");
+    }
+    
+    public static List<string> KstovskieImena = new List<string>()
+    {
+        "Петя Петров",
+        "Басков",
+        "Алеша Попович",
+        "Путин",
+        "Василий Шуйский"
+    };
+    
+>>>>>>> Stashed changes
 }

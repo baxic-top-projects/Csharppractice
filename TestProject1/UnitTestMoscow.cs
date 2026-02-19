@@ -8,7 +8,7 @@ namespace TestProject1
 
         [SetUp]
         public void Setup()
-        {
+        {  
             moscow = new Moscow();
         }
 

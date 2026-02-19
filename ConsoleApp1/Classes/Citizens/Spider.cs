@@ -15,10 +15,11 @@ public class Spider : Citizen
 
     public static List<string> ImenaPauchnostey = new List<string>()
     {
-        "Паук Паукович",
-        "Гриша",
-        "Котак Бас",
-        "Мистер Паучный",
-        "Меллстрой"
+        "Паук",
+        "ТикТак",
+        "Кент апк",
+        "Абовен",
+        "Веля"
     };
 }
+///////Я Фанат вели.ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ

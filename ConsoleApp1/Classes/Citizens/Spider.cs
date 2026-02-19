@@ -8,7 +8,7 @@ public class Spider : Citizen
         this.Name = ImenaPauchnostey[rnd.Next(0, ImenaPauchnostey.Count)].ToString();
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Паучность заснула...");
     }

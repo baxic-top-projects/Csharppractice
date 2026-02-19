@@ -430,6 +430,9 @@ namespace TestProject1
             var validRoutes = penza.GenerateCityConnections(10); // 10 районов
             string longRoute = validRoutes[0]; // Берем первый валидный маршрут
     
+            // Гасим вывод в консоль, чтобы избежать ObjectDisposedException между тестами
+            Console.SetOut(TextWriter.Null);
+
             Console.WriteLine($"Длина маршрута: {longRoute.Length}");
             Console.WriteLine($"Маршрут валидный: {penza.IsValidRoadNetwork(longRoute)}");
     

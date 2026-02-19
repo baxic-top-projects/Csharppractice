@@ -17,7 +17,7 @@ public class Kstovo
     }
     public void IzmNaselenie(int delta)
     {
-        Nazwa += delta;
+        Naselenie += delta;
         if (Naselenie < 0)
         {
             Naselenie = 0;

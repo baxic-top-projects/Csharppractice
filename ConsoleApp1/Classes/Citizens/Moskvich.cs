@@ -8,7 +8,7 @@ public class Moskvich : Citizen
         this.Name = MoskovskieImena[rnd.Next(0, MoskovskieImena.Count)];
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Москва - не спит никогда");
     }

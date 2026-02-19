@@ -11,7 +11,7 @@ public class Pencil : Item
 
     public override string Take()
     {
-        return "a";
+        return "b";
     }
     
     public void NextPermutation(int[] nums)

@@ -8,7 +8,7 @@ public class Piterbush : Citizen
         this.Name = PiterImena[rnd.Next(0, PiterImena.Count)].ToString();
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Сургута не существет");
     }

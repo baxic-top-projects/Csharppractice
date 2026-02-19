@@ -1,14 +1,14 @@
 namespace Program;
 
-public class Gorohovechane : Citizen
+public class Gorohovec : Citizen
 {
-    public Gorohovechane()
+    public Gorohovec()
     {
         Random rnd = new Random();
         this.Name = GorohovecImena[rnd.Next(0, GorohovecImena.Count)].ToString();
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Сургута не существет");
     }

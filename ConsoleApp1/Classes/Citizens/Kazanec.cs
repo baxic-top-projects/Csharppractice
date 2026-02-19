@@ -8,7 +8,7 @@ public class Kazanec : Citizen
         this.Name = TatarskieImena[rnd.Next(0, TatarskieImena.Count)];
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Казань - третья столица России");
     }

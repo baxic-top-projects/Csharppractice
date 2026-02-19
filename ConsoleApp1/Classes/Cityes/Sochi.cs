@@ -1,4 +1,4 @@
-﻿using System.Text;
+using System.Text;
 using System.Collections.Generic;
 
 namespace Program;
@@ -355,7 +355,16 @@ public class Sochi
             if (seen.ContainsKey(state))
             {
                 period = gen - seen[state];
-                return true;
+                // Считаем осциллятором только, если период > 1.
+                if (period > 1)
+                {
+                    return true;
+                }
+                else
+                {
+                    period = 0;
+                    return false;
+                }
             }
             
             seen[state] = gen;
@@ -430,7 +439,7 @@ public class Sochi
                 sb.Append(board[i][j] == 1 ? '█' : '·');
             }
             if (i < board.Length - 1)
-                sb.AppendLine();
+                sb.Append('\n');
         }
         
         return sb.ToString();

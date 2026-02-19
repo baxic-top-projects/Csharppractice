@@ -8,7 +8,7 @@ public class Sochinec : Citizen
         this.Name = SochinskieImena[rnd.Next(0, SochinskieImena.Count)].ToString();
     }
     
-    override public void Sleep()
+    public override void Sleep()
     {
         Console.WriteLine("Сочинцы спят");
     }

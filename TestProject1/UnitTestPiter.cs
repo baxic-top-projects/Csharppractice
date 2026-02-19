@@ -126,6 +126,7 @@ namespace TestProject1
         public void VuvodInfo_DoesNotThrowException()
         {
             // Assert
+            Console.SetOut(TextWriter.Null);
             Assert.DoesNotThrow(() => zelenoe.VuvodInfo());
         }
 

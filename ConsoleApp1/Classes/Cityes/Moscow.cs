@@ -5,10 +5,26 @@ namespace Program;
 public class Moscow
 {
     private int[] _numbers = { 1, 2, 3, 4, 5 };
+<<<<<<< Updated upstream
+=======
+
+    // Композиция: город имеет жителей
+    public Moskvich Resident { get; set; }
+
+    public Moscow()
+    {
+        Resident = new Moskvich();
+    }
+
+>>>>>>> Stashed changes
     public bool Exists(int number)
     {
         return _numbers.Contains(number);
     }
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
     public IList<string> GenerateParenthesis(int n)
     {
         var result = new List<string>();
@@ -32,5 +48,12 @@ public class Moscow
         {
             Backtrack(result, current + ")", open, close + 1, max);
         }
+    }
+
+    public void ShowResident()
+    {
+        Console.WriteLine($"Город: Москва");
+        Console.WriteLine($"Житель: {Resident.Name}");
+        Resident.Sleep();
     }
 }

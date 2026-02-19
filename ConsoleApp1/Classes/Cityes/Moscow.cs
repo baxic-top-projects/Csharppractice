@@ -5,19 +5,16 @@ namespace Program;
 public class Moscow
 {
     private int[] _numbers = { 1, 2, 3, 4, 5 };
-    
     public bool Exists(int number)
     {
         return _numbers.Contains(number);
     }
-    
     public IList<string> GenerateParenthesis(int n)
     {
         var result = new List<string>();
         Backtrack(result, "", 0, 0, n);
         return result;
     }
-
     private void Backtrack(List<string> result, string current, int open, int close, int max)
     {
         if (current.Length == max * 2)

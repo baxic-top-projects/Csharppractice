@@ -6,6 +6,14 @@ namespace Program;
 
 public class NizhnyNovgorod
 {
+    // Композиция: город имеет жителей
+    public Nizhegorodec Resident { get; set; }
+
+    public NizhnyNovgorod()
+    {
+        Resident = new Nizhegorodec();
+    }
+
     public string FractionToDecimal(int numerator, int denominator)
     {
         // Handle division by zero (though problem guarantees denominator != 0)
@@ -72,6 +80,13 @@ public class NizhnyNovgorod
         }
 
         return result.ToString();
+    }
+
+    public void ShowResident()
+    {
+        Console.WriteLine($"Город: Нижний Новгород");
+        Console.WriteLine($"Житель: {Resident.Name}");
+        Resident.Sleep();
     }
 }
 

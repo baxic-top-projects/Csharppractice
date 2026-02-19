@@ -2,10 +2,12 @@ namespace Program;
 
 public class Kstovo
 {
+    protected Citizen up = new Kstoves(10);
     public string Nazwa { get; set; }
     public int Naselenie { get; set; }
     public int Ploshad {get; set;}
-
+    
+    
     public Kstovo(string nazvanie, int naselenie, int ploshad)
     {
         Nazwa = nazvanie;
@@ -48,6 +50,16 @@ public class Kstovo
             
         }
     }
+    public void UseKstoves()
+    {
+        Console.WriteLine($"Житель Кстово: {up.Name}");
+        up.Sleep();
+    }
+
+    public int CompareVersionsViaKstoves(string version1, string version2)
+    {
+        if (up is Kstoves kstoves)
+            return kstoves.CompareVersion(version1, version2);
+        return 0;
+    }
 }
-    
- 

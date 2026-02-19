@@ -10,7 +10,7 @@ public class UnitTestAdlerec
     public void Adlerec_InheritsFromAdlerCity()
     {
         Adlerec adlerec = new Adlerec(0);
-        Assert.IsInstanceOf<Adler.City>(adlerec);
+        Assert.IsInstanceOf<Citizen>(adlerec);
     }
 
     [Test]

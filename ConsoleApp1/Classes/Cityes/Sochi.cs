@@ -5,6 +5,7 @@ namespace Program;
 
 public class Sochi
 {
+    protected Citizen cit = new Sochinec();
     // Основной метод для игры "Жизнь"
     public int[][] NextGeneration(int[][] currentState)
     {
@@ -443,5 +444,21 @@ public class Sochi
         }
         
         return sb.ToString();
+    }
+    
+    public void UseASochinec()
+    {
+        Console.WriteLine($"Житель Сочи: {cit.Name}");
+        cit.Sleep();
+    }
+
+    
+    /// <summary>Сравнивает две версии через адлерца (метод CompareVersion у Adlerec).</summary>
+    /// <returns>-1 если version1 меньше, 0 если равны, 1 если version1 больше</returns>
+    public int CompareVersionsViaSochinec(string version1, string version2)
+    {
+        if (cit is Sochinec sochinec)
+            return sochinec.CompareVersion(version1, version2);
+        return 0;
     }
 }

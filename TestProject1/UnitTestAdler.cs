@@ -9,7 +9,7 @@ namespace TestProject1
         [Test]
         public void RunInCity_PrintsCorrectMessage()
         {
-            var city = new Adler.City();
+            var city = new Adler();
             city.ResidentName = "Alexander";
             
             using var sw = new StringWriter();
@@ -22,7 +22,7 @@ namespace TestProject1
         
         public void ShowInfo_DisplaysCorrectInformation()
         {
-            var city = new Adler.City
+            var city = new Adler
             {
                 ResidentName = "TestResident",
                 Object1 = "Obj1",
@@ -39,7 +39,7 @@ namespace TestProject1
         
         public void ResidentName_DefaultValueIsVika()
         {
-            var city = new Adler.City();
+            var city = new Adler();
             
             Assert.AreEqual("Vika", city.ResidentName);
         }

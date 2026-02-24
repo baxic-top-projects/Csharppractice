@@ -22,4 +22,4 @@ public class Client
     
     [JsonConverter(typeof(StringEnumConverter))]
     public Role Role { get; set; }
-    }
+}

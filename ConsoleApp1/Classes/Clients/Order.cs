@@ -17,9 +17,11 @@ public class Order
         [JsonRequired]
         public string CustomerEmail { get; set; }
 
-        [JsonIgnore] public string InternalNotes { get; set; }
+        [JsonIgnore]
+        public string InternalNotes { get; set; }
         
-        [JsonProperty("total_amount")] public decimal TotalAmount { get; set; }
+        [JsonProperty("total_amount")]
+        public decimal TotalAmount { get; set; }
 }
 
 

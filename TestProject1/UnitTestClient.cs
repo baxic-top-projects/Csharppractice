@@ -11,6 +11,10 @@ public class UnitTestClient
     public void Exist_ReturnsExpectedString()
     {
         var client = new Client();
+        client.Id = 1;
+        client.Email = "email@example.net";
+        client.Password = "password";
+        client.Name = "name";
 
         var json = JsonConvert.SerializeObject(client);
         var encrypted = Encrypt(json);

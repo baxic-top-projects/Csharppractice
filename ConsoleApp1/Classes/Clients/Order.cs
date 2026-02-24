@@ -11,17 +11,15 @@ public class Order
         public int Id { get; set; }
 
         [JsonProperty("product_name")]
-        public string ProductName { get; set; }
+        public List<Object> Products { get; set; }
 
         [JsonProperty("customer_email")]
         [JsonRequired]
-        public string CustomerEmail { get; set; }
-
-        [JsonIgnore]
-        public string InternalNotes { get; set; }
+        public string ClientEmail { get; set; }
         
-        [JsonProperty("total_amount")]
-        public decimal TotalAmount { get; set; }
+        [JsonProperty("order_date")]
+        [JsonRequired]
+        public DateOnly OrderDate { get; set; }
 }
 
 

@@ -13,7 +13,7 @@ public class UnitTestOrder
     {
         var order = new Order();
         order.Id = 1;
-        order.CustomerEmail = "NOTBUK@example.net";
+        order.ClientEmail = "NOTBUK@example.net";
         order.Products = new List<Object>() { new Candle(), new Phone() };
 
         var json = JsonConvert.SerializeObject(order);

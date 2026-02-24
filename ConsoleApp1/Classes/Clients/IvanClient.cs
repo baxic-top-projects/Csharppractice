@@ -3,13 +3,7 @@ using Newtonsoft.Json.Converters;
 
 namespace Program;
 
-public enum UserRole
-{
-    Admin,
-    Manager,
-    User,
-    Guest
-}
+
 
 [JsonObject(MemberSerialization.OptIn)]
 public class IvanClient

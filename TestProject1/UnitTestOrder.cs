@@ -1,6 +1,7 @@
 using System.Text;
 using Newtonsoft.Json;
 using Program;
+using Object = Program.Object;
 
 namespace TestProject1;
 
@@ -12,9 +13,8 @@ public class UnitTestOrder
     {
         var order = new Order();
         order.Id = 1;
-        order.CustomerEmail = "NOTBUK@example.net";
-       order.TotalAmount = 1999;
-        order.ProductName = "Laptop";
+        order.ClientEmail = "NOTBUK@example.net";
+        order.Products = new List<Object>() { new Candle(), new Phone() };
 
         var json = JsonConvert.SerializeObject(order);
         var encrypted = Encrypt(json);

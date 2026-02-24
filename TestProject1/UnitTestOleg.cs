@@ -1,32 +1,41 @@
-﻿using System;
-using System.Collections.Generic;
-using NUnit.Framework;
+﻿using System.Text;
+using Newtonsoft.Json;
 using Program;
-namespace TestProject1
-{
-    [TestFixture]
-    public class UnitTestOleg
-    {
-        [Test]
-        public void Test_SubsetsWithDup_Example1()
-        {
-            Oleg obj = new Oleg();
-            int[] nums = { 1, 2, 2 };
-            var res = obj.SubsetsWithDup(nums);
-            
-            // Проверка количества подмножеств для [1,2,2] -> их должно быть 6
-            Assert.AreEqual(6, res.Count);
-        }
 
-        [Test]
-        public void Test_SubsetsWithDup_Example2()
-        {
-            Oleg obj = new Oleg();
-            int[] nums = { 0 };
-            var res = obj.SubsetsWithDup(nums);
-            
-            // Проверка количества подмножеств для [0] -> их должно быть 2
-            Assert.AreEqual(2, res.Count);
-        }
+namespace TestProject1;
+
+[TestFixture]
+public class UnitTestOleg
+{
+    [Test]
+    public void Exist_ReturnsExpectedString()
+    {
+        var oleg = new OlegClient();
+        oleg.Id = 1;
+        oleg.Email = "email@example.net";
+        oleg.Password = "password";
+        oleg.Name = "name";
+        oleg.Solution = new Solution();
+
+        var json = JsonConvert.SerializeObject(oleg);
+        var encrypted = Encrypt(json);
+
+        File.WriteAllText("secure.json", encrypted);
+    }
+
+    [Test]
+    public void ReverseWords_Test()
+    {
+        var oleg = new OlegClient();
+        oleg.Solution = new Solution();
+        
+        var result = oleg.Solution.ReverseWords("  hello   world  ");
+        Assert.That(result, Is.EqualTo("world hello"));
+    }
+
+    private static string Encrypt(string plainText)
+    {
+        var bytes = Encoding.UTF8.GetBytes(plainText);
+        return Convert.ToBase64String(bytes);
     }
 }

@@ -54,16 +54,3 @@ public class StatuaBababooye
         return MemePowerLevel > 9000;
     }
 }
-
-
-
-
-public enum BababooyeMood
-{
-    Chill,
-    Angry,
-    Confused,
-    Legendary,
-    Sleepy,
-    ChadMode
-}

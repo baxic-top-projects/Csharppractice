@@ -10,7 +10,7 @@ public class UnitTestMatvey
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var matvey = new Matvey();
+        var matvey = new ClientMatvey();
         matvey.Id = 1;
         matvey.Email = "email@example.net";
         matvey.Password = "password";

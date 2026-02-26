@@ -3,22 +3,24 @@ using Newtonsoft.Json.Converters;
 
 namespace Program;
 
+
+
 [JsonObject(MemberSerialization.OptIn)]
-public class Matvey
+public class ClientIvan
 {
-    [JsonProperty("id")]
+    [JsonProperty("client_id")]
     public int Id { get; set; }
 
-    [JsonProperty("full_name")]
+    [JsonProperty("client_name")]
     public string Name { get; set; }
 
-    [JsonProperty("email_address")]
+    [JsonProperty("contact_email")]
     [JsonRequired]
     public string Email { get; set; }
 
     [JsonIgnore]
-    public string Password { get; set; }
+    public string SecretKey { get; set; }
 
     [JsonConverter(typeof(StringEnumConverter))]
-    public Role Role { get; set; }
+    public UserRole Role { get; set; }
 }

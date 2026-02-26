@@ -1,11 +1,11 @@
-﻿using Newtonsoft.Json;
+using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 
 namespace Program;
 
+
 [JsonObject(MemberSerialization.OptIn)]
-    
-public class Qwerty
+public class ClientDanya
 {
     [JsonProperty("id")]
     public int Id {get; set; }
@@ -13,13 +13,13 @@ public class Qwerty
     [JsonProperty("full_name")]
     public string Name { get; set; }
     
-    [JsonProperty("email_address")]
+    [JsonProperty("pay_card")]
     [JsonRequired]
-    public string Email { get; set; }
+    public string PayCard { get; set; }
     
     [JsonIgnore]
-    public string Password { get; set; }
+    public string Login { get; set; }
     
-    [JsonConverter(typeof(StringEnumConverter))]
-    public Role Role { get; set; }
+    [JsonProperty("order_date")]
+    public DateOnly OrderDate { get; set; }
 }

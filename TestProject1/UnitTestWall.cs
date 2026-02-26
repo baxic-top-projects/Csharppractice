@@ -200,7 +200,7 @@ public class UnitTestWall
         var wall = new Wall();
 
         // Act & Assert
-        Assert.That(wall, Is.InstanceOf<Room>());
+        Assert.That(wall, Is.InstanceOf<Program.Room>());
     }
 
     [Test]

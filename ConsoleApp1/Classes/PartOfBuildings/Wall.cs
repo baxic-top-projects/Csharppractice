@@ -1,7 +1,9 @@
+using System;
+
 namespace Program;
 
 
-public class Wall : ClassRoom
+public class Wall : Room
 {
     public override string Exist()
     {
@@ -28,14 +30,14 @@ public class Wall : ClassRoom
     public static string GetMaterialType(int code)
     {
         string result = "";
-        int tempCode = code;
-        
+        int tempCode = Math.Abs(code);
+
         // Преобразуем код в строку материала
         while (tempCode > 0)
         {
             int digit = tempCode % 10;
             tempCode /= 10;
-            
+
             switch (digit)
             {
                 case 1:
@@ -54,11 +56,11 @@ public class Wall : ClassRoom
                     result = "Неизвестный материал" + result;
                     break;
             }
-            
+
             if (tempCode > 0)
                 result = " + " + result;
         }
-        
+
         return string.IsNullOrEmpty(result) ? "Не указан" : result;
     }
 }

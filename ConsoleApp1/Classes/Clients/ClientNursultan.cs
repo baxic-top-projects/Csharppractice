@@ -1,7 +1,7 @@
 using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 
-namespace NursultanClient
+namespace ClientNursultan
 {
     [JsonObject(MemberSerialization.OptIn)]
     public class Product

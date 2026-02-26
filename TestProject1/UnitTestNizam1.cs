@@ -17,11 +17,10 @@ public class UnitTestNizam1
             Id = 42,
             Name = "Nizam Khasanov",
             Email = "nizam@example.com",
-            Password = "supersecret123", // будет проигнорирован в JSON
+            Password = "supersecret123",
             Role = Role.Admin
         };
 
-        // Act
         var json = JsonConvert.SerializeObject(client);
         var encrypted = Encrypt(json);
 

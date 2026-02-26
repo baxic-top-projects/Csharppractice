@@ -3,16 +3,10 @@ using Newtonsoft.Json.Converters;
 
 namespace Program;
 
-public enum OrderPriority
-{
-    Low,
-    Medium,
-    High,
-    Urgent
-}
+
 
 [JsonObject(MemberSerialization.OptIn)]
-public class ShopOrder
+public class ClientPiter
 {
     [JsonProperty("order_number")]
     public int Number { get; set; }
@@ -28,5 +22,5 @@ public class ShopOrder
     public string InternalComment { get; set; }
 
     [JsonConverter(typeof(StringEnumConverter))]
-    public OrderPriority Priority { get; set; }
+    public Levels Priority { get; set; }
 }

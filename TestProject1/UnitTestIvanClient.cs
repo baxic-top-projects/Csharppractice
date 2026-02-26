@@ -10,7 +10,7 @@ public class UnitTestIvan
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var ivan = new IvanClient();
+        var ivan = new ClientIvan();
         ivan.Id = 1;
         ivan.Email = "ivan@example.net";
         ivan.SecretKey = "mySecretKey123";

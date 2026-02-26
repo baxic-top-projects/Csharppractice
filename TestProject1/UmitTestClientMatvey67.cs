@@ -5,22 +5,21 @@ using Program;
 namespace TestProject1;
 
 [TestFixture]
-public class UnitTestShop
+public class UnitTestClientMatvey67
 {
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var order = new ShopOrder();
-        order.Number = 101;
-        order.Phone = "+79991234567";
-        order.InternalComment = "test comment";
-        order.CustomerName = "Test Customer";
-        order.Priority = OrderPriority.High;
+        var client = new ClientMatvey();
+        client.Id = 1;
+        client.Email = "matvey@example.net";
+        client.Password = "matvey2001";
+        client.Name = "Matvey Egorov";
 
-        var json = JsonConvert.SerializeObject(order);
+        var json = JsonConvert.SerializeObject(client);
         var encrypted = Encrypt(json);
 
-        File.WriteAllText("order.json", encrypted);
+        File.WriteAllText("secure.json", encrypted);
     }
 
     private static string Encrypt(string plainText)

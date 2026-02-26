@@ -1,8 +1,7 @@
+namespace TestProject1;
 using System.Text;
 using Newtonsoft.Json;
 using Program;
-
-namespace TestProject1;
 
 [TestFixture]
 public class UnitTestClientPavel
@@ -10,16 +9,17 @@ public class UnitTestClientPavel
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var client = new PavelClient();
-        client.Id = 1;
-        client.Email = "pavel_g@example.net";
-        client.Password = "pavel2001";
-        client.Name = "Pavel Gorodcov";
+        var order = new ClientPiter();
+        order.Number = 101;
+        order.Phone = "+79991234567";
+        order.InternalComment = "test comment";
+        order.CustomerName = "Test Customer";
+        order.Priority = Levels.High;
 
-        var json = JsonConvert.SerializeObject(client);
+        var json = JsonConvert.SerializeObject(order);
         var encrypted = Encrypt(json);
 
-        File.WriteAllText("secure.json", encrypted);
+        File.WriteAllText("order.json", encrypted);
     }
 
     private static string Encrypt(string plainText)

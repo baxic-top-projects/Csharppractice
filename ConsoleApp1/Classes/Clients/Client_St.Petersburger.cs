@@ -5,13 +5,13 @@ using System.Linq;
 namespace Program
 {
     [JsonObject(MemberSerialization.OptIn)]
-    public struct ClientSaintPetersburger
+    public struct Client_StPetersburger
     {
         // Статическое поле не сериализуется (оно общее для всех экземпляров)
         private static readonly int[] _numbers = { 7, 8, 9, 10, 11, 12 };
 
         // Явный конструктор по умолчанию
-        public ClientSaintPetersburger() { }
+        public Client_StPetersburger() { }
 
         // Свойство для сериализации (например, список чисел)
         [JsonProperty("numbers")]

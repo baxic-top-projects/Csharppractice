@@ -8,7 +8,7 @@ namespace Program
             public object River { get; set; }
             public object Park { get; set; }
 
-            public string ResidentName { get; set; } = "DefaultResident";
+            public string ResidentName { get; set; } = "Сашка креосан";
 
             public void WalkInCity()
             {
@@ -47,7 +47,7 @@ namespace Program
             public void ShowInfo()
             {
                 Console.WriteLine("=== Припять ===");
-                Console.WriteLine($"Житель: {ResidentName}");
+                Console.WriteLine($"Сталкер: {ResidentName}");
                 Console.WriteLine($"Объекты: {Landmark}, {River}, {Park}");
                 Console.WriteLine("==============");
             }

@@ -31,7 +31,7 @@ public class Mogilev : Citizen
             {
                 if (pairs.ContainsKey(c))
                 {
-                    if (stack.Count == 0) return false;
+                    if (stack.Count == 0 || stack.Pop() != pairs[c]) return false;
                 }
                 else if (pairs.ContainsValue(c))
                 {

@@ -5,13 +5,13 @@ using Program;
 namespace TestProject1;
 
 [TestFixture]
-public class PartnerClientTests
+public class ClientParnerTests
 {
     [Test]
     public void Serialize_NewPartnerClient_GeneratesPartnerCode()
     {
         // Arrange
-        var partner = new PartnerClient();
+        var partner = new ClientParner();
         partner.CompanyName = "OOO Delta";
         partner.AgreementNumber = "AG-2024-001";
         partner.DiscountPercent = 15;
@@ -27,7 +27,7 @@ public class PartnerClientTests
 
         // Assert
         var decrypted = SimpleBase64Decode(encrypted);
-        var deserialized = JsonConvert.DeserializeObject<PartnerClient>(decrypted);
+        var deserialized = JsonConvert.DeserializeObject<ClientParner>(decrypted);
         
         Assert.Multiple(() =>
         {
@@ -44,7 +44,7 @@ public class PartnerClientTests
     public void Serialize_PartnerClientWithoutAgreement_StillWorks()
     {
         // Arrange
-        var partner = new PartnerClient();
+        var partner = new ClientParner();
         partner.CompanyName = "IP Sidorov";
         partner.DiscountPercent = 5;
         partner.Status = PartnerStatus.New;
@@ -56,7 +56,7 @@ public class PartnerClientTests
 
         // Assert
         var decrypted = SimpleBase64Decode(encrypted);
-        var deserialized = JsonConvert.DeserializeObject<PartnerClient>(decrypted);
+        var deserialized = JsonConvert.DeserializeObject<ClientParner>(decrypted);
         
         Assert.That(deserialized.AgreementNumber, Is.Null);
         Assert.That(deserialized.CompanyName, Is.EqualTo("IP Sidorov"));

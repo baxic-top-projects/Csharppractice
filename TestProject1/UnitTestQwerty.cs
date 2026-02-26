@@ -10,7 +10,7 @@ public class UnitTestQwerty
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var qwerty = new Qwerty();
+        var qwerty = new ClientSayuri();
         qwerty.Id = 2;
         qwerty.Email = "qwerty@2013.net";
         qwerty.Password = "67676767";

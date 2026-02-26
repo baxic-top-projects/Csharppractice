@@ -10,7 +10,7 @@ public class UnitTestProduct
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var product = new Product();
+        var product = new ClientAzumi();
         product.Id = 101;
         product.Name = "Ноутбук ASUS";
         product.SupplierEmail = "supplier@example.com";

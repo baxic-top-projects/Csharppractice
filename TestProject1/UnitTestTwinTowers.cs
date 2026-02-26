@@ -1,5 +1,5 @@
-
-namespace Program.Tests
+using Program;
+namespace TestProject1
 {
     [TestFixture]
     public class FloorTests

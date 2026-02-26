@@ -2,7 +2,7 @@ using System.Text;
 using Newtonsoft.Json;
 using Program;
 
-namespace TestProject5;
+namespace TestProject1;
 
 [TestFixture]
 public class PartnerClientTests

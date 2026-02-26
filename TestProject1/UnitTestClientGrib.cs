@@ -18,7 +18,7 @@ public class UnitTestGrib
             Name = "Grib Borovik",
             Email = "grib@forest.com",
             Password = "mushroom_secret_456",
-            Role = Role.Admin,
+            Role = UserRole.Admin,
             MushroomType = "Белый гриб",
             IsEdible = true
         };

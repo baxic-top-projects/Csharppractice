@@ -5,13 +5,13 @@ using Program;
 namespace TestProject1;
 
 [TestFixture]
-public class PremiumClientTests
+public class ClientPremiumTests
 {
     [Test]
     public void Serialize_PremiumClient_JsonHasCorrectFormat()
     {
         // Arrange
-        var premiumClient = new PremiumClient();
+        var premiumClient = new ClientPremium();
         premiumClient.PremiumId = "PR-2024-001";
         premiumClient.FullName = "Alexander Volkov";
         premiumClient.Level = MembershipLevel.Platinum;
@@ -28,7 +28,7 @@ public class PremiumClientTests
 
         // Assert
         var decrypted = DecodeFromBase64(encrypted);
-        var deserialized = JsonConvert.DeserializeObject<PremiumClient>(decrypted);
+        var deserialized = JsonConvert.DeserializeObject<ClientPremium>(decrypted);
         
         Assert.Multiple(() =>
         {
@@ -46,7 +46,7 @@ public class PremiumClientTests
     public void Serialize_PremiumClientWithoutOptionalFields_WorksCorrectly()
     {
         // Arrange
-        var premiumClient = new PremiumClient();
+        var premiumClient = new ClientPremium();
         premiumClient.PremiumId = "PR-2024-002";
         premiumClient.FullName = "Elena Sokolova";
         premiumClient.Level = MembershipLevel.Basic;
@@ -62,7 +62,7 @@ public class PremiumClientTests
 
         // Assert
         var decrypted = DecodeFromBase64(encrypted);
-        var deserialized = JsonConvert.DeserializeObject<PremiumClient>(decrypted);
+        var deserialized = JsonConvert.DeserializeObject<ClientPremium>(decrypted);
         
         Assert.That(deserialized.MonthlyFee, Is.EqualTo(0m));
         Assert.That(deserialized.BonusPoints, Is.EqualTo(0));

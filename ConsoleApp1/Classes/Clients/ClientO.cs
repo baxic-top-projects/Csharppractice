@@ -4,7 +4,7 @@ using Newtonsoft.Json.Converters;
 namespace Program;
 
 [JsonObject(MemberSerialization.OptIn)]
-public class OrganizationClient
+public class ClientO
 {
     [JsonProperty("org_id")]
     public int OrganizationId { get; set; }

@@ -4,7 +4,7 @@ using Newtonsoft.Json.Converters;
 namespace Program;
 
 [JsonObject(MemberSerialization.Fields)]
-public class PartnerClient
+public class ClientParner
 {
     [JsonProperty("partner_code")]
     public string PartnerCode { get; private set; }
@@ -28,7 +28,7 @@ public class PartnerClient
     [JsonConverter(typeof(StringEnumConverter))]
     public PartnerStatus Status { get; set; }
 
-    public PartnerClient()
+    public ClientParner()
     {
         PartnerCode = Guid.NewGuid().ToString("N").Substring(0, 8).ToUpper();
     }

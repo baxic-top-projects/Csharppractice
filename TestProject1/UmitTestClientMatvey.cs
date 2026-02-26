@@ -5,16 +5,16 @@ using Program;
 namespace TestProject1;
 
 [TestFixture]
-public class UnitTestClientPavel
+public class UnitTestClientMatvey
 {
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var client = new PavelClient();
+        var client = new ClientMatvey();
         client.Id = 1;
-        client.Email = "pavel_g@example.net";
-        client.Password = "pavel2001";
-        client.Name = "Pavel Gorodcov";
+        client.Email = "matvey@example.net";
+        client.Password = "matvey2001";
+        client.Name = "Matvey Egorov";
 
         var json = JsonConvert.SerializeObject(client);
         var encrypted = Encrypt(json);

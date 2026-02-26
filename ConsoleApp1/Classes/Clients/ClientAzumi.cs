@@ -4,7 +4,7 @@ using Newtonsoft.Json.Converters;
 namespace Program
 {
     [JsonObject(MemberSerialization.OptIn)]
-    public class Product
+    public class ClientAzumi
     {
         [JsonProperty("product_id")] public int Id { get; set; }
 

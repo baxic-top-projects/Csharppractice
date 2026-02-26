@@ -11,7 +11,7 @@ public class UnitTestOrder
     [Test]
     public void Exist_ReturnsExpectedString()
     {
-        var order = new Order();
+        var order = new ClientVasya();
         order.Id = 1;
         order.ClientEmail = "NOTBUK@example.net";
         order.Products = new List<Object>() { new Candle(), new Phone() };

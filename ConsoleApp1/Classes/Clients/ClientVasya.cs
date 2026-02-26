@@ -5,7 +5,7 @@ namespace Program;
 
 
 [JsonObject(MemberSerialization.OptIn)] 
-public class Order
+public class ClientVasya
 { 
         [JsonProperty("order_id")] 
         public int Id { get; set; }

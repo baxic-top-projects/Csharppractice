@@ -5,7 +5,7 @@ using Program;
 namespace TestProject1;
 
 [TestFixture]
-public class UnitTestClientMatvey
+public class UnitTestClientMatvey67
 {
     [Test]
     public void Exist_ReturnsExpectedString()

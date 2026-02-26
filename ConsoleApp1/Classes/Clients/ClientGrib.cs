@@ -21,7 +21,7 @@ public class ClientGrib
 
     [JsonProperty("role")]
     [JsonConverter(typeof(StringEnumConverter))]
-    public Role Role { get; set; }
+    public UserRole Role { get; set; }
     
     [JsonProperty("mushroom_type")]
     public string MushroomType { get; set; }

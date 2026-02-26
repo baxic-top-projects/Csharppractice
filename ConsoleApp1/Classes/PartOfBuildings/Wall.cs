@@ -1,6 +1,5 @@
-using Program;
+namespace Program;
 
-namespace Buildings;
 
 public class Wall : ClassRoom
 {

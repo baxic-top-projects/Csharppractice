@@ -2,16 +2,16 @@ using System.Text;
 using Newtonsoft.Json;
 using Program;
 
-namespace TestProject3;
+namespace TestProject1;
 
 [TestFixture]
-public class OrganizationClientTests
+public class ClientOTests
 {
     [Test]
     public void Serialize_FullOrganization_ReturnsAllFields()
     {
         // Arrange
-        var orgClient = new OrganizationClient();
+        var orgClient = new ClientO();
         orgClient.OrganizationId = 5001;
         orgClient.OrganizationName = "Tech Solutions LLC";
         orgClient.ContactPerson = "Ivan Petrov";
@@ -27,7 +27,7 @@ public class OrganizationClientTests
 
         // Assert
         var decrypted = Base64Decode(encrypted);
-        var deserialized = JsonConvert.DeserializeObject<OrganizationClient>(decrypted);
+        var deserialized = JsonConvert.DeserializeObject<ClientO>(decrypted);
         
         Assert.Multiple(() =>
         {

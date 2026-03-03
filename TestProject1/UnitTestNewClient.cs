@@ -2,16 +2,16 @@ using System.Text;
 using Newtonsoft.Json;
 using Program;
 
-namespace TestProject2;
+namespace TestProject1;
 
 [TestFixture]
-public class NewClientTests
+public class ClientNewTests
 {
     [Test]
     public void Serialize_NewClient_ReturnsCorrectJson()
     {
         // Arrange
-        var newClient = new NewClient();
+        var newClient = new ClientNew();
         newClient.UserId = 100;
         newClient.Username = "john_doe";
         newClient.ContactEmail = "john@example.com";
@@ -26,7 +26,7 @@ public class NewClientTests
 
         // Assert
         var decrypted = SimpleDecrypt(encrypted);
-        var deserialized = JsonConvert.DeserializeObject<NewClient>(decrypted);
+        var deserialized = JsonConvert.DeserializeObject<ClientNew>(decrypted);
         
         Assert.Multiple(() =>
         {
@@ -42,7 +42,7 @@ public class NewClientTests
     public void Serialize_NewClientWithoutEmail_StillWorks()
     {
         // Arrange
-        var newClient = new NewClient();
+        var newClient = new ClientNew();
         newClient.UserId = 101;
         newClient.Username = "jane_doe";
         newClient.TempPassword = "temp456";
@@ -56,7 +56,7 @@ public class NewClientTests
 
         // Assert
         var decrypted = SimpleDecrypt(encrypted);
-        var deserialized = JsonConvert.DeserializeObject<NewClient>(decrypted);
+        var deserialized = JsonConvert.DeserializeObject<ClientNew>(decrypted);
         
         Assert.That(deserialized.ContactEmail, Is.Null);
         Assert.That(deserialized.Username, Is.EqualTo("jane_doe"));

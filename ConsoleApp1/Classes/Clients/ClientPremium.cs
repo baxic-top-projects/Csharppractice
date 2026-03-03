@@ -3,7 +3,7 @@ using Newtonsoft.Json.Converters;
 
 namespace Program;
 
-public class PremiumClient
+public class ClientPremium
 {
     [JsonProperty("premium_id")]
     public string PremiumId { get; set; }

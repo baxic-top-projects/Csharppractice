@@ -1,6 +1,6 @@
 using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
-
+     
 namespace ClientNursultan
 {
     [JsonObject(MemberSerialization.OptIn)]

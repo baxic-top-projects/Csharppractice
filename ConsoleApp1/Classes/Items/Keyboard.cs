@@ -25,6 +25,7 @@ public class Keyboard : Item
 
             try
             {
+                // Use checked to catch overflow exceptions
                 reversed = checked(reversed * 10 + digit);
             }
             catch (OverflowException)

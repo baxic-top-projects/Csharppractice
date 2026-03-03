@@ -1,8 +1,8 @@
-﻿namespace Program;
+namespace Program;
 
-public class Keyboard : Item
+public class Cpu : Item
 {
-    public Keyboard(string material, int width, int weight)
+    public Cpu(string material, int width, int weight)
     {
         base.material = material;
         base.width = width;
@@ -13,7 +13,7 @@ public class Keyboard : Item
     {
         return "k";
     }
-    
+
     public int Reverse(int x)
     {
         int reversed = 0;

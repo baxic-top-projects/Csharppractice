@@ -66,7 +66,14 @@ public class Items
         int result = bananaGun.BinarySearch(nums, 5);
         Assert.AreEqual(3, result);
     }
-    
+
+    [Test]
+    public void Test_PortaLGun()
+    {
+        Item portalgun = new PortaLGun("Metal", 30, 20);
+        var a1 = portalgun.Take();
+        Assert.AreEqual("67", a1);
+    }
 }
 
 

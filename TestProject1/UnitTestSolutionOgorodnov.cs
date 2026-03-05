@@ -1,4 +1,4 @@
-﻿using Program;
+using Program;
 
 namespace TestProject1;
 
@@ -12,3 +12,4 @@ public class UnitTestSolutionOgorodnov
         Assert.AreEqual(1024.00000, result);
     }
 }
+

@@ -8,7 +8,6 @@ public class Mango : Object
     public int y { get; private set; }
     public override int Stand()
     {
-        Console.WriteLine(obj2);
         return 1;
     }
 
@@ -21,13 +20,5 @@ public class Mango : Object
     }
     public void Run()
     {
-        try
-        {
-            Console.WriteLine("Mango can`t run.");
-        }
-        catch (ObjectDisposedException)
-        {
-            // Игнорируем ситуацию с закрытым выводом консоли для целей теста
-        }
     }
 }

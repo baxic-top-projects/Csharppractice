@@ -77,7 +77,6 @@ namespace Program
         }
         public static void Log(string message)
         {
-            Console.WriteLine($"[ClassRoom] {message}");
         }
         public static int DoubleExecute(int x)
         {

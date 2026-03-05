@@ -37,10 +37,6 @@ public class SeloMolochnoe
     // Методы
     public void VuvodInfo()
     {
-        Console.WriteLine($"Название: {Nazvanie}");
-        Console.WriteLine($"Население: {Naselenie} человек");
-        Console.WriteLine($"Площадь: {Ploshad} кв. км");
-        Console.WriteLine($"Паучностей на кв. км: {Naselenie/Ploshad} паучность/кв. км");
     }
 
     public void IzmNaselenie(int delta)
@@ -67,11 +63,5 @@ public class SeloMolochnoe
 
     public void PauchnostiList()
     {
-        int count = 0;
-        foreach (var c in Citizens)
-        {
-            count++;
-            Console.WriteLine($"{count}. {c.Name}");
-        }
     }
 }

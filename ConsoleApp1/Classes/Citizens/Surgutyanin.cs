@@ -10,7 +10,6 @@ namespace Program;
      
      public override void Sleep()
      {
-         Console.WriteLine("Сургута не существет");
      }
      
      public static List<string> SurgutskieImena = new List<string>()

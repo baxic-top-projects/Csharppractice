@@ -10,7 +10,6 @@ public class Sochinec : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Сочинцы спят");
     }
     
     public static List<string> SochinskieImena = new List<string>()

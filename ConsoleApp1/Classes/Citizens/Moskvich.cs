@@ -10,7 +10,6 @@ public class Moskvich : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Москва - не спит никогда");
     }
     
     public static List<string> MoskovskieImena = new List<string>()

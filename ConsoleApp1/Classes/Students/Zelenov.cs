@@ -22,9 +22,5 @@ public class Zelenov : Student
 
     public void Answer()
     {
-        if (this.Name == "Georg")
-        {
-            Console.WriteLine("Am real Georg 1000%");
-        }
     }
 }

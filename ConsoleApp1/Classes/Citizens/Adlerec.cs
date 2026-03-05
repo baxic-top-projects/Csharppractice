@@ -8,7 +8,6 @@ public class Adlerec : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Сургута не существет");
     }
 
     public int CompareVersion(string version1, string version2)

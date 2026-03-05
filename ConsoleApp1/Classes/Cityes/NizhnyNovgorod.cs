@@ -84,8 +84,6 @@ public class NizhnyNovgorod
 
     public void ShowResident()
     {
-        Console.WriteLine($"Город: Нижний Новгород");
-        Console.WriteLine($"Житель: {Resident.Name}");
         Resident.Sleep();
     }
 }

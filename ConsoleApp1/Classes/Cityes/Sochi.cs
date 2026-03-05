@@ -448,7 +448,6 @@ public class Sochi
     
     public void UseASochinec()
     {
-        Console.WriteLine($"Житель Сочи: {cit.Name}");
         cit.Sleep();
     }
 

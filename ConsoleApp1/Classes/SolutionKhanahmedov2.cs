@@ -108,7 +108,6 @@ namespace Program
                 if (i < result.Count - 1)
                     Console.Write(",");
             }
-            Console.WriteLine("]");
         }
     }
 }

@@ -10,7 +10,6 @@ public class Example : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Житель спит");
     }
     
     public static List<string> Names = new List<string>()

@@ -35,7 +35,6 @@ public class Surgut
 
     public void Message(string text, int time_offset)
     {
-        Console.WriteLine(text);
         Thread.Sleep(time_offset);
     }
 }

@@ -43,7 +43,6 @@ public class Gorohovchanen : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Сургута не существет");
     }
     
     public static List<string>GorohovecImena= new List<string>()

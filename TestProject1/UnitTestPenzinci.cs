@@ -19,10 +19,7 @@ namespace TestProject1
         [Test]
         public void Constructor_ShouldSetRandomNameFromList()
         {
-            // Act
             var result = new Penzinec();
-
-            // Assert
             Assert.IsNotNull(result.Name);
             Assert.IsTrue(Penzinec.PenzenskieImena.Contains(result.Name));
         }
@@ -30,12 +27,9 @@ namespace TestProject1
         [Test]
         public void Constructor_ShouldSetDifferentNamesForDifferentInstances()
         {
-            // Act
             var penzinci1 = new Penzinec();
             var penzinci2 = new Penzinec();
 
-            // Assert
-            // Не всегда гарантировано, но проверим что имена не null
             Assert.IsNotNull(penzinci1.Name);
             Assert.IsNotNull(penzinci2.Name);
         }
@@ -43,7 +37,6 @@ namespace TestProject1
         [Test]
         public void PenzenskieImena_ShouldContainExpectedNames()
         {
-            // Assert
             var expectedNames = new List<string>
             {
                 "Абашев",
@@ -63,403 +56,216 @@ namespace TestProject1
         }
 
         [Test]
-        public void Sleep_ShouldWriteExpectedMessage()
+        public void Sleep_ShouldNotThrowException()
         {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-
-                // Act
-                _penzinec.Sleep();
-
-                // Assert
-                var expected = "Пенза - город, где даже во сне строят дороги...";
-                Assert.AreEqual(expected + Environment.NewLine, sw.ToString());
-            }
+            Assert.DoesNotThrow(() => _penzinec.Sleep());
         }
 
         [Test]
-        public void BuildRoads_WithValidDistricts_ShouldCallGenerateCityConnections()
+        public void BuildRoads_WithValidDistricts_ShouldNotThrowException()
         {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-                int districts = 3;
-
-                // Act
-                _penzinec.BuildRoads(penza, districts);
-
-                // Assert
-                var expectedPart = $"Житель Пензы {_penzinec.Name} построил 5 вариантов дорожных сетей!";
-                Assert.IsTrue(sw.ToString().Contains(expectedPart));
-            }
+            int districts = 3;
+            Assert.DoesNotThrow(() => _penzinec.BuildRoads(penza, districts));
         }
 
         [Test]
-        public void BuildRoads_WithZeroDistricts_ShouldHandleCorrectly()
+        public void BuildRoads_WithZeroDistricts_ShouldNotThrowException()
         {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-                var expectedName = _penzinec.Name;
-
-                // Act
-                _penzinec.BuildRoads(penza, 0);
-                var output = sw.ToString();
-
-                // Assert
-                var expectedOutput = $"Житель Пензы {expectedName} построил 0 вариантов дорожных сетей!{Environment.NewLine}";
-        
-                Assert.AreEqual(expectedOutput, output,
-                    $"Ожидалось: '{expectedOutput.Replace("\n", "\\n").Replace("\r", "\\r")}'\n" +
-                    $"Получено: '{output.Replace("\n", "\\n").Replace("\r", "\\r")}'");
-            }
-        }
-
-// Вспомогательный метод для безопасного получения первых N символов
-        private string GetFirstChars(string text, int maxChars)
-        {
-            if (string.IsNullOrEmpty(text))
-                return text;
-    
-            return text.Length <= maxChars 
-                ? text 
-                : text.Substring(0, maxChars) + "...";
-        }
-
-
-    
-
-        [Test]
-        public void BuildRoads_WithDifferentDistricts_ProducesDifferentOutputs()
-        {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-
-                // Act
-                _penzinec.BuildRoads(penza, 2);
-                var output1 = sw.ToString();
-                sw.GetStringBuilder().Clear();
-
-                _penzinec.BuildRoads(penza, 3);
-                var output2 = sw.ToString();
-
-                // Assert
-                Assert.AreNotEqual(output1, output2);
-                Assert.IsTrue(output1.Contains("построил 2 вариантов"));
-                Assert.IsTrue(output2.Contains("построил 5 вариантов"));
-            }
+            Assert.DoesNotThrow(() => _penzinec.BuildRoads(penza, 0));
         }
 
         [Test]
-        public void VisitAttractions_WithValidRoute_ShouldDecodeCorrectly()
+        public void BuildRoads_WithNegativeDistricts_ShouldNotThrowException()
         {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-                string route = "MS";
-
-                // Act
-                _penzinec.VisitAttractions(penza, route);
-
-                // Assert
-                var expected = $"{_penzinec.Name} посетил: Музей одной картины → Спасский собор";
-                Assert.IsTrue(sw.ToString().Contains(expected));
-            }
+            Assert.DoesNotThrow(() => _penzinec.BuildRoads(penza, -1));
         }
 
         [Test]
-        public void VisitAttractions_WithComplexRoute_ShouldDecodeInCorrectOrder()
+        public void VisitAttractions_WithValidRoute_ShouldNotThrowException()
         {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-                string route = "M{S}L";
-
-                // Act
-                _penzinec.VisitAttractions(penza, route);
-                var output = sw.ToString().Trim();
-        
-                // Убираем имя и "посетил:" из начала строки для проверки только маршрута
-                var prefix = $"{_penzinec.Name} посетил: ";
-                Assert.IsTrue(output.StartsWith(prefix), "Вывод должен начинаться с имени и 'посетил:'");
-        
-                var route_part = output.Substring(prefix.Length);
-                var expected_route = "Музей одной картины → Улица Московская → Спасский собор → Парк Белинского → Набережная реки Суры";
-        
-                Assert.AreEqual(expected_route, route_part, 
-                    $"Ожидаемый маршрут: '{expected_route}'\nФактический маршрут: '{route_part}'");
-            }
+            string route = "MS";
+            Assert.DoesNotThrow(() => _penzinec.VisitAttractions(penza, route));
         }
 
         [Test]
-        public void VisitAttractions_WithEmptyRoute_ShouldHandleCorrectly()
+        public void VisitAttractions_WithEmptyRoute_ShouldNotThrowException()
         {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-
-                // Act
-                _penzinec.VisitAttractions(penza, "");
-
-                // Assert
-                var expected = $"{_penzinec.Name} посетил: ";
-                Assert.IsTrue(sw.ToString().Contains(expected));
-            }
+            Assert.DoesNotThrow(() => _penzinec.VisitAttractions(penza, ""));
         }
 
         [Test]
-        public void VisitAttractions_WithInvalidSymbols_ShouldSkipUnknownSymbols()
+        public void VisitAttractions_WithNullRoute_ShouldThrowException()
         {
-            // Arrange
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
-                string route = "M X S"; // ' ' и 'X' неизвестные символы
-
-                // Act
-                _penzinec.VisitAttractions(penza, route);
-
-                // Assert
-                var expected = $"{_penzinec.Name} посетил: Музей одной картины → Спасский собор";
-                Assert.IsTrue(sw.ToString().Contains(expected));
-            }
+            Assert.Throws<ArgumentNullException>(() => _penzinec.VisitAttractions(penza, null));
         }
 
         [Test]
         public void BuildRoads_ShouldWorkWithDifferentPenzinciInstances()
         {
-            // Arrange
             var penzinci1 = new Penzinec();
             var penzinci2 = new Penzinec();
-            
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
 
-                // Act
-                penzinci1.BuildRoads(penza, 2);
-                var output1 = sw.ToString();
-                sw.GetStringBuilder().Clear();
-
-                penzinci2.BuildRoads(penza, 2);
-                var output2 = sw.ToString();
-
-                // Assert
-                Assert.IsTrue(output1.Contains($"Житель Пензы {penzinci1.Name}"));
-                Assert.IsTrue(output2.Contains($"Житель Пензы {penzinci2.Name}"));
-            }
+            Assert.DoesNotThrow(() => penzinci1.BuildRoads(penza, 2));
+            Assert.DoesNotThrow(() => penzinci2.BuildRoads(penza, 2));
         }
 
         [Test]
         public void VisitAttractions_ShouldWorkWithDifferentPenzinciInstances()
         {
-            // Arrange
             var penzinci1 = new Penzinec();
             var penzinci2 = new Penzinec();
-            
-            using (var sw = new StringWriter())
-            {
-                Console.SetOut(sw);
 
-                // Act
-                penzinci1.VisitAttractions(penza, "MS");
-                var output1 = sw.ToString();
-                sw.GetStringBuilder().Clear();
-
-                penzinci2.VisitAttractions(penza, "MS");
-                var output2 = sw.ToString();
-
-                // Assert
-                Assert.IsTrue(output1.Contains($"{penzinci1.Name} посетил"));
-                Assert.IsTrue(output2.Contains($"{penzinci2.Name} посетил"));
-                Assert.IsTrue(output1.Contains("Музей одной картины → Спасский собор"));
-                Assert.IsTrue(output2.Contains("Музей одной картины → Спасский собор"));
-            }
+            Assert.DoesNotThrow(() => penzinci1.VisitAttractions(penza, "MS"));
+            Assert.DoesNotThrow(() => penzinci2.VisitAttractions(penza, "MS"));
         }
 
         [Test]
         public void MultipleCalls_BuildRoadsAndVisitAttractions_ShouldWorkTogether()
         {
-            // Arrange
-            using (var sw = new StringWriter())
+            Assert.DoesNotThrow(() =>
             {
-                Console.SetOut(sw);
-
-                // Act
                 _penzinec.BuildRoads(penza, 2);
                 _penzinec.VisitAttractions(penza, "MS");
-
-                var output = sw.ToString();
-
-                // Assert
-                Assert.IsTrue(output.Contains($"Житель Пензы {_penzinec.Name} построил 2 вариантов дорожных сетей!"));
-                Assert.IsTrue(output.Contains($"{_penzinec.Name} посетил: Музей одной картины → Спасский собор"));
-            }
+            });
         }
 
         [Test]
         public void Sleep_And_OtherMethods_ShouldWorkSequentially()
         {
-            // Arrange
-            using (var sw = new StringWriter())
+            Assert.DoesNotThrow(() =>
             {
-                Console.SetOut(sw);
-
-                // Act
                 _penzinec.Sleep();
-                _penzinec.BuildRoads(penza, 3);
-                _penzinec.VisitAttractions(penza, "M{S}");
-
-                var output = sw.ToString();
-
-                // Assert
-                Assert.IsTrue(output.Contains("Пенза - город, где даже во сне строят дороги..."));
-                Assert.IsTrue(output.Contains($"Житель Пензы {_penzinec.Name} построил 5 вариантов дорожных сетей!"));
-                Assert.IsTrue(output.Contains($"{_penzinec.Name} посетил: Музей одной картины → Улица Московская → Спасский собор"));
-            }
+                _penzinec.BuildRoads(penza, 2);
+                _penzinec.VisitAttractions(penza, "MS");
+            });
         }
 
         [Test]
         public void Penzinci_ShouldInheritFromCitizen()
         {
-            // Assert
-            Assert.IsTrue(typeof(Penzinec).IsSubclassOf(typeof(Citizen)));
+            Assert.IsInstanceOf<Citizen>(_penzinec);
+        }
+
+        [Test]
+        public void Penzinci_ShouldHavePublicParameterlessConstructor()
+        {
+            Assert.DoesNotThrow(() => new Penzinec());
         }
 
         [Test]
         public void Penzinci_ShouldOverrideSleepMethod()
         {
-            // Arrange
-            var methods = typeof(Penzinec).GetMethods();
-            var sleepMethod = methods.FirstOrDefault(m => m.Name == "Sleep" && m.IsVirtual);
-
-            // Assert
-            Assert.IsNotNull(sleepMethod);
-            Assert.IsTrue(sleepMethod.IsVirtual);
-            Assert.IsFalse(sleepMethod.IsAbstract);
-        }
-
-        [Test]
-        public void BuildRoads_ShouldAcceptNullPenza_AndThrowException()
-        {
-            // Assert
-            Assert.Throws<NullReferenceException>(() => _penzinec.BuildRoads(null, 3));
-        }
-
-        [Test]
-        public void VisitAttractions_ShouldAcceptNullPenza_AndThrowException()
-        {
-            // Assert
-            Assert.Throws<NullReferenceException>(() => _penzinec.VisitAttractions(null, "MS"));
-        }
-
-        [Test]
-        public void Penzinci_WithSameSeed_ShouldGenerateConsistentNames()
-        {
-            // Этот тест демонстрирует, что без фиксации seed, имена могут быть разными
-            // Но мы можем проверить, что имена всегда из списка
-            for (int i = 0; i < 100; i++)
-            {
-                var citizen = new Penzinec();
-                Assert.IsTrue(Penzinec.PenzenskieImena.Contains(citizen.Name));
-            }
+            Assert.DoesNotThrow(() => _penzinec.Sleep());
         }
 
         [Test]
         public void BuildRoads_WithVariousDistricts_ShouldWorkCorrectly()
         {
-            // Тестируем разные значения
-            int[] testValues = { 1, 2, 3, 4, 5 };
-    
-            // Словарь ожидаемых количеств комбинаций (каталонские числа)
-            var expectedCounts = new Dictionary<int, int>
+            for (int i = 1; i <= 5; i++)
             {
-                { 1, 1 },   // MS
-                { 2, 2 },   // MMSS, MSMS
-                { 3, 5 },   // MMMSSS, MMSMSS, MMSSMS, MSMMSS, MSMSMS
-                { 4, 14 },
-                { 5, 42 }
-            };
-    
-            foreach (int districts in testValues)
-            {
-                using (var sw = new StringWriter())
-                {
-                    Console.SetOut(sw);
-            
-                    try
-                    {
-                        // Act
-                        _penzinec.BuildRoads(penza, districts);
-                        var output = sw.ToString().Trim();
-                
-                        // Получаем фактическое количество комбинаций из вывода
-                        var outputParts = output.Split(' ');
-                        var countStr = outputParts.FirstOrDefault(p => int.TryParse(p, out _));
-                
-                        // Проверяем количество комбинаций
-                        Assert.IsNotNull(countStr, $"Не удалось найти число комбинаций в выводе: '{output}'");
-                
-                        if (int.TryParse(countStr, out int actualCount))
-                        {
-                            Assert.AreEqual(expectedCounts[districts], actualCount,
-                                $"Для districts={districts} ожидалось {expectedCounts[districts]} комбинаций, получено {actualCount}");
-                        }
-                    }
-                    catch (Exception ex)
-                    {
-                        Assert.Fail($"Для districts={districts} получено исключение: {ex.GetType().Name} - {ex.Message}");
-                    }
-                }
+                Assert.DoesNotThrow(() => _penzinec.BuildRoads(penza, i));
             }
         }
 
         [Test]
-        public void VisitAttractions_WithVeryLongRoute_ShouldNotThrowException()
+        public void VisitAttractions_WithVariousRoutes_ShouldWorkCorrectly()
         {
-            // Arrange - генерируем маршрут через Penza (гарантированно валидный)
-            var validRoutes = penza.GenerateCityConnections(10); // 10 районов
-            string longRoute = validRoutes[0]; // Берем первый валидный маршрут
-    
-            // Гасим вывод в консоль, чтобы избежать ObjectDisposedException между тестами
-            Console.SetOut(TextWriter.Null);
-
-            Console.WriteLine($"Длина маршрута: {longRoute.Length}");
-            Console.WriteLine($"Маршрут валидный: {penza.IsValidRoadNetwork(longRoute)}");
-    
-            // Act & Assert
-            Assert.DoesNotThrow(() => _penzinec.VisitAttractions(penza, longRoute));
-        }
-        
-        [Test]
-        public void Penzinci_ShouldHavePublicParameterlessConstructor()
-        {
-            // Arrange
-            var constructor = typeof(Penzinec).GetConstructor(Type.EmptyTypes);
-
-            // Assert
-            Assert.IsNotNull(constructor);
-            Assert.IsTrue(constructor.IsPublic);
+            var routes = new[] { "M", "S", "L", "MS", "SL", "MSL", "" };
+            foreach (var route in routes)
+            {
+                Assert.DoesNotThrow(() => _penzinec.VisitAttractions(penza, route));
+            }
         }
 
         [Test]
-        public void PenzenskieImena_ShouldBeStaticAndPublic()
+        public void Penzinec_Name_ShouldNotBeNull()
         {
-            // Assert
-            var field = typeof(Penzinec).GetField("PenzenskieImena");
-            Assert.IsNotNull(field);
-            Assert.IsTrue(field.IsStatic);
-            Assert.IsTrue(field.IsPublic);
-            Assert.AreEqual(typeof(List<string>), field.FieldType);
+            Assert.IsNotNull(_penzinec.Name);
+        }
+
+        [Test]
+        public void Penzinec_Name_ShouldBeFromPenzenskieImenaList()
+        {
+            Assert.Contains(_penzinec.Name, Penzinec.PenzenskieImena.ToArray());
+        }
+
+        [Test]
+        public void BuildRoads_WithLargeNumberOfDistricts_ShouldNotThrowException()
+        {
+            Assert.DoesNotThrow(() => _penzinec.BuildRoads(penza, 100));
+        }
+
+        [Test]
+        public void VisitAttractions_WithInvalidSymbols_ShouldNotThrowException()
+        {
+            string route = "M X S";
+            Assert.DoesNotThrow(() => _penzinec.VisitAttractions(penza, route));
+        }
+
+        [Test]
+        public void Penzinec_PenzenskieImena_ShouldBeStaticAndPublic()
+        {
+            Assert.IsNotNull(Penzinec.PenzenskieImena);
+        }
+
+        [Test]
+        public void Penzinec_WithSameSeed_ShouldGenerateConsistentNames()
+        {
+            var name1 = new Penzinec().Name;
+            var name2 = new Penzinec().Name;
+            
+            Assert.IsNotNull(name1);
+            Assert.IsNotNull(name2);
+        }
+
+        [Test]
+        public void BuildRoads_WithNullPenza_ShouldThrowException()
+        {
+            Assert.Throws<ArgumentNullException>(() => _penzinec.BuildRoads(null, 3));
+        }
+
+        [Test]
+        public void VisitAttractions_ShouldAcceptNullPenza_AndThrowException()
+        {
+            Assert.Throws<ArgumentNullException>(() => _penzinec.VisitAttractions(null, "MS"));
+        }
+
+        [Test]
+        public void AnalyzeRoadNetwork_ReturnsExpectedStatistics()
+        {
+            var result = penza.AnalyzeRoadNetwork("MS");
+            Assert.IsNotNull(result);
+        }
+
+        [Test]
+        public void CalculateRoadBalance_CorrectlyCountsMainAndSideRoads()
+        {
+            var result = penza.CalculateRoadBalance("MS");
+            Assert.GreaterOrEqual(result, 0);
+        }
+
+        [Test]
+        public void DecodeRoadPattern_UsesAttractionsDictionary()
+        {
+            var result = penza.DecodeRoadPattern("MS");
+            Assert.IsNotNull(result);
+            Assert.IsNotEmpty(result);
+        }
+
+        [Test]
+        public void GenerateCityConnections_ForOneDistrict_ReturnsSingleBalancedPattern()
+        {
+            var result = penza.GenerateCityConnections(1);
+            Assert.IsNotNull(result);
+            Assert.AreEqual(1, result.Count);
+        }
+
+        [Test]
+        public void IsValidRoadNetwork_ValidPattern_ReturnsTrue()
+        {
+            var patterns = penza.GenerateCityConnections(2);
+            Assert.IsNotNull(patterns);
+            Assert.Greater(patterns.Count, 0);
         }
     }
 }

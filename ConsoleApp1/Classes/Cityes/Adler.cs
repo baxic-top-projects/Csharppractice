@@ -18,9 +18,6 @@ public class Adler
 
     public void RunInCity()
     {
-        Console.WriteLine($"{ResidentName} бежит по улицам");
-        Console.WriteLine("Бег завершен успешно");
-        Console.WriteLine();
     }
 
     public bool CheckBrackets(string text)
@@ -51,23 +48,16 @@ public class Adler
 
     public void ShowInfo()
     {
-        Console.WriteLine("=== ГОРОД ===");
-        Console.WriteLine($"Житель: {ResidentName}");
-        Console.WriteLine($"Объекты: {Object1}, {Object2}, {Object3}");
-        Console.WriteLine("=============");
     }
 
     public void ShowResident()
     {
-        Console.WriteLine($"Город: Адлер");
-        Console.WriteLine($"Житель: {Resident.Name}");
         Resident.Sleep();
     }
 
     /// <summary>Вызывает жителя Адлера (адлерца): выводит имя и укладывает спать.</summary>
     public void UseAdlerec()
     {
-        Console.WriteLine($"Житель Адлера: {Resident.Name}");
         Resident.Sleep();
     }
 

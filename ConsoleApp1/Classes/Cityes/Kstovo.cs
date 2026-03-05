@@ -52,7 +52,6 @@ public class Kstovo
     }
     public void UseKstoves()
     {
-        Console.WriteLine($"Житель Кстово: {up.Name}");
         up.Sleep();
     }
 

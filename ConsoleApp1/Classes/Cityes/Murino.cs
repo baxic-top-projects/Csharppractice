@@ -15,9 +15,6 @@ public class Murino
         
     public void RunInCity()
     {
-        Console.WriteLine($"{ResidentName} бежит по улицам");
-        Console.WriteLine("Бег завершен успешно");
-        Console.WriteLine();
     }
     
     public bool CheckBrackets(string text)
@@ -46,18 +43,13 @@ public class Murino
         return stack.Count == 0;
     }
         
-    public void ShowInfo() 
+    public void ShowInfo()
     {
-        Console.WriteLine("=== ГОРОД ===");
-        Console.WriteLine($"Житель: {ResidentName}");
-        Console.WriteLine($"Объекты: {Object1}, {Object2}, {Object3}"); 
-        Console.WriteLine("=============");
     }
 
     /// <summary>Вызывает жителя Адлера (адлерца): выводит имя и укладывает спать.</summary>
     public void UseMurinezDrun()
     {
-        Console.WriteLine($"Житель Мурино: {cit.Name}");
         cit.Sleep();
     }
 

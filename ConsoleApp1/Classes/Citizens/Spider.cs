@@ -10,7 +10,6 @@ public class Spider : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Паучность заснула...");
     }
 
     public static List<string> ImenaPauchnostey = new List<string>()

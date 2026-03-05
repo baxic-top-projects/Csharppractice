@@ -20,7 +20,6 @@ public class Gorochovec
     }
     public void UseGorohovchane()
     {
-        Console.WriteLine($"Житель Гороховца: {cit.Name}");
         cit.Sleep();
     }
     public int CompareVersionsViaGorohovchane(string version1, string version2)

@@ -10,7 +10,6 @@ public class Nizhegorodec : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Житель спит");
     }
 
     public void WaitForABus()

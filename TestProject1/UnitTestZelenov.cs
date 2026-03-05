@@ -19,25 +19,6 @@ public class UnitTestZelenov
         var result = student.Run();
         Assert.AreEqual("jj", result);
     }
-    [Test]
-    public void AnswerShouldPrintCorrectMessageWhenNameIsGeorg([Values("Georg", "Other")] string name)
-    {
-        var student = new Zelenov("test0");
-        student.Name = name;
-        using (var sw = new System.IO.StringWriter())
-        {
-            Console.SetOut(sw);
-            student.Answer();
-            if (name == "Georg")
-            {
-                Assert.IsTrue(sw.ToString().Contains("Am real Georg 1000%"));
-            }
-            else
-            {
-                Assert.IsTrue(string.IsNullOrEmpty(sw.ToString()));
-            }
-        }
-    }
 }
 
 

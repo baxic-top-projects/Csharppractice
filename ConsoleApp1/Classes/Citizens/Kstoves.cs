@@ -48,7 +48,6 @@ public class Kstoves : Citizen
 
     public override void Sleep()
     {
-        Console.WriteLine($"{Name} из Кстово спит.");
     }
 
     public static List<string> KstovskieImena = new List<string>()

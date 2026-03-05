@@ -7,7 +7,6 @@ public class Makhachkalinec
 
     public virtual void Sleep()
     {
-        Console.WriteLine("Гражданин спит");
     }
 }
 
@@ -20,12 +19,9 @@ public class Makhachkalin : Makhachkalinec
 
     public void AnswerQuestion()
     {
-        Console.WriteLine("Существуют ли летающие хинкали?");
-        Console.WriteLine("Существуют, так же как и Сургут");
     }
 
     public override void Sleep()
     {
-        Console.WriteLine("Махачкалинец спит");
     }
 }

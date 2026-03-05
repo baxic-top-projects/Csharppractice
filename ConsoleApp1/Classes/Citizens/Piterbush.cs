@@ -10,7 +10,6 @@ public class Piterbush : Citizen
     
     public override void Sleep()
     {
-        Console.WriteLine("Сургута не существет");
     }
     
     public static List<string> PiterImena = new List<string>()

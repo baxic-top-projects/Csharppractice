@@ -12,7 +12,6 @@ namespace Program;
 
         public override void Sleep()
         {
-            Console.WriteLine($"{Name} из Мурино спит.");
         }
 
         public static List<string> MurskieImena = new List<string>()
@@ -32,10 +31,6 @@ namespace Program;
         {
             // Создаем объект жителя Мурино
             MurinezDrun resident = new MurinezDrun();
-
-            // Отображаем информацию о жителе
-            Console.WriteLine($"Житель Мурино: {resident.Name}");
-            resident.Sleep();
         }
     }
 

@@ -15,17 +15,14 @@ public class Floor
     public void AddTenant(string tenant)
     {
         Tenants.Add(tenant);
-        Console.WriteLine($"Этаж {Number}: добавлен арендатор '{tenant}'");
     }
 
     public void RemoveTenant(string tenant)
     {
-        if (Tenants.Remove(tenant))
-            Console.WriteLine($"Этаж {Number}: удален арендатор '{tenant}'");
+        Tenants.Remove(tenant);
     }
 
     public void ShowInfo()
     {
-        Console.WriteLine($"Этаж {Number}: {(IsOccupied ? string.Join(", ", Tenants) : "пусто")}");
     }
 }

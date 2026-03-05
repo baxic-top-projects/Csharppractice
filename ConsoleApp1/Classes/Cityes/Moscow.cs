@@ -47,8 +47,6 @@ public class Moscow
 
     public void ShowResident()
     {
-        Console.WriteLine($"Город: Москва");
-        Console.WriteLine($"Житель: {Resident.Name}");
         Resident.Sleep();
     }
 }

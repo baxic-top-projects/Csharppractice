@@ -18,8 +18,6 @@ namespace Program
             {
                 Floors.Add(new Floor(i));
             }
-
-            Console.WriteLine($"Построена башня '{Name}' с {numberOfFloors} этажами");
         }
 
         public Floor GetFloor(int number)
@@ -29,8 +27,6 @@ namespace Program
 
         public void ShowStatus()
         {
-            Console.WriteLine($"\n=== Башня '{Name}' ===");
-            Console.WriteLine($"Всего этажей: {TotalFloors}, занято: {OccupiedFloors}");
             foreach (var floor in Floors)
             {
                 floor.ShowInfo();

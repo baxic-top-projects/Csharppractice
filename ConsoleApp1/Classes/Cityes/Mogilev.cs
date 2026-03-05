@@ -12,9 +12,6 @@ public class Mogilev : Citizen
 
         public void WalkInCity()
         {
-            Console.WriteLine($"{ResidentName} гуляет по улицам Могилёва");
-            Console.WriteLine("Прогулка завершена успешно");
-            Console.WriteLine();
         }
 
         public bool CheckBrackets(string text)
@@ -44,10 +41,6 @@ public class Mogilev : Citizen
 
         public void ShowInfo()
         {
-            Console.WriteLine("=== Могилёв ===");
-            Console.WriteLine($"Житель: {ResidentName}");
-            Console.WriteLine($"Объекты: {Landmark}, {River}, {Park}");
-            Console.WriteLine("==============");
         }
     }
 

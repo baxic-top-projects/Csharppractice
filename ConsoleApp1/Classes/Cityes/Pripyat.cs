@@ -12,9 +12,6 @@ namespace Program
 
             public void WalkInCity()
             {
-                Console.WriteLine($"{ResidentName} гуляет по улицам Припяти");
-                Console.WriteLine("Прогулка завершена успешно");
-                Console.WriteLine();
             }
 
             public bool CheckBrackets(string text)
@@ -46,10 +43,6 @@ namespace Program
 
             public void ShowInfo()
             {
-                Console.WriteLine("=== Припять ===");
-                Console.WriteLine($"Сталкер: {ResidentName}");
-                Console.WriteLine($"Объекты: {Landmark}, {River}, {Park}");
-                Console.WriteLine("==============");
             }
         }
 

@@ -1,41 +1,37 @@
 using Newtonsoft.Json;
-using Newtonsoft.Json.Converters;
 
 namespace Program;
 
-[JsonObject(MemberSerialization.OptIn)]
 public class StatuaBababooye
 {
     [JsonProperty("id")]
     public int Id { get; set; }
 
-    [JsonProperty("Bababooye")]
+    [JsonProperty("name")]
     public string Name { get; set; }
 
-    [JsonProperty("Ostrov Einshteina , fizika")]
-    [JsonRequired]
+    [JsonProperty("location")]
     public string Location { get; set; }
 
-    [JsonProperty("200")]
+    [JsonProperty("height_meters")]
     public double HeightMeters { get; set; }
 
-    [JsonProperty("artur")]
+    [JsonProperty("catchphrase")]
     public string Catchphrase { get; set; }
 
-    [JsonProperty("fog is coming for you")]
+    [JsonProperty("legendary_quote")]
     public string LegendaryQuote { get; set; }
 
-    [JsonProperty("Macdonalds Lover")]
+    [JsonProperty("meme_power_level")]
     public int MemePowerLevel { get; set; }
 
-    [JsonProperty("privet artur")]
+    [JsonProperty("funny_fact")]
     public string FunnyFact { get; set; }
 
     [JsonProperty("warning_sign")]
     public string WarningSign { get; set; }
 
     [JsonProperty("mood")]
-    [JsonConverter(typeof(StringEnumConverter))]
     public BababooyeMood Mood { get; set; }
 
     [JsonIgnore]
@@ -55,15 +51,3 @@ public class StatuaBababooye
     }
 }
 
-
-
-
-public enum BababooyeMood
-{
-    Chill,
-    Angry,
-    Confused,
-    Legendary,
-    Sleepy,
-    ChadMode
-}

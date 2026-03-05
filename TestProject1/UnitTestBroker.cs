@@ -2,7 +2,7 @@
 
 namespace TestProject1
 {
-    [Test]
+    [TestFixture]
     public class BrokerTests
     {
         private Broker _broker;

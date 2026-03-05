@@ -2,7 +2,7 @@ using Program;
 
 namespace TestProject1
 {
-    [Test]
+    [TestFixture]
     public class TeacherSolutionTests
     {
         private Teacher _teacher = new Teacher();
@@ -46,7 +46,7 @@ namespace TestProject1
             Assert.AreEqual(5, result);
         }
         
-        [Test
+        [Test]
         public void SingleNumber_WithNegativeNumbers_ReturnsCorrectValue()
         {
             int[] nums = { -2, -2, 1, -2, -5, 1, 1 };

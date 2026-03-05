@@ -1,4 +1,5 @@
-﻿namespace TestProject1;
+﻿using Program;
+namespace TestProject1;
 
 public class UnitTestPilot
 {

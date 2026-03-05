@@ -1,6 +1,6 @@
 ﻿using Program;
 
-namespace Program.Tests;
+namespace TestProject1;
 
 [TestFixture]
 public class ChandelierTests

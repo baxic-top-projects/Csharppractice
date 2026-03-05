@@ -41,3 +41,4 @@ public class UnitTestMoscowNeverSleeps
         Assert.DoesNotThrow(() => moskvich.Sleep());
     }
 }
+

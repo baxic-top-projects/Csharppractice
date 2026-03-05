@@ -1,11 +1,12 @@
-﻿namespace TestProject1;
+﻿using Program;
+namespace TestProject1;
 
 public class UnitTestArtist
 {
     [Test]
     public void Test_Artist_Works()
     {
-        Artist artist = new Program.Artist();
+        Artist artist = new ();
         var result = artist.Works();
         Assert.AreEqual("Artist", result);
     }

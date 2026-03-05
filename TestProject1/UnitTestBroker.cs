@@ -6,8 +6,8 @@ namespace TestProject1
     public class BrokerTests
     {
         private Broker _broker;
-        
-        [Test]
+
+        [SetUp]
         public void Setup()
         {
             _broker = new Broker();

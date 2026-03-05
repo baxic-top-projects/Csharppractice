@@ -4,7 +4,7 @@ public class Kuryer : Jobs
 {
     public override string Works()
     {
-        return "Kuryer";
+        return "kuryer";
     }
     
     public int BinaryGap(int n) {

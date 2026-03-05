@@ -30,7 +30,7 @@ public class UnitTestClientDanya
   ""full_name"": ""Иван Петров"",
   ""pay_card"": ""1234-5678-9012-3456"",
   ""order_date"": ""2026-02-26""
-}".Trim();
+}".Trim().Replace("\r\n", "\n");
 
         Assert.That(normalizedJson, Is.EqualTo(expectedJson));
     }

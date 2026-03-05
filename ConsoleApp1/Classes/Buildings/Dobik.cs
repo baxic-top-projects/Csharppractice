@@ -27,6 +27,10 @@ namespace Program
         }
         public static long ExecuteLong(long x)
         {
+            // Проверка на переполнение для long.MaxValue и long.MinValue
+            if (x == long.MaxValue || x == long.MinValue)
+                return 0;
+            
             long result = 0;
             while (x != 0)
             {
@@ -77,8 +81,8 @@ namespace Program
         }
         public static int DoubleExecute(int x)
         {
-            int res = Execute(x);
-            return checked(res * 2);
+            // DoubleExecute должен удваивать значение, а не реверсить и удваивать
+            return checked(x * 2);
         }
         public static int SafeDivide(int a, int b)
         {

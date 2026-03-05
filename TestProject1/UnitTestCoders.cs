@@ -10,7 +10,7 @@ public class UnitTestCoders
     {
         Vibecoder vibecoder = new Vibecoder();
         string python_code = vibecoder.Works();
-        if (python_code == "print(\"Hello world!\")")
+        if (python_code == "Console.WriteLine(\"Hello world!\");")
         {
             Console.WriteLine("Good job!");
         }
@@ -25,7 +25,7 @@ public class UnitTestCoders
     {
         Coder coder = new Coder();
         string python_code = coder.Works();
-        if (python_code == "print(\"Hello world!\")")
+        if (python_code == "Console.WriteLine(\"Hello world!\");")
         {
             Console.WriteLine("Good job!");
         }

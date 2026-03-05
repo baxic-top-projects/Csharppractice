@@ -1,140 +1,73 @@
-﻿namespace TestProject1;
+using Program;
 
-public class UnitTestTeacher
+namespace TestProject1
 {
     [Test]
-    public void Test_Teacher_Works()
+    public class TeacherSolutionTests
     {
-        Teacher teacher = new Program.Teacher();
-        var result = teacher.Works();
-        Assert.AreEqual("Teacher", result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_I()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("I");
-        Assert.AreEqual(1, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_V()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("V");
-        Assert.AreEqual(5, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_X()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("X");
-        Assert.AreEqual(10, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_II()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("II");
-        Assert.AreEqual(2, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_IV()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("IV");
-        Assert.AreEqual(4, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_IX()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("IX");
-        Assert.AreEqual(9, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_XL()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("XL");
-        Assert.AreEqual(40, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_XC()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("XC");
-        Assert.AreEqual(90, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_CD()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("CD");
-        Assert.AreEqual(400, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_CM()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("CM");
-        Assert.AreEqual(900, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_LVIII()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("LVIII");
-        Assert.AreEqual(58, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_MCMXCIV()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("MCMXCIV");
-        Assert.AreEqual(1994, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_MMMCMXCIX()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("MMMCMXCIX");
-        Assert.AreEqual(3999, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_EmptyString()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("");
-        Assert.AreEqual(0, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_NullString()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt(null);
-        Assert.AreEqual(0, result);
-    }
-
-    [Test]
-    public void Test_RomanToInt_Lowercase()
-    {
-        var teacher = new Program.Teacher();
-        int result = teacher.RomanToInt("xiv");
-        Assert.AreEqual(14, result);
+        private Teacher _teacher = new Teacher();
+        private Teacher.Solution _solution;
+        
+        [Test]
+        public void Setup()
+        {
+            _teacher = new Teacher();
+            _solution = new Teacher.Solution();
+        }
+        
+        [Test]
+        public void Works_ReturnsTeacher()
+        {
+            string result = _teacher.Works();
+            Assert.AreEqual("Teacher", result);
+        }
+        
+        [Test]
+        public void SingleNumber_Example1_Returns3()
+        {
+            int[] nums = { 2, 2, 3, 2 };
+            int result = _solution.SingleNumber(nums);
+            Assert.AreEqual(3, result);
+        }
+        
+        [Test]
+        public void SingleNumber_Example2_Returns99()
+        {
+            int[] nums = { 0, 1, 0, 1, 0, 1, 99 };
+            int result = _solution.SingleNumber(nums);
+            Assert.AreEqual(99, result);
+        }
+        
+        [Test]
+        public void SingleNumber_WithSingleElement_ReturnsThatElement()
+        {
+            int[] nums = { 5 };
+            int result = _solution.SingleNumber(nums);
+            Assert.AreEqual(5, result);
+        }
+        
+        [Test
+        public void SingleNumber_WithNegativeNumbers_ReturnsCorrectValue()
+        {
+            int[] nums = { -2, -2, 1, -2, -5, 1, 1 };
+            int result = _solution.SingleNumber(nums);
+            Assert.AreEqual(-5, result);
+        }
+        
+        [Test]
+        public void SingleNumber_WithLargeNumbers_ReturnsCorrectValue()
+        {
+            int[] nums = { 1000, 2000, 1000, 2000, 1000, 2000, 3000 };
+            int result = _solution.SingleNumber(nums);
+            Assert.AreEqual(3000, result);
+        }
+        
+        [Test]
+        public void SingleNumber_WithAllElementsThreeTimesExceptOne_ReturnsSingle()
+        {
+            int[] nums = { 7, 3, 7, 7, 9, 3, 3 };
+            int result = _solution.SingleNumber(nums);
+            Assert.AreEqual(9, result);
+        }
     }
 }

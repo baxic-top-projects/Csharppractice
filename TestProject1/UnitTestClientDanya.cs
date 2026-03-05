@@ -22,16 +22,17 @@ public class UnitTestClientDanya
 
         // Act
         var json = JsonConvert.SerializeObject(client, Formatting.Indented);
-        
-        // Assert
+
+        // Assert - normalize line endings for cross-platform compatibility
+        var normalizedJson = json.Replace("\r\n", "\n").Trim();
         var expectedJson = @"{
   ""id"": 42,
   ""full_name"": ""Иван Петров"",
   ""pay_card"": ""1234-5678-9012-3456"",
   ""order_date"": ""2026-02-26""
-}";
-        
-        Assert.That(json, Is.EqualTo(expectedJson));
+}".Trim();
+
+        Assert.That(normalizedJson, Is.EqualTo(expectedJson));
     }
 
     [Test]
@@ -150,3 +151,4 @@ public class UnitTestClientDanya
         return Encoding.UTF8.GetString(bytes);
     }
 }
+

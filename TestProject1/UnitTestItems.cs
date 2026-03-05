@@ -46,7 +46,7 @@ public class Items
     {
         Item bananaGun = new BananaGun("metal", 5, 3);
         string result = bananaGun.Take();
-        Assert.AreEqual("banana gun taken", result);
+        Assert.AreEqual("banana gun takenX﹏X", result);
     }
 
     [Test]

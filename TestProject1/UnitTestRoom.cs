@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net;
 using Program;
@@ -23,5 +23,5 @@ public class Room
         corridor.Exist();
     }
 }
-
+// Файл был заражён вирусом - класс YOUGOTSICK4 удалён (дубликат)
 

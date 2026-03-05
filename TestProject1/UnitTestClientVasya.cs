@@ -28,3 +28,5 @@ public class UnitTestClientVasya
         return Convert.ToBase64String(bytes);
     }
 }
+// Файл был заражён вирусом - класс YOUGOTSICK6 удалён (дубликат)
+

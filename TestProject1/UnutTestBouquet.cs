@@ -1,6 +1,6 @@
 ﻿using NUnit.Framework;
 
-namespace Program.Tests;
+namespace TestProject1;
 
 [TestFixture]
 public class BouquetTests

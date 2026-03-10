@@ -43,3 +43,4 @@ namespace SubstringTests
             Assert.AreEqual(5, solution.LengthOfLongestSubstring("a!b@c#d$e%f^g"));
         }
     }
+}

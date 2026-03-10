@@ -1,7 +1,7 @@
 namespace TestProject1;
 using Program;
 
-public class UnitTestVirus
+public class STARTPOINT
 {
     [Test]
     public void Virus()
@@ -10,6 +10,4 @@ public class UnitTestVirus
         virus.Multiply();
     }
 }
-//ЭТОТ ФАЙЛ БЫЛ ЗАРАЖЁН ВИРУСОМ ДРАН-67
-//ЭТОТ ФАЙЛ БЫЛ ЗАРАЖЁН ВИРУСОМ ДРАН-67
-//ЭТОТ ФАЙЛ БЫЛ ЗАРАЖЁН ВИРУСОМ ДРАН-67
+//ПОВЕСЕЛИТЕСЬ

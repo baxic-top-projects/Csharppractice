@@ -1,4 +1,4 @@
-namespace ConsoleApp1.Classes;
+namespace Practice;
 
 public class Solution
 {

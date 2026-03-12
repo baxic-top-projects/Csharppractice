@@ -1,16 +1,17 @@
-﻿using ConsoleApp1.Classes;
+﻿using ConsoleApp1;
+using SolutionAlias = ConsoleApp1.Solution;
 
 namespace TestProject1;
 
 [TestFixture]
 public class CountNumbersWithUniqueDigitsTests
 {
-    private Solution _solution = null!;
+    private SolutionAlias _solution = null!;
 
     [SetUp]
     public void Setup()
     {
-        _solution = new Solution();
+        _solution = new SolutionAlias();
     }
 
     [Test]
